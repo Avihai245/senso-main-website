@@ -1,0 +1,62 @@
+# Senso
+
+> Senso is an AI child-safety app for parents. It watches a child's WhatsApp private chats and group chats in the background and alerts the parent only when something is risky, such as bullying, harassment, sexual solicitation or a dangerous contact. The child's everyday chats stay private: the parent sees a conversation only when Senso flags it.
+
+Website: https://sensoai.io/ (English, Español, Français, Deutsch, עברית, العربية)
+Web app: https://app.sensoai.io/
+iPhone: https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651
+Android: https://play.google.com/store/apps/details?id=com.app.senso
+Instagram (verified): https://www.instagram.com/senso_ai_app/
+Support: support@sensoai.io · Privacy: privacy@sensoai.io
+
+## How it works
+
+1. Download Senso on iPhone or Android (or use the web app) and create a parent account.
+2. Choose a plan. The first child is included; cancel anytime.
+3. Connect the child's WhatsApp by scanning a code from the child's phone. Senso then works in the background.
+
+## What the parent sees
+
+- Safe conversations: nothing. The chat stays private and no alert is sent.
+- Borderline conversations: a heads-up with a short AI summary, not the raw messages.
+- Harmful conversations: an alert, and the chat opens with each risky message highlighted and the reason shown (for example "Secrecy request" or "Concerning pattern").
+- A full conversation is readable only when rated High or Critical risk, for 30 days. After that only the summary, date, platform and severity remain.
+
+## What stays private
+
+- The child's everyday chats with friends.
+- Contacts and groups the parent excluded (for example the family group or the child's boyfriend or girlfriend): not stored, not analyzed, never alerted on.
+- Voice and video calls, and apps that are not connected.
+
+## Parent controls
+
+- Exclude specific people and groups, or monitor only selected chats ("Only what I selected").
+- Safe words: mark slang, nicknames and inside jokes as OK so they don't raise the risk score.
+- Who is who: tell Senso who the people around the child are (parent, teacher, classmate).
+- Choose alert categories and a minimum severity per child.
+- Quiet hours: hold non-critical alerts at night or during school; critical alerts (threats, risk to life) always arrive immediately.
+- Two parents can share one family account; the second parent is invited by email and can see all or some children.
+- AI parent advisor that knows the child's recent alerts and helps plan the conversation.
+- Child-level reports and a 30-day archive of handled events.
+
+## Platforms
+
+- WhatsApp private chats and groups are covered on every plan.
+- Instagram and TikTok are coming soon (in review with the platforms).
+- Apps for iPhone and Android, and a web app at app.sensoai.io.
+
+## Pricing (USD, billed monthly, first child included)
+
+- Starter: $59/month. Up to 1,500 messages per child a month, WhatsApp, basic monitoring and alerts, basic support.
+- Family: $69/month. Up to 3,000 messages per child a month, WhatsApp, AI assistant for parent consultation, extended support, advanced child-level reports.
+- Premium: $79/month. Up to 5,000 messages per child a month, WhatsApp, advanced AI assistant, priority support, advanced analytics and alerts.
+- Additional children: +$18 each for children 2–3, +$15 each for children 4–11. Cancel anytime.
+
+## Legal
+
+- Privacy Policy: https://app.sensoai.io/privacy
+- Terms of Service: https://app.sensoai.io/terms
+- Subscriptions: https://app.sensoai.io/subscriptions
+- Delete account: https://app.sensoai.io/delete-account
+
+Senso supports parents; it does not replace a parent's judgment or professional help.
