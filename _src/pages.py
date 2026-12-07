@@ -475,3 +475,15 @@ PAGES.append(dict(
 '''))
 
 SLUGS = [p['slug'] for p in PAGES] + ['blog']
+
+# ------------------------------------------------------------------ blog
+import blog as B  # noqa: E402
+
+PAGES.append(B.index_page())
+PAGES.extend(B.post_page(p) for p in B.POSTS)
+SLUGS = [p['slug'] for p in PAGES]
+CSS += B.CSS
+
+
+def after_build(root, t, langs, url, abs_url):
+    B.rss(root)

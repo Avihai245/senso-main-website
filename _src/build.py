@@ -83,6 +83,14 @@ def translate_tree(node, lang):
         del el['data-tdone']
 
 
+def pt(lang, page, key):
+    """A page value in this language: per-language content (blog posts) or the dictionary."""
+    loc = page.get('i18n', {}).get(lang, {})
+    if key in loc:
+        return loc[key]
+    return t(lang, page[key])
+
+
 # ---------- urls ----------
 def home(lang):
     return '/' if lang == 'en' else f'/{lang}/'
@@ -151,7 +159,10 @@ def footer(base, lang, slug):
     f = copy.copy(base.find('footer'))
     fix_links(f, lang, slug)
     grid = f.find(class_='f-grid')
-    if not grid.find(class_='f-senso'):
+    old = grid.find(class_='f-senso')
+    if old:
+        old.replace_with(BeautifulSoup(footer_column(lang), 'html.parser'))
+    else:
         cols = grid.find_all('div', recursive=False)
         cols[1].insert_after(BeautifulSoup(footer_column(lang), 'html.parser'))
     return f
@@ -167,8 +178,9 @@ def download(base, lang):
 def jsonld(lang, page, title, desc):
     u = abs_url(lang, page['slug'])
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Senso", "item": SITE + home(lang)}]
-    for i, (name, slug) in enumerate(page.get('crumbs', []) + [(page['crumb'], page['slug'])], start=2):
+    for i, (name, slug) in enumerate(page.get('crumbs', []), start=2):
         crumbs.append({"@type": "ListItem", "position": i, "name": t(lang, name), "item": abs_url(lang, slug)})
+    crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": pt(lang, page, 'crumb'), "item": u})
     graph = [
         {"@type": page.get('schema', 'WebPage'), "@id": u + "#webpage", "url": u, "name": title, "description": desc,
          "inLanguage": lang, "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#app"},
@@ -187,13 +199,13 @@ def jsonld(lang, page, title, desc):
 
 
 def head(lang, locale, page):
-    title = t(lang, page['title'])
-    desc = t(lang, page['desc'])
+    title = pt(lang, page, 'title')
+    desc = pt(lang, page, 'desc')
     u = abs_url(lang, page['slug'])
     alts = '\n'.join(f'<link rel="alternate" hreflang="{c}" href="{abs_url(c, page["slug"])}">' for c, _ in LANGS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{abs_url("en", page["slug"])}">'
     og_alt = '\n'.join(f'<meta property="og:locale:alternate" content="{l}">' for c, l in LANGS if c != lang)
-    img = SITE + '/assets/og-image.png'
+    img = SITE + page.get('image', '/assets/og-image.png')
     arabic = ('<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">'
               if lang == 'ar' else '')
     extra_head = page.get('head', '')
@@ -240,7 +252,7 @@ def breadcrumb_html(lang, page):
     parts = [f'<a href="{home(lang)}">Senso</a>']
     for name, slug in page.get('crumbs', []):
         parts.append(f'<a href="{url(lang, slug)}">{H.escape(t(lang, name))}</a>')
-    parts.append(f'<span aria-current="page">{H.escape(t(lang, page["crumb"]))}</span>')
+    parts.append(f'<span aria-current="page">{H.escape(pt(lang, page, "crumb"))}</span>')
     return '<nav class="crumbs" aria-label="Breadcrumb">' + '<span class="sep" aria-hidden="true">›</span>'.join(parts) + '</nav>'
 
 
@@ -257,9 +269,12 @@ def faq_html(lang, page):
 
 def build(page, lang, locale):
     base = homepage(lang)
-    body = BeautifulSoup(page['body'], 'html.parser')
-    translate_tree(body, lang)
-    body_html = str(body)
+    if 'i18n' in page:
+        body_html = page['i18n'][lang]['body']
+    else:
+        body = BeautifulSoup(page['body'], 'html.parser')
+        translate_tree(body, lang)
+        body_html = str(body)
     body_html = body_html.replace('{HOME}', home(lang))
     for slug in P.SLUGS:
         body_html = body_html.replace('{URL:' + slug + '}', url(lang, slug))

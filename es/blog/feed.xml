@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>El blog de Senso</title>
+  <link>https://sensoai.io/es/blog/</link>
+  <atom:link href="https://sensoai.io/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Guías claras y basadas en la investigación sobre ciberacoso, grooming, sextorsión y cómo proteger a los hijos en internet sin espiarlos.</description>
+  <language>es</language>
+  <item>
+    <title>Por qué los hijos no cuentan a sus padres lo que les pasa en internet, y cómo cambiarlo</title>
+    <link>https://sensoai.io/es/blog/why-kids-dont-tell-parents/</link>
+    <guid isPermaLink="true">https://sensoai.io/es/blog/why-kids-dont-tell-parents/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>La mayoría de los niños no cuenta sus malas experiencias en línea. Las razones que halla la investigación, del miedo a perder el móvil a la vergüenza, y qué pueden hacer los padres.</description>
+  </item>
+  <item>
+    <title>Sextorsión: lo que los padres deben saber y qué hacer de inmediato</title>
+    <link>https://sensoai.io/es/blog/sextortion-what-parents-need-to-know/</link>
+    <guid isPermaLink="true">https://sensoai.io/es/blog/sextortion-what-parents-need-to-know/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>La sextorsión es chantaje con imágenes de un menor. Cómo empieza, las señales de alerta y los pasos que recomiendan NCMEC y el FBI si le pasa a su hijo.</description>
+  </item>
+  <item>
+    <title>Grooming en internet: las señales de alerta que todo padre debe conocer</title>
+    <link>https://sensoai.io/es/blog/online-grooming-warning-signs/</link>
+    <guid isPermaLink="true">https://sensoai.io/es/blog/online-grooming-warning-signs/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Qué es el grooming en internet, cómo suele desarrollarse, las señales de alerta y qué hacer si le preocupa, según estudios de Thorn y NCMEC.</description>
+  </item>
+  <item>
+    <title>Cómo proteger a su hijo en internet sin espiarlo</title>
+    <link>https://sensoai.io/es/blog/monitor-without-spying/</link>
+    <guid isPermaLink="true">https://sensoai.io/es/blog/monitor-without-spying/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Lo que dice la investigación sobre las apps de control parental, la supervisión abierta frente a la secreta, y una guía por edades basada en la Academia Americana de Pediatría.</description>
+  </item>
+  <item>
+    <title>Ciberacoso en el grupo de WhatsApp de la clase: qué pueden hacer los padres</title>
+    <link>https://sensoai.io/es/blog/cyberbullying-class-whatsapp-group/</link>
+    <guid isPermaLink="true">https://sensoai.io/es/blog/cyberbullying-class-whatsapp-group/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Cómo aparece el ciberacoso en los grupos de WhatsApp de clase, las señales a vigilar y un plan paso a paso para padres, basado en estudios de Pew y la OMS.</description>
+  </item>
+</channel>
+</rss>

@@ -61,6 +61,12 @@ Support: support@sensoai.io · Privacy: privacy@sensoai.io
 - About Senso: https://sensoai.io/about/
 - Contact: https://sensoai.io/contact/
 - Editorial policy: https://sensoai.io/editorial-policy/
+- Blog: https://sensoai.io/blog/ (RSS: https://sensoai.io/blog/feed.xml)
+  - Why kids don't tell their parents what happens online: https://sensoai.io/blog/why-kids-dont-tell-parents/
+  - Sextortion: what parents need to know: https://sensoai.io/blog/sextortion-what-parents-need-to-know/
+  - Online grooming warning signs: https://sensoai.io/blog/online-grooming-warning-signs/
+  - How to keep your child safe online without spying: https://sensoai.io/blog/monitor-without-spying/
+  - Cyberbullying in the class WhatsApp group: https://sensoai.io/blog/cyberbullying-class-whatsapp-group/
 - Each page is also available in Spanish, French, German, Hebrew and Arabic under /es/, /fr/, /de/, /he/ and /ar/.
 
 ## Legal

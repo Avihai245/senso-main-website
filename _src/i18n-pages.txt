@@ -942,3 +942,10 @@ fr: {base} avec 1 enfant + {extra} pour {n} de plus
 de: {base} inkl. 1 Kind + {extra} für {n} weitere
 he: {base} כולל ילד אחד + {extra} עבור {n} נוספים
 ar: {base} تشمل طفلًا + {extra} مقابل {n} إضافيين
+
+Blog
+es: Blog
+fr: Blog
+de: Blog
+he: בלוג
+ar: المدونة
