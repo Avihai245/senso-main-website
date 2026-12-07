@@ -61,15 +61,15 @@
   --shadow-elevated:0 25px 50px -12px hsl(252 60% 20% / .25);
   --radius:1rem;--radius-card:1.25rem;--ribbon-wave:28px;
   --font-sans:"Assistant",system-ui,sans-serif;--font-display:"Secular One","Assistant",system-ui,sans-serif;
-  --max:1200px;
+  --max:none;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--background);color:var(--foreground);font:400 17px/1.55 var(--font-sans);-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--primary)}
 h1,h2,h3{font-family:var(--font-display);font-weight:400;letter-spacing:0;margin:0;font-synthesis:none}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,72px)}
 .eyebrow{display:inline-block;font:700 13px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-foreground);background:var(--accent);padding:8px 12px;border-radius:999px}
 .lead{font-size:19px;color:var(--muted-foreground);max-width:640px}
 section{padding:64px 0}
@@ -160,7 +160,7 @@ section{padding:64px 0}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
 
 /* Trust strip */
-.strip{padding:28px 0 0}
+.strip{padding-top:28px}
 .strip-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;background:var(--card);border:1px solid var(--border);border-radius:24px;padding:26px 28px;box-shadow:var(--shadow-md)}
 .strip-item b{display:block;font:400 24px/1.1 var(--font-display);color:var(--primary)}
 .strip-item span{font-size:15px;color:var(--muted-foreground)}
@@ -710,6 +710,9 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
   .mobile-menu .btn{margin-top:14px;color:#fff;border:0}
   .mobile-menu .btn-outline{color:var(--primary);border:1.5px solid var(--input)}
 }
+@media (max-width:360px){
+  .ctrl-phone .iphone{transform:scale(.9);transform-origin:top center;margin-bottom:-62px}
+}
 @media (max-width:640px){
   .steps-line{display:none}
   section{padding:48px 0}
@@ -741,7 +744,7 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 </ul>
 </nav>
 <div class="nav-actions">
-<div class="lang" id="langBox"><button aria-expanded="false" aria-haspopup="true" aria-label="اللغة" class="lang-btn" id="langBtn" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg><span data-noi18n="" id="langCur">AR</span></button><ul class="lang-menu" data-noi18n="" id="langMenu"><li><a data-l="en" href="../index.html" hreflang="en" lang="en"><span>English</span><small>EN</small></a></li><li><a data-l="es" href="../es/index.html" hreflang="es" lang="es"><span>Español</span><small>ES</small></a></li><li><a data-l="fr" href="../fr/index.html" hreflang="fr" lang="fr"><span>Français</span><small>FR</small></a></li><li><a data-l="de" href="../de/index.html" hreflang="de" lang="de"><span>Deutsch</span><small>DE</small></a></li><li><a data-l="he" href="../he/index.html" hreflang="he" lang="he"><span>עברית</span><small>HE</small></a></li><li><a aria-current="true" data-l="ar" href="../ar/index.html" hreflang="ar" lang="ar"><span>العربية</span><small>AR</small></a></li></ul></div>
+<div class="lang" id="langBox"><button aria-expanded="false" aria-haspopup="true" aria-label="اللغة" class="lang-btn" id="langBtn" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg><span data-noi18n="" id="langCur">AR</span></button><ul class="lang-menu" data-noi18n="" id="langMenu"><li><a data-l="en" href="../" hreflang="en" lang="en"><span>English</span><small>EN</small></a></li><li><a data-l="es" href="../es/" hreflang="es" lang="es"><span>Español</span><small>ES</small></a></li><li><a data-l="fr" href="../fr/" hreflang="fr" lang="fr"><span>Français</span><small>FR</small></a></li><li><a data-l="de" href="../de/" hreflang="de" lang="de"><span>Deutsch</span><small>DE</small></a></li><li><a data-l="he" href="../he/" hreflang="he" lang="he"><span>עברית</span><small>HE</small></a></li><li><a aria-current="true" data-l="ar" href="../ar/" hreflang="ar" lang="ar"><span>العربية</span><small>AR</small></a></li></ul></div>
 <a class="btn btn-outline btn-sm hide-m" href="https://app.sensoai.io/">تسجيل الدخول</a>
 <a class="btn btn-primary btn-sm hide-m" href="#download">احصل على Senso</a>
 <button aria-controls="mobileMenu" aria-expanded="false" aria-label="فتح القائمة" class="menu-btn" id="menuBtn">
@@ -1272,9 +1275,8 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
   // initial language
   (function(){var page=document.documentElement.getAttribute('data-page-lang');
     if(page){setLang(page,false);
-      if(page==='en'){var q=null,pref=null;try{q=new URLSearchParams(location.search).get('lang');pref=localStorage.getItem('senso.site.lang')}catch(e){}
-        var want=q||pref;
-        if(!want){var nl=(navigator.languages||[navigator.language||'en']);for(var i=0;i<nl.length&&!want;i++){var c=String(nl[i]).slice(0,2).toLowerCase();if(c==='iw')c='he';if(LANGS.some(function(x){return x[0]===c}))want=c}}
+      // English is the default: no automatic redirect by browser language or saved choice; only an explicit ?lang=xx link switches
+      if(page==='en'){var want=null;try{want=new URLSearchParams(location.search).get('lang')}catch(e){}
         if(want&&want!=='en'){var a=langMenu.querySelector('a[data-l="'+want+'"]');if(a)location.replace(a.href+location.hash)}}
       return}
     var l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('senso.site.lang')}catch(e){}
