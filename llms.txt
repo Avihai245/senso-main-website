@@ -52,6 +52,17 @@ Support: support@sensoai.io · Privacy: privacy@sensoai.io
 - Premium: $79/month. Up to 5,000 messages per child a month, WhatsApp, advanced AI assistant, priority support, advanced analytics and alerts.
 - Additional children: +$18 each for children 2–3, +$15 each for children 4–11. Cancel anytime.
 
+## Pages
+
+- How Senso works: https://sensoai.io/how-it-works/
+- What parents see, and what stays private: https://sensoai.io/privacy/
+- Pricing: https://sensoai.io/pricing/
+- FAQ: https://sensoai.io/faq/
+- About Senso: https://sensoai.io/about/
+- Contact: https://sensoai.io/contact/
+- Editorial policy: https://sensoai.io/editorial-policy/
+- Each page is also available in Spanish, French, German, Hebrew and Arabic under /es/, /fr/, /de/, /he/ and /ar/.
+
 ## Legal
 
 - Privacy Policy: https://app.sensoai.io/privacy

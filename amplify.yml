@@ -4,6 +4,7 @@ frontend:
     build:
       commands:
         - echo "Static site - no build step required"
+        - rm -rf _src
   artifacts:
     baseDirectory: /
     files:
