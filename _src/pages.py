@@ -3,7 +3,7 @@ Elements with data-t are translated as one string (their inner HTML), so links a
 inside the sentence. Placeholders: {HOME} = language home, {URL:slug} = page in the same language."""
 
 MODIFIED = '2026-12-07'
-CSS_VERSION = '3'
+CSS_VERSION = '4'
 
 APP = 'https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651'
 PLAY = 'https://play.google.com/store/apps/details?id=com.app.senso'
@@ -100,10 +100,6 @@ html[dir="rtl"] .qa-item summary{padding:18px 20px 18px 52px}
 .pg .calc{margin:22px 0 30px}
 @media (max-width:1024px){.pg-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.pg-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.pg-table{min-width:0;font-size:14.5px}.pg-table th,.pg-table td{padding:11px 10px}.pg-table td.num,.pg-table th.num{white-space:normal}.pg-grid,.pg-grid.three,.pg-flow{grid-template-columns:1fr}.pg-sec{padding:36px 0}.pg-hero .answer{font-size:17.5px}}
-/* footer with the extra "Senso" column */
-.f-grid{grid-template-columns:1.4fr repeat(4,minmax(0,1fr))}
-@media (max-width:1024px){.f-grid{grid-template-columns:1fr 1fr}}
-@media (max-width:640px){.f-grid{grid-template-columns:1fr}}
 """
 
 HOME_FOOTER_CSS = (".f-grid{grid-template-columns:1.4fr repeat(4,minmax(0,1fr))}"
