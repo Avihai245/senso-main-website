@@ -3,7 +3,7 @@ Elements with data-t are translated as one string (their inner HTML), so links a
 inside the sentence. Placeholders: {HOME} = language home, {URL:slug} = page in the same language."""
 
 MODIFIED = '2026-12-07'
-CSS_VERSION = '2'
+CSS_VERSION = '3'
 
 APP = 'https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651'
 PLAY = 'https://play.google.com/store/apps/details?id=com.app.senso'
