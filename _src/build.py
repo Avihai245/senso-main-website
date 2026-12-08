@@ -318,6 +318,9 @@ def write_css():
     open(os.path.join(ROOT, 'assets', 'pages.css'), 'w').write(P.CSS)
 
 
+OLD_HOME_CSS = ".f-grid{grid-template-columns:1.4fr repeat(4,minmax(0,1fr))}@media (max-width:1024px){.f-grid{grid-template-columns:1fr 1fr}}@media (max-width:640px){.f-grid{grid-template-columns:1fr}}"
+
+
 def add_footer_to_homepages():
     """Adds the 'Senso' footer column (About, Contact, FAQ, Blog, Editorial policy) to each homepage."""
     for lang, _ in LANGS:
@@ -332,8 +335,9 @@ def add_footer_to_homepages():
                 print('footer marker not found', lang)
                 continue
             s = s[:i] + footer_column(lang) + s[i:]
-        s = s.replace(P.HOME_FOOTER_CSS, '')
-        s = s.replace('</style>', P.HOME_FOOTER_CSS + '</style>', 1)
+        s = re.sub(r'/\*senso-home\*/.*?/\*/senso-home\*/', '', s, flags=re.S)
+        s = s.replace(OLD_HOME_CSS, '')
+        s = s.replace('</style>', '/*senso-home*/' + P.HOME_FOOTER_CSS + '/*/senso-home*/</style>', 1)
         open(f, 'w').write(s)
 
 
@@ -353,11 +357,11 @@ def sitemap():
 
 
 if __name__ == '__main__':
+    add_footer_to_homepages()
     write_css()
     for page in P.PAGES:
         for lang, locale in LANGS:
             build(page, lang, locale)
-    add_footer_to_homepages()
     sitemap()
     if hasattr(P, 'after_build'):
         P.after_build(ROOT, t, LANGS, url, abs_url)
