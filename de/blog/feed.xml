@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Der Senso-Blog</title>
+  <link>https://sensoai.io/de/blog/</link>
+  <atom:link href="https://sensoai.io/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Klare, forschungsbasierte Ratgeber zu Cybermobbing, Grooming, Sextortion und wie Sie Kinder online schützen, ohne sie auszuspionieren.</description>
+  <language>de</language>
+  <item>
+    <title>Warum Kinder ihren Eltern nicht erzählen, was online passiert, und wie sich das ändern lässt</title>
+    <link>https://sensoai.io/de/blog/why-kids-dont-tell-parents/</link>
+    <guid isPermaLink="true">https://sensoai.io/de/blog/why-kids-dont-tell-parents/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Die meisten Kinder melden schlechte Online-Erfahrungen nicht. Die Gründe laut Forschung, von der Angst ums Handy bis zur Scham, und was Eltern tun können.</description>
+  </item>
+  <item>
+    <title>Sextortion: Was Eltern wissen müssen und was sofort zu tun ist</title>
+    <link>https://sensoai.io/de/blog/sextortion-what-parents-need-to-know/</link>
+    <guid isPermaLink="true">https://sensoai.io/de/blog/sextortion-what-parents-need-to-know/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Sextortion ist Erpressung mit Bildern eines Kindes. Wie sie beginnt, die Warnzeichen und die Schritte, die NCMEC und FBI empfehlen, wenn es Ihr Kind trifft.</description>
+  </item>
+  <item>
+    <title>Cybergrooming: Die Warnzeichen, die alle Eltern kennen sollten</title>
+    <link>https://sensoai.io/de/blog/online-grooming-warning-signs/</link>
+    <guid isPermaLink="true">https://sensoai.io/de/blog/online-grooming-warning-signs/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Was Cybergrooming ist, wie es meist abläuft, auf welche Warnzeichen Sie achten sollten und was Sie bei einem Verdacht tun, basierend auf Thorn und NCMEC.</description>
+  </item>
+  <item>
+    <title>Kinder online schützen, ohne sie auszuspionieren</title>
+    <link>https://sensoai.io/de/blog/monitor-without-spying/</link>
+    <guid isPermaLink="true">https://sensoai.io/de/blog/monitor-without-spying/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Was die Forschung über Kinderschutz-Apps, offene und heimliche Überwachung sagt, und ein Leitfaden nach Alter auf Basis der American Academy of Pediatrics.</description>
+  </item>
+  <item>
+    <title>Cybermobbing in der WhatsApp-Klassengruppe: Was Eltern tun können</title>
+    <link>https://sensoai.io/de/blog/cyberbullying-class-whatsapp-group/</link>
+    <guid isPermaLink="true">https://sensoai.io/de/blog/cyberbullying-class-whatsapp-group/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Wie Cybermobbing in WhatsApp-Klassengruppen aussieht, auf welche Anzeichen Sie achten sollten und ein Schritt-für-Schritt-Plan, basierend auf Pew und WHO.</description>
+  </item>
+</channel>
+</rss>

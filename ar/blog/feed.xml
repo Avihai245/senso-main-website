@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>مدونة Senso</title>
+  <link>https://sensoai.io/ar/blog/</link>
+  <atom:link href="https://sensoai.io/ar/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>أدلة واضحة مبنية على الأبحاث حول التنمر الإلكتروني والاستدراج والابتزاز الجنسي وحماية الأطفال على الإنترنت دون التجسس عليهم.</description>
+  <language>ar</language>
+  <item>
+    <title>لماذا لا يخبر الأطفال آباءهم بما يحدث لهم على الإنترنت، وكيف نغيّر ذلك</title>
+    <link>https://sensoai.io/ar/blog/why-kids-dont-tell-parents/</link>
+    <guid isPermaLink="true">https://sensoai.io/ar/blog/why-kids-dont-tell-parents/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>معظم الأطفال لا يبلّغون عن تجاربهم السيئة على الإنترنت. الأسباب التي تكشفها الأبحاث، من الخوف من خسارة الهاتف إلى الخجل، وما يمكن للآباء فعله.</description>
+  </item>
+  <item>
+    <title>الابتزاز الجنسي: ما يجب أن يعرفه الآباء وما يجب فعله فورًا</title>
+    <link>https://sensoai.io/ar/blog/sextortion-what-parents-need-to-know/</link>
+    <guid isPermaLink="true">https://sensoai.io/ar/blog/sextortion-what-parents-need-to-know/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>الابتزاز الجنسي هو ابتزاز طفل بصوره. كيف يبدأ، وعلامات التحذير، والخطوات التي يوصي بها NCMEC ومكتب التحقيقات الفيدرالي إذا حدث لطفلك.</description>
+  </item>
+  <item>
+    <title>الاستدراج عبر الإنترنت: علامات التحذير التي يجب أن يعرفها كل والد</title>
+    <link>https://sensoai.io/ar/blog/online-grooming-warning-signs/</link>
+    <guid isPermaLink="true">https://sensoai.io/ar/blog/online-grooming-warning-signs/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>ما هو الاستدراج عبر الإنترنت، وكيف يحدث عادةً، وعلامات التحذير، وماذا تفعل إذا كنت قلقًا، استنادًا إلى أبحاث Thorn وNCMEC.</description>
+  </item>
+  <item>
+    <title>كيف تحمي طفلك على الإنترنت دون أن تتجسس عليه</title>
+    <link>https://sensoai.io/ar/blog/monitor-without-spying/</link>
+    <guid isPermaLink="true">https://sensoai.io/ar/blog/monitor-without-spying/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>ماذا تقول الأبحاث عن تطبيقات الرقابة الأبوية، والمراقبة العلنية مقابل السرية، ودليل حسب العمر مبني على توصيات الأكاديمية الأمريكية لطب الأطفال.</description>
+  </item>
+  <item>
+    <title>التنمر الإلكتروني في مجموعة واتساب الصف: ماذا يمكن للآباء أن يفعلوا</title>
+    <link>https://sensoai.io/ar/blog/cyberbullying-class-whatsapp-group/</link>
+    <guid isPermaLink="true">https://sensoai.io/ar/blog/cyberbullying-class-whatsapp-group/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>كيف يظهر التنمر الإلكتروني في مجموعات واتساب المدرسية، والعلامات التي يجب الانتباه إليها، وخطة عملية للآباء خطوة بخطوة، استنادًا إلى أبحاث Pew ومنظمة الصحة العالمية.</description>
+  </item>
+</channel>
+</rss>

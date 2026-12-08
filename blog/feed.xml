@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>The Senso Blog</title>
+  <link>https://sensoai.io/blog/</link>
+  <atom:link href="https://sensoai.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Clear, research-backed guides for parents on cyberbullying, grooming, sextortion and keeping kids safe online without spying.</description>
+  <language>en</language>
+  <item>
+    <title>Why kids don’t tell their parents what happens online, and how to change that</title>
+    <link>https://sensoai.io/blog/why-kids-dont-tell-parents/</link>
+    <guid isPermaLink="true">https://sensoai.io/blog/why-kids-dont-tell-parents/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Most children don’t report bad experiences online. The reasons research finds, from fear of losing the phone to shame, and what parents can do about it.</description>
+  </item>
+  <item>
+    <title>Sextortion: what parents need to know, and what to do right away</title>
+    <link>https://sensoai.io/blog/sextortion-what-parents-need-to-know/</link>
+    <guid isPermaLink="true">https://sensoai.io/blog/sextortion-what-parents-need-to-know/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Sextortion is blackmail with a child’s images. How it starts, the red flags, and the steps NCMEC and the FBI recommend if it happens to your child.</description>
+  </item>
+  <item>
+    <title>Online grooming: the warning signs every parent should know</title>
+    <link>https://sensoai.io/blog/online-grooming-warning-signs/</link>
+    <guid isPermaLink="true">https://sensoai.io/blog/online-grooming-warning-signs/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>What online grooming is, how it usually unfolds, the warning signs to watch for and what to do if you’re worried, based on Thorn and NCMEC research.</description>
+  </item>
+  <item>
+    <title>How to keep your child safe online without spying on them</title>
+    <link>https://sensoai.io/blog/monitor-without-spying/</link>
+    <guid isPermaLink="true">https://sensoai.io/blog/monitor-without-spying/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>What research says about parental control apps, open versus secret monitoring, and an age-by-age guide based on American Academy of Pediatrics advice.</description>
+  </item>
+  <item>
+    <title>Cyberbullying in the class WhatsApp group: what parents can do</title>
+    <link>https://sensoai.io/blog/cyberbullying-class-whatsapp-group/</link>
+    <guid isPermaLink="true">https://sensoai.io/blog/cyberbullying-class-whatsapp-group/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>How cyberbullying shows up in class WhatsApp groups, the signs to watch for, and a step-by-step plan for parents, based on Pew and WHO research.</description>
+  </item>
+</channel>
+</rss>

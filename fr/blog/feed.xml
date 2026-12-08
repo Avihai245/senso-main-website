@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Le blog Senso</title>
+  <link>https://sensoai.io/fr/blog/</link>
+  <atom:link href="https://sensoai.io/fr/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Des guides clairs et fondés sur la recherche sur le cyberharcèlement, le grooming, la sextorsion et la sécurité des enfants en ligne sans les espionner.</description>
+  <language>fr</language>
+  <item>
+    <title>Pourquoi les enfants ne racontent pas à leurs parents ce qui leur arrive en ligne, et comment changer cela</title>
+    <link>https://sensoai.io/fr/blog/why-kids-dont-tell-parents/</link>
+    <guid isPermaLink="true">https://sensoai.io/fr/blog/why-kids-dont-tell-parents/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>La plupart des enfants ne signalent pas leurs mauvaises expériences en ligne. Les raisons trouvées par la recherche, de la peur de perdre le téléphone à la honte, et que faire.</description>
+  </item>
+  <item>
+    <title>Sextorsion : ce que les parents doivent savoir, et que faire tout de suite</title>
+    <link>https://sensoai.io/fr/blog/sextortion-what-parents-need-to-know/</link>
+    <guid isPermaLink="true">https://sensoai.io/fr/blog/sextortion-what-parents-need-to-know/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>La sextorsion, c’est du chantage avec les images d’un enfant. Comment elle commence, les signaux d’alerte et les étapes recommandées par le NCMEC et le FBI.</description>
+  </item>
+  <item>
+    <title>Pédopiégeage en ligne : les signaux d’alerte que tout parent devrait connaître</title>
+    <link>https://sensoai.io/fr/blog/online-grooming-warning-signs/</link>
+    <guid isPermaLink="true">https://sensoai.io/fr/blog/online-grooming-warning-signs/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Ce qu’est le pédopiégeage (grooming) en ligne, comment il se déroule, les signaux d’alerte et que faire si vous êtes inquiet, d’après Thorn et le NCMEC.</description>
+  </item>
+  <item>
+    <title>Protéger son enfant en ligne sans l’espionner</title>
+    <link>https://sensoai.io/fr/blog/monitor-without-spying/</link>
+    <guid isPermaLink="true">https://sensoai.io/fr/blog/monitor-without-spying/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Ce que dit la recherche sur les applications de contrôle parental, la surveillance ouverte ou secrète, et un guide par âge d’après l’Académie américaine de pédiatrie.</description>
+  </item>
+  <item>
+    <title>Cyberharcèlement dans le groupe WhatsApp de la classe : que peuvent faire les parents ?</title>
+    <link>https://sensoai.io/fr/blog/cyberbullying-class-whatsapp-group/</link>
+    <guid isPermaLink="true">https://sensoai.io/fr/blog/cyberbullying-class-whatsapp-group/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Comment le cyberharcèlement se manifeste dans les groupes WhatsApp de classe, les signes à surveiller et un plan étape par étape, d’après Pew et l’OMS.</description>
+  </item>
+</channel>
+</rss>

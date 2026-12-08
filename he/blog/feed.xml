@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>הבלוג של Senso</title>
+  <link>https://sensoai.io/he/blog/</link>
+  <atom:link href="https://sensoai.io/he/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>מדריכים ברורים ומבוססי מחקר על בריונות ברשת, גרומינג, סחטנות מינית ושמירה על ילדים ברשת בלי לרגל אחריהם.</description>
+  <language>he</language>
+  <item>
+    <title>למה ילדים לא מספרים להורים מה קורה להם ברשת, ואיך משנים את זה</title>
+    <link>https://sensoai.io/he/blog/why-kids-dont-tell-parents/</link>
+    <guid isPermaLink="true">https://sensoai.io/he/blog/why-kids-dont-tell-parents/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>רוב הילדים לא מדווחים על חוויות רעות ברשת. הסיבות שהמחקר מוצא, מהפחד לאבד את הטלפון ועד בושה, ומה הורים יכולים לעשות.</description>
+  </item>
+  <item>
+    <title>סחטנות מינית (סקסטורשן): מה הורים צריכים לדעת ומה עושים מיד</title>
+    <link>https://sensoai.io/he/blog/sextortion-what-parents-need-to-know/</link>
+    <guid isPermaLink="true">https://sensoai.io/he/blog/sextortion-what-parents-need-to-know/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>סחטנות מינית היא סחיטה באמצעות תמונות של ילד. איך היא מתחילה, סימני האזהרה, והצעדים ש-NCMEC וה-FBI ממליצים עליהם אם זה קורה לילד שלכם.</description>
+  </item>
+  <item>
+    <title>גרומינג ברשת: סימני האזהרה שכל הורה צריך להכיר</title>
+    <link>https://sensoai.io/he/blog/online-grooming-warning-signs/</link>
+    <guid isPermaLink="true">https://sensoai.io/he/blog/online-grooming-warning-signs/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>מה זה גרומינג ברשת, איך הוא מתפתח בדרך כלל, לאילו סימני אזהרה לשים לב ומה לעשות אם אתם מודאגים, על בסיס מחקרי Thorn ו-NCMEC.</description>
+  </item>
+  <item>
+    <title>איך לשמור על הילד ברשת בלי לרגל אחריו</title>
+    <link>https://sensoai.io/he/blog/monitor-without-spying/</link>
+    <guid isPermaLink="true">https://sensoai.io/he/blog/monitor-without-spying/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>מה המחקר אומר על אפליקציות פיקוח הורים, פיקוח גלוי מול פיקוח סמוי, ומדריך לפי גילים על בסיס האקדמיה האמריקאית לרפואת ילדים.</description>
+  </item>
+  <item>
+    <title>בריונות ברשת בקבוצת הוואטסאפ של הכיתה: מה הורים יכולים לעשות</title>
+    <link>https://sensoai.io/he/blog/cyberbullying-class-whatsapp-group/</link>
+    <guid isPermaLink="true">https://sensoai.io/he/blog/cyberbullying-class-whatsapp-group/</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    <description>איך נראית בריונות ברשת בקבוצות הוואטסאפ של הכיתה, לאילו סימנים לשים לב, ותוכנית פעולה להורים צעד אחר צעד, על בסיס מחקרי Pew וארגון הבריאות העולמי.</description>
+  </item>
+</channel>
+</rss>

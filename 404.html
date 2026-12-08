@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7BECKVTMK3"></script>
+<script src="/analytics.js"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Senso</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3b2aa8">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+:root{--bg:hsl(257 47% 97%);--ink:hsl(252 44% 14%);--muted:hsl(251 18% 38%);--primary:hsl(248 60% 41%);--input:hsl(256 49% 89%);--grad:linear-gradient(90deg,#3B2AA8 0%,#6D3FD9 55%,#B13BC9 100%);--ribbon:linear-gradient(105deg,#E8613F 0%,#B13BC9 28%,#6D3FD9 62%,#2E2A9E 100%)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Assistant",system-ui,sans-serif}
+header{padding:20px clamp(20px,4vw,72px)}
+.logo{display:inline-flex;align-items:baseline;text-decoration:none;color:var(--primary);direction:ltr}
+.logo img{height:30px;width:auto}
+.logo span{font:400 29px/1 "Secular One","Assistant",sans-serif;margin-left:.06em;letter-spacing:.02em}
+main{flex:1;display:grid;place-items:center;padding:24px clamp(20px,4vw,72px) 72px;text-align:center}
+.code{font:400 clamp(96px,18vw,180px)/1 "Secular One","Assistant",sans-serif;background-image:var(--ribbon);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font:400 clamp(28px,4vw,40px)/1.15 "Secular One","Assistant",sans-serif;margin:8px 0 10px}
+p{color:var(--muted);margin:0 auto 28px;max-width:520px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 26px;border-radius:999px;font:700 16px/1 "Assistant",sans-serif;text-decoration:none}
+.btn:focus-visible{outline:3px solid hsl(258 67% 55%);outline-offset:3px}
+.primary{background-image:var(--grad);color:#fff}
+.outline{background:#fff;color:var(--primary);border:1.5px solid var(--input)}
+nav{margin-top:36px;display:flex;gap:8px 18px;justify-content:center;flex-wrap:wrap;font-size:15px}
+nav a{color:var(--primary)}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/" aria-label="Senso home"><img src="/assets/senso-mark.png" alt="" width="254" height="323"><span aria-hidden="true">enso</span></a></header>
+<main>
+  <div>
+    <div class="code" aria-hidden="true">404</div>
+    <h1 id="t">This page doesn't exist</h1>
+    <p id="d">The link may be old or mistyped. Everything about Senso is one click away.</p>
+    <div class="actions">
+      <a class="btn primary" id="home" href="/">Go to the homepage</a>
+      <a class="btn outline" id="login" href="https://app.sensoai.io/">Log in</a>
+    </div>
+    <nav aria-label="Languages">
+      <a href="/" hreflang="en" lang="en">English</a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+      <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/he/" hreflang="he" lang="he">עברית</a>
+      <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+    </nav>
+  </div>
+</main>
+<script>
+(function(){
+  var T={
+    es:["Esta página no existe","Puede que el enlace sea antiguo o tenga un error. Todo sobre Senso está a un clic.","Ir al inicio","Iniciar sesión"],
+    fr:["Cette page n'existe pas","Le lien est peut-être ancien ou mal saisi. Tout sur Senso est à un clic.","Aller à l'accueil","Se connecter"],
+    de:["Diese Seite gibt es nicht","Der Link ist vielleicht veraltet oder falsch geschrieben. Alles über Senso ist nur einen Klick entfernt.","Zur Startseite","Anmelden"],
+    he:["העמוד הזה לא קיים","ייתכן שהקישור ישן או שיש בו טעות. כל מה שצריך על Senso נמצא במרחק לחיצה.","לדף הבית","התחברות"],
+    ar:["هذه الصفحة غير موجودة","ربما يكون الرابط قديمًا أو به خطأ. كل ما يخص Senso على بُعد نقرة.","الصفحة الرئيسية","تسجيل الدخول"]
+  };
+  var m=location.pathname.match(/^\/(es|fr|de|he|ar)(\/|$)/),l=m&&m[1];
+  if(!l){var nl=(navigator.languages||[navigator.language||'en']);for(var i=0;i<nl.length&&!l;i++){var c=String(nl[i]).slice(0,2).toLowerCase();if(c==='iw')c='he';if(T[c])l=c}}
+  if(!l||!T[l])return;
+  var x=T[l];document.documentElement.lang=l;document.documentElement.dir=(l==='he'||l==='ar')?'rtl':'ltr';
+  document.getElementById('t').textContent=x[0];document.getElementById('d').textContent=x[1];
+  var h=document.getElementById('home');h.textContent=x[2];h.href='/'+l+'/';
+  document.getElementById('login').textContent=x[3];
+})();
+</script>
+</body>
+</html>
