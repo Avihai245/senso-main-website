@@ -326,7 +326,7 @@ footer a:hover{color:#fff}
 .tk .dot{width:8px;height:8px}
 /* steps connector */
 .steps{position:relative}
-.steps-line{position:absolute;left:8%;right:8%;top:50px;height:40px;pointer-events:none;z-index:0}
+.steps-line{position:absolute;left:8%;right:8%;width:84%;top:50px;height:40px;pointer-events:none;z-index:0}
 .steps-line path{stroke:url(#lineGrad);stroke-width:3;fill:none;stroke-dasharray:1000;stroke-dashoffset:1000}
 .steps.in-view .steps-line path{animation:drawLine 2.2s ease-out forwards}
 .step{z-index:1}
@@ -727,6 +727,35 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* ===== Web sign-up CTA ===== */
+.hero-ctas{align-items:center}
+.btn-lg{height:56px;padding:0 30px;font-size:17px}
+.btn .arr{flex:none;transition:transform .15s ease}
+.btn:hover .arr{transform:translateX(3px)}
+[dir=rtl] .btn .arr{transform:scaleX(-1)}
+[dir=rtl] .btn:hover .arr{transform:scaleX(-1) translateX(3px)}
+.hero-sub{margin:-14px 0 0;font-size:15px;color:var(--muted-foreground)}
+.hero-sub a{color:var(--primary);font-weight:700;text-decoration:none;white-space:nowrap}
+.hero-sub a:hover{text-decoration:underline}
+.hero-sub .sep{margin:0 6px;opacity:.5}
+.sticky-cta{display:none}
+@media (max-width:860px){
+  .sticky-cta{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:hsl(257 47% 97% / .94);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-top:1px solid var(--border);box-shadow:0 -8px 24px -12px rgba(40,20,100,.25);transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+  .sticky-cta.show{transform:none;visibility:visible;transition:transform .25s ease}
+  .sticky-cta .btn{flex:1 1 0;width:auto;height:48px;margin:0;padding:0 14px}
+  .sticky-cta .btn-primary{flex-grow:1.6}
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+}
+@media (max-width:640px){
+  .hero-ctas .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){.sticky-cta,.sticky-cta.show{transition:none}}
+@media (max-width:1240px) and (min-width:861px){.nav-get{display:none}}
+.nav-links a{white-space:nowrap}
+@media (max-width:1100px) and (min-width:861px){.nav-links{gap:16px}.nav-links a{font-size:15px}.nav-actions{gap:8px}.nav-actions .btn-sm{padding:0 14px}}
+@media (max-width:1000px) and (min-width:861px){.nav-links{gap:12px}.nav-links a{font-size:14px}.nav{gap:12px}}
+@media (max-width:920px) and (min-width:861px){.nav-links{gap:10px}.nav-actions .btn-sm{padding:0 12px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -745,8 +774,9 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 </nav>
 <div class="nav-actions">
 <div class="lang" id="langBox"><button aria-expanded="false" aria-haspopup="true" aria-label="Sprache" class="lang-btn" id="langBtn" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg><span data-noi18n="" id="langCur">DE</span></button><ul class="lang-menu" data-noi18n="" id="langMenu"><li><a data-l="en" href="../" hreflang="en" lang="en"><span>English</span><small>EN</small></a></li><li><a data-l="es" href="../es/" hreflang="es" lang="es"><span>Español</span><small>ES</small></a></li><li><a data-l="fr" href="../fr/" hreflang="fr" lang="fr"><span>Français</span><small>FR</small></a></li><li><a aria-current="true" data-l="de" href="../de/" hreflang="de" lang="de"><span>Deutsch</span><small>DE</small></a></li><li><a data-l="he" href="../he/" hreflang="he" lang="he"><span>עברית</span><small>HE</small></a></li><li><a data-l="ar" href="../ar/" hreflang="ar" lang="ar"><span>العربية</span><small>AR</small></a></li></ul></div>
-<a class="btn btn-outline btn-sm hide-m" href="https://app.sensoai.io/">Anmelden</a>
-<a class="btn btn-primary btn-sm hide-m" href="#download">Senso holen</a>
+<a class="btn btn-outline btn-sm hide-m" data-cta="login_header" href="https://app.sensoai.io/login">Anmelden</a>
+<a class="btn btn-outline btn-sm hide-m nav-get" href="#download">Senso holen</a>
+<a class="btn btn-primary btn-sm hide-m" data-cta="signup_header" href="https://app.sensoai.io/signup">Registrieren</a>
 <button aria-controls="mobileMenu" aria-expanded="false" aria-label="Menü öffnen" class="menu-btn" id="menuBtn">
 <svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="22"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
 </button>
@@ -754,8 +784,9 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 </div>
 <div class="mobile-menu" id="mobileMenu">
 <a href="#how">So funktioniert's</a><a href="#features">Funktionen</a><a href="#privacy">Datenschutz</a><a href="#control">Einstellungen</a><a href="#pricing">Preise</a><a href="#faq">FAQ</a>
-<a class="btn btn-outline" href="https://app.sensoai.io/">Anmelden</a>
-<a class="btn btn-primary" href="#download">Senso holen</a>
+<a class="btn btn-primary" data-cta="signup_menu" href="https://app.sensoai.io/signup">Registrieren</a>
+<a class="btn btn-outline" data-cta="login_menu" href="https://app.sensoai.io/login">Anmelden</a>
+<a class="btn btn-outline" href="#download">Senso holen</a>
 </div>
 </header>
 <main>
@@ -766,15 +797,11 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 <span class="eyebrow">KI-Sicherheit für Familien</span>
 <h1 id="hero-title">Wissen, wann Ihr Kind <span class="grad">Sie braucht.</span></h1>
 <p class="lead">Senso behält die WhatsApp-Chats und -Gruppen Ihres Kindes im Hintergrund im Blick und meldet sich nur, wenn es darauf ankommt: bei Mobbing, Belästigung oder einem gefährlichen Kontakt. Sie sehen das riskante Gespräch, nicht die alltäglichen Chats Ihres Kindes.</p>
-<div aria-label="Senso herunterladen" class="stores">
-<a class="store" href="https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651" rel="noopener" target="_blank">
-<img alt="" decoding="async" height="96" src="../assets/apple_logo.png" width="96"/><span><small>Laden im</small><b>App Store</b></span>
-</a>
-<a class="store" href="https://play.google.com/store/apps/details?id=com.app.senso" rel="noopener" target="_blank">
-<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4.2 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l9.2-9.6-9.2-9.6zm10.4 10.8L5.6 22.6l11-6.3-2-3.1zm4.6-3.2-2.5-1.4-2.4 3.4 2.4 3.4 2.5-1.4c1.2-.7 1.2-3.3 0-4zM5.6 1.4l9 9.4 2-3.1-11-6.3z" fill="#fff"></path></svg>
-<span><small>Jetzt bei</small><b>Google Play</b></span>
-</a>
+<div class="hero-ctas">
+<a class="btn btn-primary btn-lg" data-cta="signup_hero" href="https://app.sensoai.io/signup">Konto erstellen<svg aria-hidden="true" class="arr" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn-outline btn-lg" data-cta="login_hero" href="https://app.sensoai.io/login">Anmelden</a>
 </div>
+<p class="hero-sub">Registrierung mit Google, Apple oder E-Mail. Lieber die App? <a href="https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651" rel="noopener" target="_blank">App Store</a><span aria-hidden="true" class="sep">·</span><a href="https://play.google.com/store/apps/details?id=com.app.senso" rel="noopener" target="_blank">Google Play</a></p>
 <div class="hero-note">
 <span><svg class="tick" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>In Minuten eingerichtet</span></span>
 <span><svg class="tick" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Jederzeit kündbar</span></span>
@@ -1014,7 +1041,7 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 <li><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Grundlegende Überwachung und Hinweise</span></li>
 <li><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Basis-Support</span></li>
 </ul>
-<a class="btn btn-outline" href="#download">Loslegen</a>
+<a class="btn btn-outline" data-cta="signup_pricing_starter" href="https://app.sensoai.io/signup">Loslegen</a>
 </div>
 <div class="plan popular reveal">
 <span class="tag">AM BELIEBTESTEN</span>
@@ -1028,7 +1055,7 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 <li><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Erweiterter Support</span></li>
 <li><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Erweiterte Berichte pro Kind</span></li>
 </ul>
-<a class="btn btn-primary" href="#download">Loslegen</a>
+<a class="btn btn-primary" data-cta="signup_pricing_family" href="https://app.sensoai.io/signup">Loslegen</a>
 </div>
 <div class="plan reveal">
 <h3>Premium</h3><p class="for">Für besonders vernetzte Kinder.</p>
@@ -1041,7 +1068,7 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 <li><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Priorisierter Support</span></li>
 <li><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span>Erweiterte Analysen und Hinweise</span></li>
 </ul>
-<a class="btn btn-outline" href="#download">Loslegen</a>
+<a class="btn btn-outline" data-cta="signup_pricing_premium" href="https://app.sensoai.io/signup">Loslegen</a>
 </div>
 </div>
 <p class="price-notes">Preise in USD, monatliche Abrechnung. Kind 2–3: je +$18 · Kind 4–11: je +$15. Jederzeit kündbar. <a href="https://app.sensoai.io/subscriptions">Abobedingungen</a></p>
@@ -1073,7 +1100,7 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 <div class="cta-box reveal">
 <div class="stores-wrap" style="position:relative;z-index:1">
 <h2 id="cta-title">Beruhigung ist nur einen Download entfernt.</h2>
-<p>Holen Sie sich Senso für iPhone oder Android, oder <a href="https://app.sensoai.io/" style="color:#fff;font-weight:700">melden Sie sich im Web an</a>.</p>
+<p>Holen Sie sich Senso für iPhone oder Android, oder <a href="https://app.sensoai.io/login" style="color:#fff;font-weight:700">melden Sie sich im Web an</a>.</p>
 <div class="stores">
 <a class="store" href="https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651" rel="noopener" target="_blank"><img alt="" decoding="async" height="96" loading="lazy" src="../assets/apple_logo.png" width="96"/><span><small>Laden im</small><b>App Store</b></span></a>
 <a class="store" href="https://play.google.com/store/apps/details?id=com.app.senso" rel="noopener" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4.2 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l9.2-9.6-9.2-9.6zm10.4 10.8L5.6 22.6l11-6.3-2-3.1zm4.6-3.2-2.5-1.4-2.4 3.4 2.4 3.4 2.5-1.4c1.2-.7 1.2-3.3 0-4zM5.6 1.4l9 9.4 2-3.1-11-6.3z" fill="#fff"></path></svg><span><small>Jetzt bei</small><b>Google Play</b></span></a>
@@ -1097,13 +1124,17 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
 <a aria-label="Senso Startseite" class="logo" href="#top"><img alt="" decoding="async" height="323" loading="lazy" src="../assets/senso-mark.png" style="height:28px" width="254"/><span aria-hidden="true" style="font-size:27px">enso</span></a>
 <p style="margin:16px 0 0;max-width:300px">KI-Sicherheit für Familien. Senso sagt Eltern, wann ihr Kind sie braucht, und hält alles andere privat.</p>
 </div>
-<div><h4>Produkt</h4><ul><li><a href="#how">So funktioniert's</a></li><li><a href="#features">Funktionen</a></li><li><a href="#pricing">Preise</a></li><li><a href="https://app.sensoai.io/">Anmelden</a></li></ul></div>
+<div><h4>Produkt</h4><ul><li><a href="#how">So funktioniert's</a></li><li><a href="#features">Funktionen</a></li><li><a href="#pricing">Preise</a></li><li><a href="https://app.sensoai.io/login">Anmelden</a></li></ul></div>
 <div><h4>Rechtliches</h4><ul><li><a href="https://app.sensoai.io/privacy">Datenschutzerklärung</a></li><li><a href="https://app.sensoai.io/terms">Nutzungsbedingungen</a></li><li><a href="https://app.sensoai.io/cookies">Cookies</a></li><li><a href="https://app.sensoai.io/subscriptions">Abonnements</a></li><li><a href="https://app.sensoai.io/accessibility">Barrierefreiheit</a></li></ul></div>
 <div><h4>Kontakt</h4><ul><li><a href="mailto:support@sensoai.io">support@sensoai.io</a></li><li><a href="mailto:privacy@sensoai.io">privacy@sensoai.io</a></li><li><a href="https://app.sensoai.io/support">Hilfe-Center</a></li><li><a href="https://app.sensoai.io/delete-account">Konto löschen</a></li><li><a class="f-ig" href="https://www.instagram.com/senso_ai_app/" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r=".8"></circle></svg>@senso_ai_app <svg aria-label="Verifiziert" class="vbadge" role="img" viewbox="0 0 40 40"><path d="M19.998 3.094 14.638 0l-2.972 5.15H5.432v6.354L0 14.64 3.094 20 0 25.359l5.432 3.137v5.905h5.975L14.638 40l5.36-3.094L25.358 40l3.232-5.6h6.162v-6.01L40 25.359 36.905 20 40 14.641l-5.248-3.03v-6.46h-6.419L25.358 0l-5.36 3.094Z" fill="#0095f6"></path><path d="M17.2 26.7 11.3 20.8l2.1-2.1 3.8 3.8 9.4-9.4 2.1 2.1z" fill="#fff"></path></svg></a></li></ul></div>
 </div>
 <div class="f-bottom"><span>© <span id="yr">2026</span> Senso. Alle Rechte vorbehalten.</span><span>Senso unterstützt Eltern; es ersetzt weder das elterliche Urteil noch professionelle Hilfe.</span></div>
 </div>
 </footer>
+<div aria-hidden="true" aria-label="Bei Senso registrieren" class="sticky-cta" id="stickyCta" role="region">
+<a class="btn btn-outline" data-cta="login_sticky" href="https://app.sensoai.io/login" tabindex="-1">Anmelden</a>
+<a class="btn btn-primary" data-cta="signup_sticky" href="https://app.sensoai.io/signup" tabindex="-1">Registrieren</a>
+</div>
 <script src="../i18n.js"></script>
 <script>
 (function(){
@@ -1290,6 +1321,31 @@ html[dir="rtl"] .am.out{align-self:flex-start}html[dir="rtl"] .am.in{align-self:
     var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);var el=e.target,to=+el.dataset.count,t0=null;function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.5});
     document.querySelectorAll('[data-count]').forEach(function(el){co.observe(el)});
   }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+<script>
+// Web sign-up CTA: keep campaign parameters on links into the app, report CTA clicks, sticky bar on mobile
+(function(){
+  var KEY='senso.site.attr',P=/^(utm_[a-z_]+|gclid|gbraid|wbraid|fbclid|ttclid|msclkid|li_fat_id|ref)$/,attr={},fresh={},has=false;
+  try{attr=JSON.parse(sessionStorage.getItem(KEY)||'{}')||{}}catch(e){attr={}}
+  try{new URLSearchParams(location.search).forEach(function(v,k){if(P.test(k)&&v){fresh[k]=v;has=true}})}catch(e){}
+  if(has){attr=fresh;try{sessionStorage.setItem(KEY,JSON.stringify(attr))}catch(e){}}
+  document.querySelectorAll('a[href^="https://app.sensoai.io/signup"],a[href^="https://app.sensoai.io/login"]').forEach(function(a){
+    try{var u=new URL(a.href);for(var k in attr)if(!u.searchParams.has(k))u.searchParams.set(k,attr[k]);a.href=u.toString()}catch(e){}
+  });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-cta]');if(!a)return;
+    var dl=window.dataLayer=window.dataLayer||[];
+    dl.push({event:'cta_click',cta_id:a.getAttribute('data-cta'),cta_url:a.href,page_language:document.documentElement.lang});
+  });
+  var bar=document.getElementById('stickyCta'),hero=document.querySelector('.hero-ctas');
+  if(bar&&hero&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(en){
+      var on=!en.isIntersecting&&en.boundingClientRect.top<0;
+      bar.classList.toggle('show',on);bar.setAttribute('aria-hidden',on?'false':'true');
+      bar.querySelectorAll('a').forEach(function(x){if(on)x.removeAttribute('tabindex');else x.setAttribute('tabindex','-1')});
+    })}).observe(hero);
+  }
 })();
 </script>
 </body>
