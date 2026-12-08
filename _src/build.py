@@ -212,6 +212,8 @@ def head(lang, locale, page):
     rss = (f'<link rel="alternate" type="application/rss+xml" title="Senso Blog" href="{SITE}{url(lang, "blog")}feed.xml">\n'
            if any(p['slug'] == 'blog' for p in P.PAGES) else '')
     return f'''<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7BECKVTMK3"></script>
+<script src="/analytics.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{H.escape(title)}</title>
 <meta name="description" content="{H.escape(desc)}">
