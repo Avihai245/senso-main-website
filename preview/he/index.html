@@ -1349,6 +1349,8 @@ body{overflow-x:hidden;margin:0}
 @media (max-width:960px) and (min-width:641px){#pricing .pr-rail{grid-template-columns:minmax(0,1fr);max-width:520px}}
 @media (max-width:640px){#pricing .pr-rail>.prc{flex:0 0 min(304px,84vw)!important}}
 
+/* live page: nothing waits for scroll to become readable (the scroll-driven fade left parts dim and blurred) */
+.rv{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
 </style>
 </head>
 <body>
@@ -1545,12 +1547,6 @@ body{overflow-x:hidden;margin:0}
 </div>
 </section>
 
-<section class="sn-sec sn-ppl" id="parents" aria-labelledby="sn-pp">
-<div class="sn-w">
-<div class="sn-head rv"><span class="sn-chap"><i></i>הורים מספרים</span><h2 id="sn-pp" class="sn-h sn-h2">הורים שידעו בזמן.</h2></div>
-<div class="sn-pg rv"><figure class="real"><span class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><small>[תמונה אמיתית]</small></span><blockquote>קיבלתי התראה על החרמה בקבוצת הכיתה. נכנסתי לתמונה באותו ערב, ותוך כמה ימים הכול הסתדר.</blockquote><figcaption>הורה ב-Senso · פרטים שונו, נוסח לאישור</figcaption></figure><figure class="slot"><span class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><small>[תמונה אמיתית]</small></span><blockquote>[כאן ייכנסו מילים של הורה אמיתי: לכתוב ולאשר]</blockquote><figcaption>[שם, הורה לילד בן X]</figcaption></figure><figure class="slot"><span class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><small>[תמונה אמיתית]</small></span><blockquote>[כאן ייכנסו מילים של הורה אמיתי: לכתוב ולאשר]</blockquote><figcaption>[שם, הורה לילד בן X]</figcaption></figure></div>
-</div>
-</section>
 <section aria-labelledby="price-title" id="pricing">
 <div class="wrap">
 <div class="sec-head center"><div class="ss" style="display:flex;justify-content:center"><div class="ss-chap"><i></i>חבילות</div></div>
@@ -1585,7 +1581,7 @@ body{overflow-x:hidden;margin:0}
 <div class="prpriv"><b>הפרטיות של הילד נשמרת.</b> אתם רואים התראות, לא את השיחות שלו. שיחה מלאה מוצגת רק בסיכון גבוה, ל-30 יום.</div>
 <p class="price-notes">המחירים בדולר, בחיוב חודשי. ילד 2–3: ‎+$18 כל אחד · ילד 4–11: ‎+$15 כל אחד. ביטול בכל עת.</p>
 </div>
-<script>(function(){var T={"perDay": "כ-${{amount}} ליום", "one": "לילד אחד · ביטול בכל עת", "many": "ל-{{count}} ילדים · ביטול בכל עת"},root=document.getElementById('pricing');function extra(k){var s=0;for(var i=2;i<=k;i++)s+=i<=3?18:15;return s}
+<script>(function(){var T={"perDay": "כ-{{amount}} ליום", "one": "לילד אחד · ביטול בכל עת", "many": "ל-{{count}} ילדים · ביטול בכל עת"},root=document.getElementById('pricing');function extra(k){var s=0;for(var i=2;i<=k;i++)s+=i<=3?18:15;return s}
 function set(k){root.querySelectorAll('.prkids button').forEach(function(b){b.setAttribute('aria-checked',String(+b.dataset.k===k))});
 root.querySelectorAll('.prc').forEach(function(c){var t=+c.dataset.base+extra(k);c.querySelector('.tot').textContent='$'+t;
 c.querySelector('.prd').textContent=T.perDay.replace('{{amount}}',(t/30).toFixed(2));
@@ -1606,16 +1602,16 @@ root.querySelectorAll('.prkids button').forEach(function(b){b.addEventListener('
 <p>מ-‎$59 לחודש. הילד הראשון כלול, וביטול בכל עת.</p>
 <a class="sn-btn pri" href="https://app.sensoai.io/signup?lang=he" data-cta="site">פתיחת חשבון</a>
 <div class="sn-flow"><span class="ft">מה קורה אחרי שלוחצים</span><ol><li><b>1</b><span>פותחים חשבון</span></li><li><b>2</b><span>בוחרים תוכנית</span></li><li><b>3</b><span>מספרים על הילד</span></li><li><b>4</b><span>מחברים וואטסאפ, יחד</span></li></ol><span class="fn">כמה דקות, מההתחלה ועד הסוף</span></div>
-<div class="sn-stores"><a class="sn-store" href="#"><img src="/assets/apple_logo.png" alt=""><span><small>להורדה ב-</small><b>App Store</b></span></a><a class="sn-store" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l9.2-9.6-9.2-9.6zm10.4 10.8L5.6 22.6l11-6.3-2-3.1zm4.6-3.2-2.5-1.4-2.4 3.4 2.4 3.4 2.5-1.4c1.2-.7 1.2-3.3 0-4zM5.6 1.4l9 9.4 2-3.1-11-6.3z" fill="#fff"/></svg><span><small>זמין ב-</small><b>Google Play</b></span></a></div>
+<div class="sn-stores"><a class="sn-store" href="https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651"><img src="/assets/apple_logo.png" alt=""><span><small>להורדה ב-</small><b>App Store</b></span></a><a class="sn-store" href="https://play.google.com/store/apps/details?id=com.app.senso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l9.2-9.6-9.2-9.6zm10.4 10.8L5.6 22.6l11-6.3-2-3.1zm4.6-3.2-2.5-1.4-2.4 3.4 2.4 3.4 2.5-1.4c1.2-.7 1.2-3.3 0-4zM5.6 1.4l9 9.4 2-3.1-11-6.3z" fill="#fff"/></svg><span><small>זמין ב-</small><b>Google Play</b></span></a></div>
 </div></div>
 </section>
 <footer class="sn-foot"><div class="sn-w">
 <div class="sn-fg">
 <div><a class="sn-logo" href="#top" aria-label="Senso"><img src="/assets/senso-mark.png" alt=""><span class="sn-word">senso</span></a><p>בטיחות מבוססת AI למשפחות. Senso אומר להורים מתי הילד צריך אותם, ושומר על כל השאר פרטי.</p></div>
 <div><h4>מוצר</h4><ul><li><a href="#how">איך זה עובד</a></li><li><a href="#features">מה מזוהה</a></li><li><a href="#pricing">מחירים</a></li><li><a href="https://app.sensoai.io/login?lang=he">התחברות</a></li></ul></div>
-<div><h4>החברה</h4><ul><li><a href="#">אודות</a></li><li><a href="#">יצירת קשר</a></li><li><a href="#">בלוג</a></li></ul></div>
-<div><h4>משפטי</h4><ul><li><a href="#">מדיניות פרטיות</a></li><li><a href="#">תנאי שימוש</a></li><li><a href="#">עוגיות</a></li><li><a href="#">נגישות</a></li></ul></div>
-<div><h4>עזרה</h4><ul><li><a href="#">מרכז עזרה</a></li><li><a href="#">support@sensoai.io</a></li><li><a href="#">מחיקת חשבון</a></li></ul></div>
+<div><h4>החברה</h4><ul><li><a href="/he/about/">אודות</a></li><li><a href="/he/contact/">יצירת קשר</a></li><li><a href="/he/blog/">בלוג</a></li></ul></div>
+<div><h4>משפטי</h4><ul><li><a href="https://app.sensoai.io/privacy">מדיניות פרטיות</a></li><li><a href="https://app.sensoai.io/terms">תנאי שימוש</a></li><li><a href="https://app.sensoai.io/cookies">עוגיות</a></li><li><a href="https://app.sensoai.io/accessibility">נגישות</a></li></ul></div>
+<div><h4>עזרה</h4><ul><li><a href="https://app.sensoai.io/support">מרכז עזרה</a></li><li><a href="mailto:support@sensoai.io">support@sensoai.io</a></li><li><a href="https://app.sensoai.io/delete-account">מחיקת חשבון</a></li></ul></div>
 </div>
 <div class="sn-fb"><span>© 2026 Senso. כל הזכויות שמורות.</span><span>Senso תומך בהורים. הוא לא מחליף את שיקול הדעת של ההורה או עזרה מקצועית.</span></div>
 </div></footer>

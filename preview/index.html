@@ -1349,6 +1349,8 @@ body{overflow-x:hidden;margin:0}
 @media (max-width:960px) and (min-width:641px){#pricing .pr-rail{grid-template-columns:minmax(0,1fr);max-width:520px}}
 @media (max-width:640px){#pricing .pr-rail>.prc{flex:0 0 min(304px,84vw)!important}}
 
+/* live page: nothing waits for scroll to become readable (the scroll-driven fade left parts dim and blurred) */
+.rv{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
 </style>
 </head>
 <body>
@@ -1545,12 +1547,6 @@ body{overflow-x:hidden;margin:0}
 </div>
 </section>
 
-<section class="sn-sec sn-ppl" id="parents" aria-labelledby="sn-pp">
-<div class="sn-w">
-<div class="sn-head rv"><span class="sn-chap"><i></i>From parents</span><h2 id="sn-pp" class="sn-h sn-h2">Parents who found out in time.</h2></div>
-<div class="sn-pg rv"><figure class="real"><span class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><small>[Real photo]</small></span><blockquote>I got an alert about exclusion in the class group. I stepped in that same evening, and within days it was resolved.</blockquote><figcaption>A Senso parent · details changed, wording to be approved</figcaption></figure><figure class="slot"><span class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><small>[Real photo]</small></span><blockquote>[A real parent's words go here: to be written and approved]</blockquote><figcaption>[Name, parent of a child aged X]</figcaption></figure><figure class="slot"><span class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><small>[Real photo]</small></span><blockquote>[A real parent's words go here: to be written and approved]</blockquote><figcaption>[Name, parent of a child aged X]</figcaption></figure></div>
-</div>
-</section>
 <section aria-labelledby="price-title" id="pricing">
 <div class="wrap">
 <div class="sec-head center"><div class="ss" style="display:flex;justify-content:center"><div class="ss-chap"><i></i>Plans</div></div>
@@ -1585,7 +1581,7 @@ body{overflow-x:hidden;margin:0}
 <div class="prpriv"><b>Their privacy stays theirs.</b> You see alerts, not their chats. A full conversation is shown only for high risk, for 30 days.</div>
 <p class="price-notes">Prices in USD, billed monthly. Children 2–3: +$18 each · children 4–11: +$15 each. Cancel anytime.</p>
 </div>
-<script>(function(){var T={"perDay": "About ${{amount}} a day", "one": "for 1 child · cancel anytime", "many": "for {{count}} children · cancel anytime"},root=document.getElementById('pricing');function extra(k){var s=0;for(var i=2;i<=k;i++)s+=i<=3?18:15;return s}
+<script>(function(){var T={"perDay": "About {{amount}} a day", "one": "for 1 child · cancel anytime", "many": "for {{count}} children · cancel anytime"},root=document.getElementById('pricing');function extra(k){var s=0;for(var i=2;i<=k;i++)s+=i<=3?18:15;return s}
 function set(k){root.querySelectorAll('.prkids button').forEach(function(b){b.setAttribute('aria-checked',String(+b.dataset.k===k))});
 root.querySelectorAll('.prc').forEach(function(c){var t=+c.dataset.base+extra(k);c.querySelector('.tot').textContent='$'+t;
 c.querySelector('.prd').textContent=T.perDay.replace('{{amount}}',(t/30).toFixed(2));
@@ -1606,16 +1602,16 @@ root.querySelectorAll('.prkids button').forEach(function(b){b.addEventListener('
 <p>From $59 a month. Your first child is included, and you can cancel anytime.</p>
 <a class="sn-btn pri" href="https://app.sensoai.io/signup?lang=en" data-cta="site">Create your account</a>
 <div class="sn-flow"><span class="ft">What happens after you tap</span><ol><li><b>1</b><span>Create your account</span></li><li><b>2</b><span>Choose a plan</span></li><li><b>3</b><span>Tell us about your child</span></li><li><b>4</b><span>Connect WhatsApp together</span></li></ol><span class="fn">A few minutes, start to finish</span></div>
-<div class="sn-stores"><a class="sn-store" href="#"><img src="/assets/apple_logo.png" alt=""><span><small>Download on the</small><b>App Store</b></span></a><a class="sn-store" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l9.2-9.6-9.2-9.6zm10.4 10.8L5.6 22.6l11-6.3-2-3.1zm4.6-3.2-2.5-1.4-2.4 3.4 2.4 3.4 2.5-1.4c1.2-.7 1.2-3.3 0-4zM5.6 1.4l9 9.4 2-3.1-11-6.3z" fill="#fff"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
+<div class="sn-stores"><a class="sn-store" href="https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651"><img src="/assets/apple_logo.png" alt=""><span><small>Download on the</small><b>App Store</b></span></a><a class="sn-store" href="https://play.google.com/store/apps/details?id=com.app.senso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l9.2-9.6-9.2-9.6zm10.4 10.8L5.6 22.6l11-6.3-2-3.1zm4.6-3.2-2.5-1.4-2.4 3.4 2.4 3.4 2.5-1.4c1.2-.7 1.2-3.3 0-4zM5.6 1.4l9 9.4 2-3.1-11-6.3z" fill="#fff"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
 </div></div>
 </section>
 <footer class="sn-foot"><div class="sn-w">
 <div class="sn-fg">
 <div><a class="sn-logo" href="#top" aria-label="Senso"><img src="/assets/senso-mark.png" alt=""><span class="sn-word">senso</span></a><p>AI safety for families. Senso tells parents when their child needs them, and keeps everything else private.</p></div>
 <div><h4>Product</h4><ul><li><a href="#how">How it works</a></li><li><a href="#features">What it catches</a></li><li><a href="#pricing">Pricing</a></li><li><a href="https://app.sensoai.io/login?lang=en">Log in</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="#">About</a></li><li><a href="#">Contact</a></li><li><a href="#">Blog</a></li></ul></div>
-<div><h4>Legal</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Cookies</a></li><li><a href="#">Accessibility</a></li></ul></div>
-<div><h4>Help</h4><ul><li><a href="#">Help center</a></li><li><a href="#">support@sensoai.io</a></li><li><a href="#">Delete account</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/blog/">Blog</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="https://app.sensoai.io/privacy">Privacy Policy</a></li><li><a href="https://app.sensoai.io/terms">Terms of Service</a></li><li><a href="https://app.sensoai.io/cookies">Cookies</a></li><li><a href="https://app.sensoai.io/accessibility">Accessibility</a></li></ul></div>
+<div><h4>Help</h4><ul><li><a href="https://app.sensoai.io/support">Help center</a></li><li><a href="mailto:support@sensoai.io">support@sensoai.io</a></li><li><a href="https://app.sensoai.io/delete-account">Delete account</a></li></ul></div>
 </div>
 <div class="sn-fb"><span>© 2026 Senso. All rights reserved.</span><span>Senso supports parents. It does not replace a parent's judgment or professional help.</span></div>
 </div></footer>
