@@ -6,8 +6,8 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BECKVTMK3"></script>
 <script src="/analytics.js"></script>
 
-<script>(function(){try{var q=new URLSearchParams(location.search),c=q.get('lang')||localStorage.getItem('senso.site.lang');if(q.get('lang'))localStorage.setItem('senso.site.lang',q.get('lang'));if(c)return;
-var he=/^he\b/i.test(navigator.language||'')||Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Jerusalem';if(he)location.replace('/he/'+location.search+location.hash)}catch(e){}})();</script>
+<script>(function(){try{var q=new URLSearchParams(location.search),c=q.get('lang')||localStorage.getItem('senso.site.lang');if(q.get('lang'))localStorage.setItem('senso.site.lang',q.get('lang'));if(c&&c!=='he')return;
+var he=c==='he'||/^he\b/i.test(navigator.language||'')||Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Jerusalem';if(he)location.replace('/he/'+location.search+location.hash)}catch(e){}})();</script>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Senso: know when your child needs you</title>
 <meta name="description" content="Senso alerts parents to bullying, harassment and dangerous contacts in their child&#x27;s WhatsApp chats and groups, and keeps every other chat private.">
