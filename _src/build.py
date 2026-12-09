@@ -105,9 +105,15 @@ def abs_url(lang, slug):
 
 
 # ---------- shared parts from the homepage ----------
+def home_file(lang):
+    """The homepage the inner pages take their header, footer and styles from. English and Hebrew now have the
+    new homepage design; the inner pages still use the earlier one, kept in _src/legacy-home."""
+    legacy = os.path.join(ROOT, '_src', 'legacy-home', f'{lang}.html')
+    return legacy if os.path.exists(legacy) else os.path.join(ROOT, 'index.html' if lang == 'en' else f'{lang}/index.html')
+
+
 def homepage(lang):
-    f = os.path.join(ROOT, 'index.html' if lang == 'en' else f'{lang}/index.html')
-    return BeautifulSoup(open(f).read(), 'html.parser')
+    return BeautifulSoup(open(home_file(lang)).read(), 'html.parser')
 
 
 NAV_TARGET = {'#how': 'how-it-works', '#privacy': 'privacy', '#pricing': 'pricing', '#faq': 'faq'}
@@ -322,7 +328,7 @@ def build(page, lang, locale):
 
 
 def write_css():
-    s = open(os.path.join(ROOT, 'index.html')).read()
+    s = open(home_file('en')).read()
     css = re.search(r'<style>(.*?)</style>', s, re.S).group(1)
     open(os.path.join(ROOT, 'assets', 'site.css'), 'w').write(css)
     open(os.path.join(ROOT, 'assets', 'pages.css'), 'w').write(P.CSS)
@@ -334,7 +340,7 @@ OLD_HOME_CSS = ".f-grid{grid-template-columns:1.4fr repeat(4,minmax(0,1fr))}@med
 def add_footer_to_homepages():
     """Adds the 'Senso' footer column (About, Contact, FAQ, Blog, Editorial policy) to each homepage."""
     for lang, _ in LANGS:
-        f = os.path.join(ROOT, 'index.html' if lang == 'en' else f'{lang}/index.html')
+        f = home_file(lang)
         s = open(f).read()
         if 'class="f-senso"' in s:
             s = re.sub(r'<div class="f-senso">.*?</ul></div>', footer_column(lang), s, flags=re.S)
