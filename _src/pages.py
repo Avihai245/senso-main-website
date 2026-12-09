@@ -195,7 +195,7 @@ Q_WHY = ("Why didn't I get an alert about a chat?", "The chat may be blocked or 
 Q_PARENTS = ('Can both parents use Senso?', 'Yes. Invite a second parent by email and choose whether they see all children or only some of them.')
 Q_CANCEL = ('Can I cancel?', 'Anytime, from the app. You can also delete your account and data at any time.')
 Q_FIRST = ('Is my first child included in the price?', 'Yes. Every plan includes your first child. Children 2 and 3 cost $18 more a month each, and children 4 to 11 cost $15 more a month each.')
-Q_WHICH = ('Which plan should I choose?', 'Starter fits one child getting a first phone. Family fits active teens and busy family chats, and adds the AI assistant for parents. Premium fits the most connected kids, with the highest message allowance and priority support.')
+Q_WHICH = ('Which plan should I choose?', 'Watch fits one child getting a first phone. Care fits active teens and busy family chats, and adds the AI assistant for parents. Shield fits the most connected kids, with the highest message allowance and priority support.')
 Q_KNOW = ('Will my child know Senso is connected?', "Senso is connected from your child's phone by scanning a code, so it is set up with the phone in hand. Nothing in your child's WhatsApp changes afterwards: there are no marks or warnings in their chats. We encourage families to talk about it openly.")
 Q_PLATFORMS = ('Which apps does Senso cover?', "WhatsApp private chats and group chats are covered on every plan. Instagram and TikTok are coming soon. Voice and video calls are not monitored.")
 
@@ -308,15 +308,15 @@ ROWS = ''.join(f'<tr><th scope="row" class="num">{n}</th>' + ''.join(f'<td class
 PAGES.append(dict(
     slug='pricing', crumb='Pricing', priority='0.9',
     title='Senso pricing: plans from $59 a month',
-    desc='Senso has three monthly plans: Starter $59, Family $69 and Premium $79, first child included. Extra children from $15. Cancel anytime.',
+    desc='Senso has three monthly plans: Watch $59, Care $69 and Shield $79, first child included. Extra children from $15. Cancel anytime.',
     faq=[Q_FIRST, Q_WHICH, Q_CANCEL, Q_PLATFORMS],
     jsonld=[lambda lang, u: {"@type": "OfferCatalog", "@id": u + "#plans", "name": "Senso plans",
                              "itemListElement": [{"@type": "Offer", "name": n, "price": str(p), "priceCurrency": "USD",
                                                   "priceSpecification": {"@type": "UnitPriceSpecification", "price": str(p), "priceCurrency": "USD", "billingDuration": "P1M", "unitText": "month"},
                                                   "itemOffered": {"@id": "https://sensoai.io/#app"}, "url": u}
-                                                 for n, p in (("Starter", 59), ("Family", 69), ("Premium", 79))]}],
+                                                 for n, p in (("Watch", 59), ("Care", 69), ("Shield", 79))]}],
     body=hero('Pricing', 'Senso pricing',
-              'Senso has three monthly plans: <b>Starter at $59</b>, <b>Family at $69</b> and <b>Premium at $79</b>. Every plan includes your first child; children 2 and 3 cost $18 more each and children 4 to 11 cost $15 more each. You can cancel anytime.') + f'''
+              'Senso has three monthly plans: <b>Watch at $59</b>, <b>Care at $69</b> and <b>Shield at $79</b>. Every plan includes your first child; children 2 and 3 cost $18 more each and children 4 to 11 cost $15 more each. You can cancel anytime.') + f'''
 <section class="pg-sec"><div class="wrap">
   <div class="calc">
     <label id="kidsLabel">Children</label>
@@ -327,15 +327,15 @@ PAGES.append(dict(
     </div>
   </div>
   <div class="plans">
-    <div class="plan in"><h3>Starter</h3><p class="for">For one child getting a first phone.</p>
+    <div class="plan in"><h3>Watch</h3><p class="for">For one child getting a first phone.</p>
       <div class="price"><b data-base="59" data-noi18n>$59</b><span>/ month</span></div><div class="breakdown"></div>
       <ul><li>{CHECK}<span>Up to 1,500 messages per child a month</span></li><li>{CHECK}<span>WhatsApp connection</span></li><li>{CHECK}<span>Basic monitoring and alerts</span></li><li>{CHECK}<span>Basic support</span></li></ul>
       <a class="btn btn-outline" data-cta="signup_pricing_starter" href="https://app.sensoai.io/signup">Get started</a></div>
-    <div class="plan popular in"><span class="tag">MOST POPULAR</span><h3>Family</h3><p class="for">For active teens and busy family chats.</p>
+    <div class="plan popular in"><span class="tag">MOST POPULAR</span><h3>Care</h3><p class="for">For active teens and busy family chats.</p>
       <div class="price"><b data-base="69" data-noi18n>$69</b><span>/ month</span></div><div class="breakdown"></div>
       <ul><li>{CHECK}<span>Up to 3,000 messages per child a month</span></li><li>{CHECK}<span>WhatsApp connection</span></li><li>{CHECK}<span>AI assistant for parent consultation</span></li><li>{CHECK}<span>Extended support</span></li><li>{CHECK}<span>Advanced child-level reports</span></li></ul>
       <a class="btn btn-primary" data-cta="signup_pricing_family" href="https://app.sensoai.io/signup">Get started</a></div>
-    <div class="plan in"><h3>Premium</h3><p class="for">For the most connected kids.</p>
+    <div class="plan in"><h3>Shield</h3><p class="for">For the most connected kids.</p>
       <div class="price"><b data-base="79" data-noi18n>$79</b><span>/ month</span></div><div class="breakdown"></div>
       <ul><li>{CHECK}<span>Up to 5,000 messages per child a month</span></li><li>{CHECK}<span>WhatsApp connection</span></li><li>{CHECK}<span>Advanced AI assistant</span></li><li>{CHECK}<span>Priority support</span></li><li>{CHECK}<span>Advanced analytics and alerts</span></li></ul>
       <a class="btn btn-outline" data-cta="signup_pricing_premium" href="https://app.sensoai.io/signup">Get started</a></div>
@@ -345,7 +345,7 @@ PAGES.append(dict(
 <section class="pg-sec pg-alt"><div class="wrap pg-narrow">
   <h2>Compare the plans</h2>
   <div class="pg-table-wrap"><table class="pg-table">
-    <thead><tr><th scope="col">Feature</th><th scope="col">Starter</th><th scope="col" class="hl">Family</th><th scope="col">Premium</th></tr></thead>
+    <thead><tr><th scope="col">Feature</th><th scope="col">Watch</th><th scope="col" class="hl">Care</th><th scope="col">Shield</th></tr></thead>
     <tbody>
       <tr><th scope="row">Price a month, first child included</th><td class="num" data-noi18n>$59</td><td class="num hl" data-noi18n>$69</td><td class="num" data-noi18n>$79</td></tr>
       <tr><th scope="row">Messages per child a month</th><td class="num" data-noi18n>1,500</td><td class="num hl" data-noi18n>3,000</td><td class="num" data-noi18n>5,000</td></tr>
@@ -359,7 +359,7 @@ PAGES.append(dict(
 <section class="pg-sec"><div class="wrap pg-narrow">
   <h2>Monthly price by number of children</h2>
   <div class="pg-table-wrap"><table class="pg-table">
-    <thead><tr><th scope="col" class="num">Children</th><th scope="col" class="num">Starter</th><th scope="col" class="num">Family</th><th scope="col" class="num">Premium</th></tr></thead>
+    <thead><tr><th scope="col" class="num">Children</th><th scope="col" class="num">Watch</th><th scope="col" class="num">Care</th><th scope="col" class="num">Shield</th></tr></thead>
     <tbody data-noi18n>{ROWS}</tbody>
   </table></div>
   <p class="pg-note">Prices in USD. Up to 11 children per family.</p>
