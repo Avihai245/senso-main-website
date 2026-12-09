@@ -90,6 +90,13 @@ T = {
   brg_why='עכשיו דמיינו את אותו שבוע בדיוק, פעמיים.',
   brg_danger='ההבדל בין שני הסופים הוא לא מזל. זו התראה אחת, בזמן.',
   brg_try='כבר הבחנתם בין צחוק לסכנה. Senso עושה את זה על כל הודעה, מסביב לשעון.',
+  yes_h='למה שהילד יסכים?',
+  yes_p='כי Senso בנוי כך שגם לילד יהיה נוח איתו. ארבעה דברים שאפשר להגיד לו:',
+  yes=[('אתם לא קוראים את ההודעות שלו', 'רואים רק את מה שחריג. כל השאר נשאר פרטי.'),
+       ('יש שיחות שנשארות בחוץ', 'אפשר להחריג אנשי קשר, למשל בן או בת זוג. שיחה מוחרגת לא מנותחת, ולא מגיעה עליה התראה.'),
+       ('זה תופס דברים לפני שהם מחמירים', 'Senso מזהה מגמה שיכולה להבשיל לחרם או לשידול מיני, ומתריע מוקדם.'),
+       ('Senso מתריע. אתם מחליטים.', 'הוא לא מחליט במקומכם, ולא במקום הילד. הוא רק דואג שתדעו בזמן.')],
+  yes_end='ילד שמבין את הכללים, מסכים הרבה יותר בקלות.',
   cx=('קבוצה', 'אישי'),
   q4='אתה אפס. אל תדבר איתי יותר', r4='בריונות בשיחה אישית',
   r4p='השפלה ישירה מילד לילד בצ\'אט פרטי, בלי טון של צחוק. גם בלי קבוצה ובלי קהל, מקבלים התראה עם הנחיה לשיחה.',
@@ -137,6 +144,13 @@ T = {
   brg_why='Now picture the exact same week, twice.',
   brg_danger="The difference between the two endings isn't luck. It's one alert, in time.",
   brg_try='You just told a joke from a danger. Senso does that for every message, around the clock.',
+  yes_h='Why would your child agree?',
+  yes_p="Because Senso is built so your child can live with it too. Four things you can tell them:",
+  yes=[("You don't read their messages", "You only see what's out of the ordinary. Everything else stays private."),
+       ('Some chats stay out of it', "You can exclude contacts, a boyfriend or girlfriend for example. An excluded chat isn't analyzed, and never triggers an alert."),
+       ('It catches things before they get worse', 'Senso spots a pattern that could turn into exclusion or grooming, and warns you early.'),
+       ('Senso alerts. You decide.', "It doesn't decide for you, or for your child. It just makes sure you know in time.")],
+  yes_end='A child who knows the rules agrees far more easily.',
   cx=('Group', 'Private'),
   q4="you're a nobody. don't talk to me again", r4='Bullying in a private chat',
   r4p='A direct put-down, one child to another, in a private chat, with no joking tone. No group and no audience needed: you get an alert with guidance for the talk.',
@@ -182,6 +196,11 @@ def rx1(s, pat, repl, what=''):
 
 
 NL = '<u class="sn-nl"></u>'
+_I = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>'
+IC_YES = (_I % '<path d="M3 3l18 18"/><path d="M10.6 5.2A9.7 9.7 0 0 1 12 5c5 0 8.5 4.5 9.5 7a13 13 0 0 1-2.6 3.7"/><path d="M6.4 6.5A13 13 0 0 0 2.5 12c1 2.5 4.5 7 9.5 7a9.6 9.6 0 0 0 4.3-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
+          _I % '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 8.5l4.5 4.5M21.5 8.5L17 13"/>',
+          _I % '<path d="M3 17l5.5-5.5 4 4L21 7"/><path d="M15 7h6v6"/>',
+          _I % '<path d="M6 9a6 6 0 1 1 12 0c0 5 2 6.5 2 6.5H4S6 14 6 9z"/><path d="M10 19.5a2.2 2.2 0 0 0 4 0"/>')
 ABBR = re.compile(r'(?:\b[A-Z]|\be\.g|\bi\.e|\bvs|\betc|\bDr|\bMr|\bMrs)$')
 END = r'[.!?]["”״\')]?'
 
@@ -345,6 +364,18 @@ def build(lang, mode):
     # ---------- a call to action at the end of the "how it protects" chapter ----------
     mid = re.search(r'<div class="sn-w sn-mid">.*?</div>', sec['together'], re.S).group(0)
     sec['advisor'] = rx1(sec['advisor'], r'</section>$', mid + '\n</section>', 'advisor end')
+
+    # ---------- connect together: why the child will agree ----------
+    yes = ('<div class="sn-w"><div class="sn-yes rv"><div class="hd"><h3 class="sn-h">%s</h3><p>%s</p></div><div class="g">%s</div><p class="end">%s</p></div></div>\n'
+           % (t['yes_h'], t['yes_p'],
+              ''.join('<div class="c sn-g"><i>%s</i><b>%s</b><span>%s</span></div>' % (ic, a, b) for ic, (a, b) in zip(IC_YES, t['yes'])),
+              t['yes_end']))
+    sec['together'] = sub1(sec['together'], mid, yes + mid, 'together reasons')
+
+    # ---------- pricing: the plan name alone ----------
+    sec['pricing'] = re.sub(r'(<div class="prh"><h3>[^<]*?) ?<small>[^<]*</small>(</h3>)', r'\1\2', sec['pricing'])
+    if re.search(r'<div class="prh"><h3>[^<]*<small', sec['pricing']):
+        raise SystemExit('plan name still carries a translation')
 
     # ---------- FAQ: the hard questions ----------
     q = sec['faq']
