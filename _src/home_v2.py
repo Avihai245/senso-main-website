@@ -282,7 +282,7 @@ T.update({
    ('Senso ne fonctionne-t-il que dans les groupes ?',
     "Non. Senso analyse toutes les conversations autour de votre enfant sur WhatsApp : les discussions privées, en tête-à-tête, comme les groupes. Il repère un enfant qui en blesse un autre dans une discussion privée, plusieurs enfants qui s'acharnent sur un seul, et aussi les changements silencieux, comme un ami proche qui a cessé d'écrire."),
    ('Mon enfant peut-il simplement déconnecter Senso, ou supprimer des messages ?',
-    "Il peut le déconnecter, car la connexion est un appareil associé à son propre WhatsApp. Mais pas à votre insu : vous recevez une notification push et un e-mail, et l'application affiche la connexion comme déconnectée. Quant à la suppression : Senso vérifie les messages dès leur arrivée. En supprimer un plus tard n'annule donc pas ce qui a déjà été vérifié, et des suppressions répétées sont en elles-mêmes un signal auquel Senso prête attention. Cela dit, aucun système ne voit tout. C'est pourquoi nous recommandons de connecter Senso ensemble, en toute transparence : un enfant qui comprend pourquoi il est là cherche moins à le contourner."),
+    "Il peut le déconnecter, car Senso figure parmi les appareils connectés de son propre WhatsApp. Mais pas à votre insu : vous recevez une notification push et un e-mail, et l'application affiche la connexion comme déconnectée. Quant à la suppression : Senso vérifie les messages dès leur arrivée. En supprimer un plus tard n'annule donc pas ce qui a déjà été vérifié, et des suppressions répétées sont en elles-mêmes un signal auquel Senso prête attention. Cela dit, aucun système ne voit tout. C'est pourquoi nous recommandons de connecter Senso ensemble, en toute transparence : un enfant qui comprend pourquoi il est là cherche moins à le contourner."),
    ("N'est-ce pas de l'espionnage ? Quelle différence avec une application de surveillance ?",
     "Une application de surveillance montre tout aux parents. Senso est conçu à l'inverse : vous ne parcourez pas les discussions de votre enfant, et vous ne voyez quelque chose que lorsqu'il y a un risque. Il n'existe pas de mode caché. La connexion se fait depuis le téléphone de votre enfant, avec lui, une fois que vous lui avez expliqué et qu'il a accepté."),
    ("L'IA peut-elle se tromper ?",
@@ -298,9 +298,9 @@ T.update({
         'Senso ist der stille Schutzschild Ihres Kindes auf WhatsApp, in privaten Chats und in Gruppen: Es erkennt'),
   tabs=('Klassengruppe', 'Privater Chat'), tabs_label='Wo es passiert',
   s2=dict(lbl='Was gerade in Daniels privatem Chat passiert',
-          m=['Hab dich in der Pause allein gesehen 😂', 'Du bist so ein Loser', 'Hör auf, lass mich in Ruhe', 'Wenn du es jemandem erzählst, bist du erledigt', 'Morgen nach der Schule warte ich auf dich'],
+          m=['Hab dich in der Pause allein gesehen 😂', 'Du bist so ein Loser', 'Hör auf, lass mich in Ruhe', 'Wenn du das jemandem sagst, bist du dran', 'Morgen nach der Schule warte ich auf dich'],
           tg=['Demütigung', 'Drohung', 'Gewalt'], det='Senso hat Mobbing und eine Drohung erkannt',
-          kid='Bin nur müde, Papa', kidby='Daniel, schreibt Ihnen',
+          kid='Bin nur müde, Papa', kidby='Daniel schreibt Ihnen',
           al='Drohung im privaten Chat', alp='Ein Mitschüler bedroht Daniel. So sprechen Sie es heute Abend an.'),
   meta=['Private Chats und Gruppen', 'Auch Sprachnachrichten', 'Rund um die Uhr'],
   nodes=['Alle Chats, privat und in Gruppen', 'Versteht Kontext, nicht Schlagwörter', 'Warnung nur bei einem Risiko'],
@@ -340,9 +340,9 @@ T.update({
    ('Ist das nicht Spionage? Worin unterscheidet sich Senso von einer Überwachungs-App?',
     'Eine Überwachungs-App zeigt den Eltern alles. Senso ist genau andersherum gebaut: Sie scrollen nicht durch die Chats Ihres Kindes und sehen nur dann etwas, wenn darin ein Risiko steckt. Einen versteckten Modus gibt es nicht. Die Verbindung wird über das Handy Ihres Kindes hergestellt, gemeinsam mit ihm, nachdem Sie es erklärt haben und Ihr Kind zugestimmt hat.'),
    ('Kann sich die KI irren?',
-    'Ja, und das sagen wir lieber selbst. Senso kann vor etwas warnen, das sich als Scherz herausstellt, und es kann auch etwas übersehen. Deshalb kommt jede Warnung mit ihrem Kontext, und Sie geben an, ob sie berechtigt war, damit ähnliche Warnungen in diesem Chat angepasst werden. Keine Warnung ist kein Versprechen, dass alles in Ordnung ist, und Senso ersetzt nicht Ihre Beziehung zu Ihrem Kind.'),
+    'Ja, und das sagen wir lieber selbst. Senso kann vor etwas warnen, das sich als Scherz herausstellt, und es kann auch etwas übersehen. Deshalb kommt jede Warnung mit ihrem Kontext, und Sie geben an, ob sie berechtigt war, damit ähnliche Warnungen in diesem Chat angepasst werden. Bleibt eine Warnung aus, ist das kein Versprechen, dass alles in Ordnung ist, und Senso ersetzt nicht Ihre Beziehung zu Ihrem Kind.'),
    ('Was ist mit den anderen Kindern im Chat? Sehe ich, was sie schreiben?',
-    'Nur das, was für ein Risiko für Ihr Kind relevant ist. Senso öffnet Ihnen nicht die Gruppe und ist nicht dafür gemacht, die Kinder anderer zu verfolgen. Bei einer Warnung sehen Sie nur, was damit zusammenhängt, je nach Risikostufe, damit Sie verstehen, was passiert ist, und mit Respekt gegenüber allen handeln können.'),
+    'Nur das, was für ein Risiko für Ihr Kind relevant ist. Senso gibt Ihnen keinen Einblick in die ganze Gruppe und ist nicht dafür gemacht, die Kinder anderer zu beobachten. Bei einer Warnung sehen Sie nur, was damit zusammenhängt, je nach Risikostufe, damit Sie verstehen, was passiert ist, und mit Respekt gegenüber allen handeln können.'),
    ('Was passiert mit den Daten meines Kindes? Werden sie verkauft oder wird eine KI damit trainiert?',
     'Wir verkaufen keine personenbezogenen Daten und nutzen die Nachrichten von Kindern nicht für Werbung. Der KI-Anbieter, der die Nachrichten analysiert, trainiert seine Modelle nicht damit. Senso wird durch Ihr Feedback zu den Warnungen besser. Und Sie können Ihr Konto und Ihre Daten jederzeit löschen.'),
   ]),
@@ -494,7 +494,13 @@ def build(lang, mode):
             meta = re.match(r'<meta (?:name|property)="(?:description|og:[a-z:]+|twitter:[a-z:]+)"', piece)
             if not (text or ld or meta):
                 continue
-            for n, (old, new) in enumerate(fixes):
+            for n, fx in enumerate(fixes):
+                old, new = fx[0], fx[1]
+                if len(fx) > 2:  # 'whole': only a text node that is exactly this word (a chip, a figure)
+                    if text and piece.strip() == old:
+                        piece = piece.replace(old, new)
+                        hits[n] += 1
+                    continue
                 if ld or meta:  # same wording inside quoted values: keep them valid
                     old, new = old.replace('"', '\\"' if ld else '&quot;'), new.replace('"', '\\"' if ld else '&quot;')
                 if old in piece:
