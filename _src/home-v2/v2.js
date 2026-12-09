@@ -20,8 +20,23 @@ function show(i){cur=i;
  sc.forEach(function(s,k){s.classList.toggle('off',k!==i)});
  tabs.forEach(function(t,k){t.setAttribute('aria-pressed',String(k===i))})}
 tabs.forEach(function(t,k){t.addEventListener('click',function(){auto=false;show(k)})});
-var first=sc[0]&&q('.km.m1',sc[0]);
-if(first&&sc.length>1)first.addEventListener('animationiteration',function(e){if(auto&&e.target===first)show((cur+1)%sc.length)});
+/* the two take turns only while the demo is on screen and the tab is in front */
+var demo=q('.sn-scs'),seen=false;
+if(demo&&sc.length>1){
+ if('IntersectionObserver' in window)new IntersectionObserver(function(en){seen=en[0].isIntersecting},{threshold:.15}).observe(demo);
+ setInterval(function(){if(auto&&seen&&!d.hidden)show((cur+1)%sc.length)},9000);
+}
+
+/* nothing waits: each explanation arrives once, quickly, when it reaches the screen, and then stays */
+(function(){
+ var els=qa('.sn-gap .gk,.sn-gap .al,.sn-chart,.sn-chat,.sn-convo,.sn-step .vis');
+ if(!els.length||!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))return;
+ var vh=window.innerHeight||d.documentElement.clientHeight;
+ var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('v2w');e.target.classList.add('v2go');io.unobserve(e.target)}})},{threshold:.2});
+ els.forEach(function(e){var r=e.getBoundingClientRect();
+  if(r.top<vh*.8&&r.bottom>0)e.classList.add('v2go');   /* already on screen: play now */
+  else{e.classList.add('v2w');io.observe(e)}});
+})();
 
 /* campaign match: ?topic=bullying (exclusion, bullying, strangers, harassment, distress)
    puts that word first in the headline, so the page opens on the promise of the ad */

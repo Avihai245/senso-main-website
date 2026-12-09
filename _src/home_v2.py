@@ -83,6 +83,13 @@ T = {
   meta=['שיחות אישיות וקבוצות', 'גם הודעות קוליות', 'מסביב לשעון'],
   nodes=['כל השיחות, אישיות וקבוצות', 'מבין הקשר, לא מילות מפתח', 'התראה רק כשיש סיכון'],
   proof='כבר קרה',
+  gap_h='שלוש שאלות. בכנות.',
+  gap_q=['אתם יודעים מה נכתב לילד שלכם היום?', 'אם מישהו היה מאיים עליו בפרטי, הייתם יודעים?', 'אם הייתה נפתחת קבוצה בלעדיו, הוא היה מספר לכם?'],
+  gap_a='אם עניתם ״לא בטוח״ אפילו על אחת, אתם לא לבד.',
+  gap_b='רוב ההורים לא יודעים. לא כי לא אכפת להם, אלא כי אין להם איך לדעת.',
+  brg_why='עכשיו דמיינו את אותו שבוע בדיוק, פעמיים.',
+  brg_danger='ההבדל בין שני הסופים הוא לא מזל. זו התראה אחת, בזמן.',
+  brg_try='כבר הבחנתם בין צחוק לסכנה. Senso עושה את זה על כל הודעה, מסביב לשעון.',
   cx=('קבוצה', 'אישי'),
   q4='אתה אפס. אל תדבר איתי יותר', r4='בריונות בשיחה אישית',
   r4p='השפלה ישירה מילד לילד בצ\'אט פרטי, בלי טון של צחוק. גם בלי קבוצה ובלי קהל, מקבלים התראה עם הנחיה לשיחה.',
@@ -123,6 +130,13 @@ T = {
   meta=['Private chats and groups', 'Voice messages too', 'Around the clock'],
   nodes=['Every chat, private and group', 'Understands context, not keywords', "An alert only when there's a risk"],
   proof='Already happened',
+  gap_h='Three questions. Honestly.',
+  gap_q=['Do you know what was written to your child today?', 'If someone threatened them in a private chat, would you know?', 'If a group was opened without them, would they tell you?'],
+  gap_a="If you answered “not sure” to even one, you're not alone.",
+  gap_b="Most parents don't know. Not because they don't care, but because they have no way of knowing.",
+  brg_why='Now picture the exact same week, twice.',
+  brg_danger="The difference between the two endings isn't luck. It's one alert, in time.",
+  brg_try='You just told a joke from a danger. Senso does that for every message, around the clock.',
   cx=('Group', 'Private'),
   q4="you're a nobody. don't talk to me again", r4='Bullying in a private chat',
   r4p='A direct put-down, one child to another, in a private chat, with no joking tone. No group and no audience needed: you get an alert with guidance for the talk.',
@@ -165,6 +179,38 @@ def rx1(s, pat, repl, what=''):
     if n != 1:
         raise SystemExit('expected exactly one match for %r (%s), found %d' % (pat[:70], what, n))
     return out
+
+
+NL = '<u class="sn-nl"></u>'
+ABBR = re.compile(r'(?:\b[A-Z]|\be\.g|\bi\.e|\bvs|\betc|\bDr|\bMr|\bMrs)$')
+END = r'[.!?]["”״\')]?'
+
+
+def sentence_lines(inner):
+    """One sentence per line: a soft break after every full stop, question mark or exclamation mark."""
+    tok = re.split(r'(<[^>]+>)', inner)
+
+    def cut(m):
+        return m.group(0) if ABBR.search(m.string[:m.start(1)]) else m.group(1) + NL
+
+    for k in range(0, len(tok), 2):
+        t = tok[k]
+        if not t:
+            continue
+        t = re.sub(r'(%s)\s+(?=\S)' % END, cut, t)
+        # the sentence ends at the end of this piece of text and more follows after a tag
+        if k + 2 < len(tok) and re.search(r'%s\s+$' % END, t) and ''.join(tok[k + 1:]).strip():
+            t = t.rstrip() + NL
+        # the sentence ended inside an inline tag that has just closed
+        if k >= 2 and re.match(r'\s+\S', t) and tok[k - 1].startswith('</') and re.search(r'%s$' % END, tok[k - 2]):
+            t = NL + t.lstrip()
+        tok[k] = t
+    return ''.join(tok)
+
+
+def bridge(text):
+    return ('<div class="sn-w"><p class="sn-brg rv"><span>%s</span><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            'stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></p></div>\n</section>' % text)
 
 
 def scene2(t):
@@ -240,6 +286,12 @@ def build(lang, mode):
     sec['sn-strip'] = rx1(sec['sn-strip'], r'<div class="meta">.*?</div>',
                           '<div class="meta">%s</div>' % ''.join('<span>%s%s</span>' % (CHECK, x) for x in t['meta']), 'strip meta')
 
+    # ---------- lead the reader: what you already agree with -> what you can't know -> what that costs ----------
+    gap = ('<div class="sn-w"><div class="sn-gapq sn-g rv"><h3 class="sn-h">%s</h3><ul>%s</ul><p class="a">%s</p><p class="b">%s</p></div></div>\n</section>'
+           % (t['gap_h'], ''.join('<li><i>?</i><span>%s</span></li>' % x for x in t['gap_q']), t['gap_a'], t['gap_b']))
+    sec['first'] = rx1(sec['first'], r'</section>$', gap, 'first end')
+    sec['danger'] = rx1(sec['danger'], r'</section>$', bridge(t['brg_danger']), 'danger end')
+
     # ---------- how it works: say what happens at each stop ----------
     caps = iter(t['nodes'])
     sec['how'], n = re.subn(r'(<div class="sn-node">.*?)</div>', lambda m: m.group(1) + '<small>%s</small></div>' % next(caps), sec['how'], flags=re.S)
@@ -263,7 +315,7 @@ def build(lang, mode):
     r4 = ('<div class="r r4 h"><div class="top"><span class="spin"></span>%s</div><span class="bar"><i></i></span>'
           '<div class="v"><b>%s</b><em class="hi">!</em></div><p>%s</p></div>' % (top, t['r4'], t['r4p']))
     y = sub1(y, '</p></div></div>\n</div>\n</div>\n</section>', '</p></div>' + r4 + '</div>\n</div>\n</div>\n</section>', 'try results end')
-    sec['try'] = y
+    sec['try'] = rx1(y, r'</section>$', bridge(t['brg_try']), 'try end')
 
     # ---------- what it catches ----------
     f = sec['features']
@@ -301,6 +353,19 @@ def build(lang, mode):
     sec['faq'] = sub1(q, '</details></div>',
                       '</details></div>\n<div class="sn-faqh rv"><h3 class="sn-h">%s</h3><p>%s</p></div>\n<div class="sn-faq">%s</div>'
                       % (t['faq_h'], t['faq_p'], hard), 'faq end')
+
+    sec['why'] = rx1(sec['why'], r'</section>$', bridge(t['brg_why']), 'why end')
+
+    # ---------- one sentence per line, so no paragraph reads as a block ----------
+    def lines(m):
+        return m.group(1) + sentence_lines(m.group(2)) + m.group(3)
+    for k in ORDER:
+        x = sec[k]
+        x = re.sub(r'(<(p|h2|h3)\b(?![^>]*price-notes)[^>]*>)(.*?)(</\2>)', lambda m: m.group(1) + sentence_lines(m.group(3)) + m.group(4), x, flags=re.S)
+        x = re.sub(r'(</b><span>)(.*?)(</span>)', lines, x, flags=re.S)
+        x = re.sub(r'(<li><i>(?:(?!</li>).)*?</i><span>)(.*?)(</span></li>)', lines, x, flags=re.S)
+        x = re.sub(r'(<div class="(?:tone|prpriv)">)(.*?)(</div>)', lines, x, flags=re.S)
+        sec[k] = x
 
     s = head + '\n'.join(sec[k] for k in ORDER) + tail
 

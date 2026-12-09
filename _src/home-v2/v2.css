@@ -195,3 +195,77 @@
  .sn-paths{gap:8px}
  .sn-paths div{padding:12px 14px}
 }
+
+/* ===== v2.1: one sentence per line, a line of thought down the page, nothing waits ===== */
+/* --- a soft break after every sentence --- */
+.sn-nl{display:block;height:.42em;text-decoration:none}
+.sn-h .sn-nl,.sn-brg .sn-nl,.sn-gapq .sn-nl,.sn-gap .sn-nl,.sn-mini .sn-nl,.sn-risk .sn-nl{height:0}
+.sn-faq p .sn-nl{height:.6em}
+.sn-lead,.sn-faq p,.sn-step p,.sn-ex p,.sn-own p{text-wrap:pretty}
+
+/* --- three questions: what a parent cannot know today --- */
+.sn-gapq{max-width:760px;margin:72px auto 0;padding:40px 44px;text-align:center}
+.sn-gapq h3{font-size:34px}
+.sn-gapq ul{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;text-align:start}
+.sn-gapq li{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:#F7F5FD;font-size:18.5px;font-weight:600;line-height:1.4;color:#1E1840}
+.sn-gapq li i{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-family:var(--fh);font-weight:800;font-size:17px;color:#fff;background:linear-gradient(135deg,#3B2AA8,#6D3FD9 60%,#B13BC9)}
+.sn-gapq .a{margin:26px 0 0;font-family:var(--fh);font-size:23px;font-weight:700;line-height:1.3;color:#3B2AA8;text-wrap:balance}
+.sn-gapq .b{margin:10px 0 0;font-size:17.5px;line-height:1.5;color:var(--mut)}
+@media (max-width:640px){
+ .sn-gapq{margin-top:44px;padding:26px 18px}
+ .sn-gapq h3{font-size:26px}
+ .sn-gapq ul{margin-top:18px;gap:8px}
+ .sn-gapq li{padding:13px 14px;font-size:16.5px;gap:12px}
+ .sn-gapq li i{width:28px;height:28px;font-size:15px}
+ .sn-gapq .a{font-size:20px;margin-top:20px}
+ .sn-gapq .b{font-size:16px}
+}
+
+/* --- one line that carries the reader to the next part --- */
+.sn-brg{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:760px;margin:72px auto 0;text-align:center;font-family:var(--fh);font-size:30px;font-weight:700;line-height:1.25;letter-spacing:-.01em;color:#1E1840}
+.sn-brg i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#3B2AA8;background:#EEEAFD;animation:snV2Nod 1.8s ease-in-out infinite}
+@keyframes snV2Nod{0%,100%{transform:none}50%{transform:translateY(5px)}}
+.sn-try .sn-brg{margin-top:56px}
+@media (max-width:640px){.sn-brg{margin-top:44px;font-size:23px;gap:10px}.sn-try .sn-brg{margin-top:36px}}
+@media (prefers-reduced-motion:reduce){.sn-brg i{animation:none}}
+
+/* --- nothing waits: every explanation is complete the moment it is on screen.
+       Without the script everything simply shows; with it, each part arrives once, quickly, when you reach it. --- */
+.sn-gap .km,.sn-gap .km .tg,.sn-gap .det,.sn-gap .al,.sn-gap .ai .bar i,
+.sn-chart .past,.sn-chart .fut,.sn-chart .area,.sn-chart .now,.sn-chart .tag,
+.sn-chat .sn-q,.sn-chat .sn-a,.sn-convo .b,.sn-step .sn-mini,.sn-tl.yes li{animation:none}
+.sn-chat .sn-typing{display:none}
+.sn-chart .past{stroke-dashoffset:0}
+.sn-gap .orb{animation:snV2Orb 3.2s ease-in-out infinite}
+@keyframes snV2Orb{0%,100%{box-shadow:0 0 0 8px rgba(124,92,255,.08),0 0 40px rgba(124,92,255,.4)}50%{box-shadow:0 0 0 14px rgba(124,92,255,.12),0 0 60px rgba(124,92,255,.6)}}
+.sn-scs>.sn-gap{transition:opacity .35s ease}
+.sn-scs>.sn-gap.off{opacity:0;transition:opacity .35s ease,visibility 0s linear .35s}
+
+@keyframes snV2Up{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
+@keyframes snV2Pop{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:none}}
+@keyframes snV2Bar{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes snV2Draw{0%{stroke-dashoffset:1000}100%{stroke-dashoffset:0}}
+@keyframes snV2Show{0%{opacity:0}100%{opacity:1}}
+/* waiting (only ever set by the script, and only for parts still below the screen) */
+.v2w .km,.v2w .tg,.v2w .det,.v2w.al,.v2w .sn-q,.v2w .sn-a,.v2w .b,.v2w .sn-mini,
+.v2w .fut,.v2w .area,.v2w .now,.v2w .tag{opacity:0}
+.v2w .past{stroke-dashoffset:1000}
+/* arriving */
+.sn-gap .gk.v2go .km{animation:snV2Up .38s cubic-bezier(.2,.8,.2,1) both}
+.sn-gap .gk.v2go .km.m2{animation-delay:.12s}.sn-gap .gk.v2go .km.m3{animation-delay:.24s}.sn-gap .gk.v2go .km.m4{animation-delay:.36s}.sn-gap .gk.v2go .km.m5{animation-delay:.48s}
+.sn-gap .gk.v2go .ai .bar i{animation:snV2Bar 1s ease both}
+.sn-gap .gk.v2go .km .tg{animation:snV2Pop .32s cubic-bezier(.2,1.3,.4,1) .85s both}
+.sn-gap .gk.v2go .km.m4 .tg{animation-delay:.95s}.sn-gap .gk.v2go .km.m5 .tg{animation-delay:1.05s}
+.sn-gap .gk.v2go .det{animation:snV2Pop .36s cubic-bezier(.2,1.3,.4,1) 1.25s both}
+.sn-gap .al.v2go{animation:snV2Up .42s cubic-bezier(.2,.8,.2,1) .1s both}
+.sn-chart.v2go .past{animation:snV2Draw 1s cubic-bezier(.4,.1,.2,1) both}
+.sn-chart.v2go .area{animation:snV2Show .5s ease .6s both}
+.sn-chart.v2go .now{animation:snV2Show .3s ease .9s both}
+.sn-chart.v2go .fut{animation:snV2Show .5s ease 1s both}
+.sn-chart.v2go .tag{animation:snV2Up .4s cubic-bezier(.2,.8,.2,1) 1.3s both}
+.sn-chat.v2go .sn-q{animation:snV2Up .4s cubic-bezier(.2,.8,.2,1) both}
+.sn-chat.v2go .sn-a{animation:snV2Up .45s cubic-bezier(.2,.8,.2,1) .55s both}
+.sn-convo.v2go .b{animation:snV2Up .4s cubic-bezier(.2,.8,.2,1) both}
+.sn-convo.v2go .b2{animation-delay:.45s}.sn-convo.v2go .b3{animation-delay:.9s}
+.sn-step .vis.v2go .sn-mini{animation:snV2Up .4s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion:reduce){.v2w .km,.v2w .tg,.v2w .det,.v2w.al,.v2w .sn-q,.v2w .sn-a,.v2w .b,.v2w .sn-mini,.v2w .fut,.v2w .area,.v2w .now,.v2w .tag{opacity:1}.v2w .past{stroke-dashoffset:0}}
