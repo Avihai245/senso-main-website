@@ -14,3 +14,18 @@ Pushing to `main` triggers an Amplify deploy.
 ```bash
 python3 -m http.server 8000
 ```
+
+## Homepage v2 (new page order, private-chat messaging, hard FAQ)
+The restructured homepage is generated, not hand-edited:
+
+- `_src/home-base/<lang>.html` – the homepages as they were before the change (the source)
+- `_src/home_v2.py` – the order of the sections, the added texts per language, and every structural change
+- `_src/home-v2/v2.css`, `_src/home-v2/v2.js` – the added styles and script
+
+```bash
+python3 _src/home_v2.py preview   # writes /preview/ and /preview/he/ (noindex), for review
+python3 _src/home_v2.py live      # writes /index.html and /he/index.html
+```
+
+A campaign link can open the page on the promise of its ad: `?topic=bullying`
+(also `exclusion`, `strangers`, `harassment`, `distress`) puts that word first in the headline.
