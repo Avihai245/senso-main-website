@@ -1350,7 +1350,15 @@ body{overflow-x:hidden;margin:0}
 @media (max-width:640px){#pricing .pr-rail>.prc{flex:0 0 min(304px,84vw)!important}}
 
 /* live page: nothing waits for scroll to become readable (the scroll-driven fade left parts dim and blurred) */
-.rv{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
+.rv,.sn-head .sn-h2,.sn-stat b,.sn-tl.yes:before{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
+/* floating call to action: appears after the hero, steps aside at the footer */
+.sn .sn-sticky{display:flex!important;flex-direction:column;align-items:stretch;gap:7px;position:fixed;inset-inline:0;bottom:0;z-index:60;margin:0 auto;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -10px 30px -18px rgba(40,25,110,.55);text-align:center;transform:translateY(115%);visibility:hidden;transition:transform .3s ease,visibility .3s}
+.sn .sn-sticky.on{transform:none;visibility:visible}
+.sn .sn-sticky .sn-btn{height:52px;width:100%}
+.sn .sn-sticky span{font-size:13.5px;line-height:1.45;color:#3b3560;font-weight:500;text-wrap:balance}
+@media (min-width:641px){.sn .sn-sticky{inset-inline:auto;left:50%;bottom:18px;width:min(460px,calc(100vw - 32px));margin:0;padding:14px 16px;border-radius:20px;box-shadow:0 18px 50px -18px rgba(40,25,110,.55),0 0 0 1px rgba(40,25,110,.08);transform:translate(-50%,140%)}
+.sn .sn-sticky.on{transform:translate(-50%,0)}}
+@media (prefers-reduced-motion:reduce){.sn .sn-sticky{transition:none}}
 </style>
 </head>
 <body>
@@ -1616,7 +1624,9 @@ root.querySelectorAll('.prkids button').forEach(function(b){b.addEventListener('
 <div class="sn-fb"><span>© 2026 Senso. כל הזכויות שמורות.</span><span>Senso תומך בהורים. הוא לא מחליף את שיקול הדעת של ההורה או עזרה מקצועית.</span></div>
 </div></footer>
 
-<div class="sn-sticky"><a class="sn-btn pri" href="https://app.sensoai.io/signup?lang=he" data-cta="site">פתיחת חשבון</a><span>30 שניות. בלי סיסמה.</span></div>
+<div class="sn-sticky"><a class="sn-btn pri" href="https://app.sensoai.io/signup?lang=he" data-cta="site">פתיחת חשבון</a><span>Senso כבר זיהה בזמן 2 מקרים של חרם חמור, ומקרה אחד שבו ילד היה בסכנת חיים.</span></div><script>(function(){var b=document.querySelector('.sn-sticky'),h=document.querySelector('#top .sn-ctas'),f=document.querySelector('.sn footer');if(!b)return;
+function u(){var past=h?h.getBoundingClientRect().bottom<0:scrollY>400,end=f&&f.getBoundingClientRect().top<innerHeight-40;b.classList.toggle('on',past&&!end)}
+addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()})();</script>
 </div>
 <script src="/cta.js" defer></script>
 </body>
