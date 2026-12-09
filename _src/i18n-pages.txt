@@ -698,19 +698,19 @@ de: Senso öffnet Ihnen nicht das WhatsApp Ihres Kindes. Sie sehen einen Chat nu
 he: Senso לא פותח לכם את ה-WhatsApp של הילד. רואים שיחה רק כשהיא מסוכנת; שיחות יומיומיות, אנשי קשר שהוחרגו ושיחות טלפון נשארים פרטיים.
 ar: لا يفتح لك Senso واتساب طفلك. ترى المحادثة فقط عندما تكون خطرة؛ وتبقى المحادثات اليومية وجهات الاتصال المستبعدة والمكالمات خاصة.
 
-Senso has three monthly plans: <b>Starter at $59</b>, <b>Family at $69</b> and <b>Premium at $79</b>. Every plan includes your first child; children 2 and 3 cost $18 more each and children 4 to 11 cost $15 more each. You can cancel anytime.
-es: Senso tiene tres planes mensuales: <b>Starter por $59</b>, <b>Family por $69</b> y <b>Premium por $79</b>. Todos incluyen al primer hijo; los hijos 2 y 3 cuestan $18 más cada uno y los hijos 4 a 11, $15 más cada uno. Puede cancelar cuando quiera.
-fr: Senso propose trois formules mensuelles : <b>Starter à 59 $</b>, <b>Family à 69 $</b> et <b>Premium à 79 $</b>. Chaque formule inclut votre premier enfant ; les enfants 2 et 3 coûtent 18 $ de plus chacun et les enfants 4 à 11, 15 $ de plus chacun. Résiliable à tout moment.
-de: Senso hat drei Monatstarife: <b>Starter für 59 $</b>, <b>Family für 69 $</b> und <b>Premium für 79 $</b>. Jeder Tarif enthält Ihr erstes Kind; Kind 2 und 3 kosten je 18 $ mehr, Kind 4 bis 11 je 15 $ mehr. Jederzeit kündbar.
-he: ל-Senso שלוש תוכניות חודשיות: <b>Starter ב-$59</b>, <b>Family ב-$69</b> ו-<b>Premium ב-$79</b>. כל תוכנית כוללת את הילד הראשון; ילדים 2 ו-3 עולים $18 נוספים כל אחד, וילדים 4 עד 11 עולים $15 נוספים כל אחד. אפשר לבטל בכל עת.
-ar: لدى Senso ثلاث خطط شهرية: <b>Starter بـ $59</b> و<b>Family بـ $69</b> و<b>Premium بـ $79</b>. تشمل كل خطة طفلك الأول؛ ويكلف الطفلان 2 و3 مبلغ $18 إضافيًا لكل منهما، والأطفال من 4 إلى 11 مبلغ $15 إضافيًا لكل منهم. يمكنك الإلغاء في أي وقت.
+Senso has three monthly plans: <b>Watch at $59</b>, <b>Care at $69</b> and <b>Shield at $79</b>. Every plan includes your first child; children 2 and 3 cost $18 more each and children 4 to 11 cost $15 more each. You can cancel anytime.
+es: Senso tiene tres planes mensuales: <b>Watch por $59</b>, <b>Care por $69</b> y <b>Shield por $79</b>. Todos incluyen al primer hijo; los hijos 2 y 3 cuestan $18 más cada uno y los hijos 4 a 11, $15 más cada uno. Puede cancelar cuando quiera.
+fr: Senso propose trois formules mensuelles : <b>Watch à 59 $</b>, <b>Care à 69 $</b> et <b>Shield à 79 $</b>. Chaque formule inclut votre premier enfant ; les enfants 2 et 3 coûtent 18 $ de plus chacun et les enfants 4 à 11, 15 $ de plus chacun. Résiliable à tout moment.
+de: Senso hat drei Monatstarife: <b>Watch für 59 $</b>, <b>Care für 69 $</b> und <b>Shield für 79 $</b>. Jeder Tarif enthält Ihr erstes Kind; Kind 2 und 3 kosten je 18 $ mehr, Kind 4 bis 11 je 15 $ mehr. Jederzeit kündbar.
+he: ל-Senso שלוש תוכניות חודשיות: <b>Watch ב-$59</b>, <b>Care ב-$69</b> ו-<b>Shield ב-$79</b>. כל תוכנית כוללת את הילד הראשון; ילדים 2 ו-3 עולים $18 נוספים כל אחד, וילדים 4 עד 11 עולים $15 נוספים כל אחד. אפשר לבטל בכל עת.
+ar: لدى Senso ثلاث خطط شهرية: <b>Watch بـ $59</b> و<b>Care بـ $69</b> و<b>Shield بـ $79</b>. تشمل كل خطة طفلك الأول؛ ويكلف الطفلان 2 و3 مبلغ $18 إضافيًا لكل منهما، والأطفال من 4 إلى 11 مبلغ $15 إضافيًا لكل منهم. يمكنك الإلغاء في أي وقت.
 
-Senso has three monthly plans: Starter $59, Family $69 and Premium $79, first child included. Extra children from $15. Cancel anytime.
-es: Senso tiene tres planes mensuales: Starter $59, Family $69 y Premium $79, primer hijo incluido. Hijos adicionales desde $15. Cancele cuando quiera.
-fr: Senso propose trois formules mensuelles : Starter 59 $, Family 69 $ et Premium 79 $, premier enfant inclus. Enfants supplémentaires dès 15 $. Résiliable à tout moment.
-de: Senso hat drei Monatstarife: Starter 59 $, Family 69 $ und Premium 79 $, erstes Kind inklusive. Weitere Kinder ab 15 $. Jederzeit kündbar.
-he: ל-Senso שלוש תוכניות חודשיות: Starter ‏$59, Family ‏$69 ו-Premium ‏$79, כולל הילד הראשון. ילדים נוספים החל מ-$15. ביטול בכל עת.
-ar: لدى Senso ثلاث خطط شهرية: Starter بـ $59 وFamily بـ $69 وPremium بـ $79، تشمل الطفل الأول. أطفال إضافيون ابتداءً من $15. يمكنك الإلغاء في أي وقت.
+Senso has three monthly plans: Watch $59, Care $69 and Shield $79, first child included. Extra children from $15. Cancel anytime.
+es: Senso tiene tres planes mensuales: Watch $59, Care $69 y Shield $79, primer hijo incluido. Hijos adicionales desde $15. Cancele cuando quiera.
+fr: Senso propose trois formules mensuelles : Watch 59 $, Care 69 $ et Shield 79 $, premier enfant inclus. Enfants supplémentaires dès 15 $. Résiliable à tout moment.
+de: Senso hat drei Monatstarife: Watch 59 $, Care 69 $ und Shield 79 $, erstes Kind inklusive. Weitere Kinder ab 15 $. Jederzeit kündbar.
+he: ל-Senso שלוש תוכניות חודשיות: Watch ‏$59, Care ‏$69 ו-Shield ‏$79, כולל הילד הראשון. ילדים נוספים החל מ-$15. ביטול בכל עת.
+ar: لدى Senso ثلاث خطط شهرية: Watch بـ $59 وCare بـ $69 وShield بـ $79، تشمل الطفل الأول. أطفال إضافيون ابتداءً من $15. يمكنك الإلغاء في أي وقت.
 
 Senso is an AI child-safety app for parents. It alerts parents when their child faces bullying, harassment or a dangerous contact on WhatsApp, and keeps the child's everyday chats private.
 es: Senso es una app de seguridad infantil con IA para padres. Avisa a los padres cuando su hijo sufre acoso, hostigamiento o un contacto peligroso en WhatsApp, y mantiene privados sus chats cotidianos.
@@ -768,12 +768,12 @@ de: Quellen
 he: מקורות
 ar: المصادر
 
-Starter fits one child getting a first phone. Family fits active teens and busy family chats, and adds the AI assistant for parents. Premium fits the most connected kids, with the highest message allowance and priority support.
-es: Starter es para un hijo con su primer móvil. Family es para adolescentes activos y chats familiares concurridos, y añade el asistente de IA para padres. Premium es para los más conectados, con el mayor volumen de mensajes y soporte prioritario.
-fr: Starter convient à un enfant qui a son premier téléphone. Family convient aux ados actifs et aux discussions familiales animées, et ajoute l'assistant IA pour les parents. Premium convient aux enfants les plus connectés, avec le plus de messages et un support prioritaire.
-de: Starter passt zu einem Kind mit dem ersten Handy. Family passt zu aktiven Teenagern und lebhaften Familienchats und bietet zusätzlich den KI-Assistenten für Eltern. Premium passt zu den am stärksten vernetzten Kindern, mit dem größten Nachrichtenkontingent und Priority-Support.
-he: Starter מתאים לילד אחד שמקבל טלפון ראשון. Family מתאים לבני נוער פעילים ולצ'אטים משפחתיים עמוסים, ומוסיף את עוזר ה-AI להורים. Premium מתאים לילדים המחוברים ביותר, עם מכסת ההודעות הגבוהה ביותר ותמיכה בעדיפות.
-ar: Starter يناسب طفلًا واحدًا يحصل على هاتفه الأول. Family يناسب المراهقين النشطين ومحادثات العائلة المزدحمة، ويضيف مساعد الذكاء الاصطناعي للوالدين. Premium يناسب الأطفال الأكثر اتصالًا، مع أعلى حصة رسائل ودعم ذي أولوية.
+Watch fits one child getting a first phone. Care fits active teens and busy family chats, and adds the AI assistant for parents. Shield fits the most connected kids, with the highest message allowance and priority support.
+es: Watch es para un hijo con su primer móvil. Care es para adolescentes activos y chats familiares concurridos, y añade el asistente de IA para padres. Shield es para los más conectados, con el mayor volumen de mensajes y soporte prioritario.
+fr: Watch convient à un enfant qui a son premier téléphone. Care convient aux ados actifs et aux discussions familiales animées, et ajoute l'assistant IA pour les parents. Shield convient aux enfants les plus connectés, avec le plus de messages et un support prioritaire.
+de: Watch passt zu einem Kind mit dem ersten Handy. Care passt zu aktiven Teenagern und lebhaften Familienchats und bietet zusätzlich den KI-Assistenten für Eltern. Shield passt zu den am stärksten vernetzten Kindern, mit dem größten Nachrichtenkontingent und Priority-Support.
+he: Watch מתאים לילד אחד שמקבל טלפון ראשון. Care מתאים לבני נוער פעילים ולצ'אטים משפחתיים עמוסים, ומוסיף את עוזר ה-AI להורים. Shield מתאים לילדים המחוברים ביותר, עם מכסת ההודעות הגבוהה ביותר ותמיכה בעדיפות.
+ar: Watch يناسب طفلًا واحدًا يحصل على هاتفه الأول. Care يناسب المراهقين النشطين ومحادثات العائلة المزدحمة، ويضيف مساعد الذكاء الاصطناعي للوالدين. Shield يناسب الأطفال الأكثر اتصالًا، مع أعلى حصة رسائل ودعم ذي أولوية.
 
 Support
 es: Soporte

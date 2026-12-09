@@ -47,9 +47,9 @@ Support: support@sensoai.io · Privacy: privacy@sensoai.io
 
 ## Pricing (USD, billed monthly, first child included)
 
-- Starter: $59/month. Up to 1,500 messages per child a month, WhatsApp, basic monitoring and alerts, basic support.
-- Family: $69/month. Up to 3,000 messages per child a month, WhatsApp, AI assistant for parent consultation, extended support, advanced child-level reports.
-- Premium: $79/month. Up to 5,000 messages per child a month, WhatsApp, advanced AI assistant, priority support, advanced analytics and alerts.
+- Watch: $59/month. Up to 1,500 messages per child a month, WhatsApp, basic monitoring and alerts, basic support.
+- Care: $69/month. Up to 3,000 messages per child a month, WhatsApp, AI assistant for parent consultation, extended support, advanced child-level reports.
+- Shield: $79/month. Up to 5,000 messages per child a month, WhatsApp, advanced AI assistant, priority support, advanced analytics and alerts.
 - Additional children: +$18 each for children 2–3, +$15 each for children 4–11. Cancel anytime.
 
 ## Pages
