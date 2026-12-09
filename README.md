@@ -38,6 +38,8 @@ A campaign link can open the page on the promise of its ad: `?topic=bullying`
 - the headline's letters travel with the page (`_src/h1-fonts/`), so the first screen never jumps; when a headline
   gets a new character the build needs `pip install fonttools brotli` once to rebuild that file
 - Google Analytics keeps the settings of `/analytics.js`, inlined; the gtag library loads after the page
-- the logo is a small WebP; the cookie banner (`consent.js`) opens with the visitor's first action on the page
+- the logo is a small WebP
+- `consent.js` (all pages): Google Tag Manager with the Meta Pixel loads for every visitor, with their first action on
+  the page or 3 seconds after it has loaded; the cookie banner is a notice with one close button, not a choice
 
 `/assets/v1/` is cached for a year (`customHttp.yml`): a changed file there needs a new name or a new folder (`v2`).
