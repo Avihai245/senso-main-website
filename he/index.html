@@ -1388,6 +1388,7 @@ body{overflow-x:hidden;margin:0}
 
 /* live page: nothing waits for scroll to become readable (the scroll-driven fade left parts dim and blurred) */
 .rv,.sn-head .sn-h2,.sn-stat b,.sn-tl.yes:before{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
+.sn[lang=de] .sn-h{hyphens:auto;overflow-wrap:break-word}
 /* floating call to action: appears after the hero, steps aside at the footer */
 .sn .sn-sticky{display:flex!important;flex-direction:column;align-items:stretch;gap:7px;position:fixed;inset-inline:0;bottom:0;z-index:60;margin:0 auto;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -10px 30px -18px rgba(40,25,110,.55);text-align:center;transform:translateY(115%);visibility:hidden;transition:transform .3s ease,visibility .3s}
 .sn .sn-sticky.on{transform:none;visibility:visible}
