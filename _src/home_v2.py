@@ -14,6 +14,8 @@ import re
 import sys
 from pathlib import Path
 
+import perf
+
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
 CSS = (SRC / 'home-v2' / 'v2.css').read_text(encoding='utf-8')
@@ -693,6 +695,7 @@ def build(lang, mode):
         out = ROOT / 'preview' / ('' if lang == 'en' else lang) / 'index.html'
     else:
         out = ROOT / ('' if lang == 'en' else lang) / 'index.html'
+    s = perf.optimize(s, lang)  # delivery only: fonts, analytics loading, logo, heading order
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(s, encoding='utf-8')
     print('%s -> %s (%d bytes)' % (lang, out.relative_to(ROOT), len(s.encode('utf-8'))))

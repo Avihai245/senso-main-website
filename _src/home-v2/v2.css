@@ -313,3 +313,19 @@
  .sn-lead .sn-nl{height:.14em}
 }
 h2 .sn-nl,h3 .sn-nl{height:0}
+
+/* ---------- PageSpeed pass: accessibility (contrast 4.5:1 on small text, heading order) ---------- */
+.sn-foot h3{margin:0 0 14px;color:#fff;font-size:15px;font-weight:600}
+.sn-costg small,.sn-costs small,.sn-costq small,.sn-costn{color:#766E93}
+.sn-tl time{color:#6D6885}
+.sn-ctx .ok em{color:#137955}
+.sn-ctx .bad em{color:#BC3B22}
+.sn-tryb .opts small{color:#766D99}
+.sn-o.s em{color:#127451}
+.sn-o.m em{color:#955A00}
+.sn-o.h em{color:#AE371F}
+.prl li.off span{color:#776BAA}
+
+/* ---------- PageSpeed pass: the headline and the opening paragraph are on screen with the first paint
+   (they are the largest content, LCP); the buttons and the lines under them still ease in ---------- */
+.sn-hero .sn-h1.sn-in,.sn-hero .sn-lead.sn-in{animation:none}

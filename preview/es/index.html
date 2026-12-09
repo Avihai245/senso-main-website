@@ -33,9 +33,48 @@
 <link href="/assets/apple-touch-icon.png" rel="apple-touch-icon"/>
 <script>window.snMoney=(function(){var ils=document.documentElement.lang==='he';try{if(Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Jerusalem')ils=true}catch(e){}
 function M(usd,dec){var v=ils?usd*3.7:usd;return(ils?'\u20aa':'$')+(dec||Math.round(v*100)%100?v.toFixed(2):Math.round(v))}M.ils=ils;return M})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Inter+Tight:wght@600;700;800;900&amp;family=Heebo:wght@500;700;800;900&amp;family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/v1/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/v1/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/v1/fonts/inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/v1/fonts/inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/v1/fonts/inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/v1/fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/v1/fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/v1/fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/v1/fonts/inter-tight-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/v1/fonts/inter-tight-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/v1/fonts/inter-tight-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/v1/fonts/inter-tight-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/v1/fonts/inter-tight-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/v1/fonts/inter-tight-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/v1/fonts/inter-tight-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/v1/fonts/inter-tight-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/v1/fonts/heebo-hebrew-wght-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/v1/fonts/heebo-hebrew-wght-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/v1/fonts/heebo-hebrew-wght-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/v1/fonts/heebo-hebrew-wght-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/v1/fonts/heebo-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/v1/fonts/heebo-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/v1/fonts/heebo-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/v1/fonts/heebo-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/v1/fonts/heebo-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/v1/fonts/heebo-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/v1/fonts/heebo-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/v1/fonts/heebo-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-hebrew-500-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-hebrew-600-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-hebrew-700-normal.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans Hebrew';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/v1/fonts/ibm-plex-sans-hebrew-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
 :root{--font-sans:var(--fb,system-ui,sans-serif);--primary:#3B2AA8;--card:#fff;--border:#E3DDF7;--shadow-xl:0 -10px 30px -18px rgba(40,25,110,.55)}body{font-family:Inter,"IBM Plex Sans Hebrew",system-ui,sans-serif;color:#1E1840}
 html,body{margin:0;background:#F7F5FD;scroll-behavior:smooth}
 
@@ -1702,12 +1741,28 @@ body{overflow-x:hidden;margin:0}
  .sn-lead .sn-nl{height:.14em}
 }
 h2 .sn-nl,h3 .sn-nl{height:0}
+
+/* ---------- PageSpeed pass: accessibility (contrast 4.5:1 on small text, heading order) ---------- */
+.sn-foot h3{margin:0 0 14px;color:#fff;font-size:15px;font-weight:600}
+.sn-costg small,.sn-costs small,.sn-costq small,.sn-costn{color:#766E93}
+.sn-tl time{color:#6D6885}
+.sn-ctx .ok em{color:#137955}
+.sn-ctx .bad em{color:#BC3B22}
+.sn-tryb .opts small{color:#766D99}
+.sn-o.s em{color:#127451}
+.sn-o.m em{color:#955A00}
+.sn-o.h em{color:#AE371F}
+.prl li.off span{color:#776BAA}
+
+/* ---------- PageSpeed pass: the headline and the opening paragraph are on screen with the first paint
+   (they are the largest content, LCP); the buttons and the lines under them still ease in ---------- */
+.sn-hero .sn-h1.sn-in,.sn-hero .sn-lead.sn-in{animation:none}
 </style>
 </head>
 <body>
 <div class="sn" lang="es" dir="ltr" style="width: 100%; position: relative">
 <header class="sn-top"><div class="sn-w">
-<a class="sn-logo" href="#top" aria-label="Senso"><img src="/assets/senso-mark.png" alt=""><span class="sn-word">senso</span></a>
+<a class="sn-logo" href="#top" aria-label="Senso"><img src="/assets/v1/senso-mark-64.webp" alt=""><span class="sn-word">senso</span></a>
 <nav class="sn-nav" aria-label="Principal"><a href="#how">Cómo funciona</a><a href="#features">Qué detecta</a><a href="#privacy">Privacidad</a><a href="#pricing">Precios</a><a href="#faq">Preguntas</a></nav>
 <div class="sn-acts"><details class="sn-lang"><summary aria-label="Idioma"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.800 0 18M12 3c-3 3.200-3 14.800 0 18"/></svg><span class="full">Español</span><span class="code">ES</span></summary><ul><li><a href="/preview/" lang="en">English</a></li><li><a href="/preview/he/" lang="he">עברית</a></li><li><a href="/preview/es/" lang="es" aria-current="true">Español</a></li><li><a href="/preview/de/" lang="de">Deutsch</a></li><li><a href="/preview/fr/" lang="fr">Français</a></li><li><a href="/preview/ar/" lang="ar">العربية</a></li></ul></details><a class="sn-btn sec" href="https://app.sensoai.io/login?lang=es" data-cta="login">Iniciar sesión</a><a class="sn-btn pri" href="https://app.sensoai.io/signup?lang=es" data-cta="site"><span class="lg">Crear cuenta</span><span class="sm">Crear cuenta</span></a><details class="sn-menu"><summary aria-label="Menú"><svg class="b" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><div class="pn"><nav aria-label="Menú"><a href="#how">Cómo funciona</a><a href="#features">Qué detecta</a><a href="#privacy">Privacidad</a><a href="#pricing">Precios</a><a href="#faq">Preguntas</a></nav><a class="in" href="https://app.sensoai.io/login?lang=es" data-cta="login">Iniciar sesión</a><div class="lg"><a href="/preview/" lang="en">English</a><a href="/preview/he/" lang="he">עברית</a><a href="/preview/es/" lang="es" aria-current="true">Español</a><a href="/preview/de/" lang="de">Deutsch</a><a href="/preview/fr/" lang="fr">Français</a><a href="/preview/ar/" lang="ar">العربية</a></div></div></details></div>
 </div></header>
@@ -1724,18 +1779,18 @@ h2 .sn-nl,h3 .sn-nl{height:0}
 </div>
 <div class="sn-in d3 sn-hdm"><div class="sn-swt" role="group" aria-label="Dónde ocurre"><button type="button" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3 2.700-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.400"/><path d="M16.500 14c2.600.2 4.500 1.900 4.500 4.500"/></svg>Grupo de clase</button><button type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.800 7L4 20l1.100-4A8 8 0 1 1 20 12z"/></svg>Chat privado</button></div><div class="sn-scs"><div class="sn-gap sn-edge" aria-hidden="true">
 <div class="gk"><span class="lbl bad"><i></i>Lo que está pasando ahora en el grupo de clase de Noa</span><div class="ai"><span class="sp"></span>La IA lee el contexto<span class="bar"><i></i></span></div><div class="chat"><div class="km m1"><i style="background:#F9A8D4"></i><span>¿Quién viene el sábado? 🎉</span></div><div class="km m2"><i style="background:#93C5FD"></i><span>Todos menos ella 😂</span><em class="tg">Exclusión</em></div><div class="km m3"><i style="background:#FCD34D"></i><span>jajaja</span></div><div class="km m4"><i style="background:#86EFAC"></i><span>Ni se te ocurra aparecer</span><em class="tg">Amenaza</em></div><div class="km m5"><i style="background:#C4B5FD"></i><span>Aquí nadie te quiere</span><em class="tg">Humillación</em></div></div><span class="det">Senso detectó exclusión</span></div>
-<div class="gmid"><span class="orb"><img src="/assets/senso-mark.png" alt=""></span></div>
+<div class="gmid"><span class="orb"><img src="/assets/v1/senso-mark-64.webp" alt=""></span></div>
 <div class="gp"><span class="lbl ok"><i></i>Lo que usted sabe</span>
 <div class="row no"><small>Sin Senso</small><div class="kidmsg"><b>Todo bien, mamá 🙂</b><span>Noa le escribe</span></div></div>
-<div class="row yes"><small>Con Senso</small><div class="al"><div class="h"><img src="/assets/senso-mark.png" alt="">SENSO<span>ahora</span></div><b>Exclusión en el grupo de clase</b><p>Están dejando de lado a Noa.<u class="sn-nl"></u>Así puede hablarlo esta noche.</p></div></div>
+<div class="row yes"><small>Con Senso</small><div class="al"><div class="h"><img src="/assets/v1/senso-mark-64.webp" alt="">SENSO<span>ahora</span></div><b>Exclusión en el grupo de clase</b><p>Están dejando de lado a Noa.<u class="sn-nl"></u>Así puede hablarlo esta noche.</p></div></div>
 </div>
 </div>
 <div class="sn-gap sn-edge off" aria-hidden="true">
 <div class="gk"><span class="lbl bad"><i></i>Lo que está pasando ahora en un chat privado de Daniel</span><div class="ai"><span class="sp"></span>La IA lee el contexto<span class="bar"><i></i></span></div><div class="chat"><div class="km m1"><i style="background:#93C5FD"></i><span>Te vi solo en el recreo 😂</span></div><div class="km m2"><i style="background:#93C5FD"></i><span>No vales nada</span><em class="tg">Humillación</em></div><div class="km m3 me"><span>Ya, déjame en paz</span></div><div class="km m4"><i style="background:#93C5FD"></i><span>Si se lo cuentas a alguien, estás muerto</span><em class="tg">Amenaza</em></div><div class="km m5"><i style="background:#93C5FD"></i><span>Mañana te espero a la salida</span><em class="tg">Violencia</em></div></div><span class="det">Senso detectó acoso y una amenaza</span></div>
-<div class="gmid"><span class="orb"><img src="/assets/senso-mark.png" alt=""></span></div>
+<div class="gmid"><span class="orb"><img src="/assets/v1/senso-mark-64.webp" alt=""></span></div>
 <div class="gp"><span class="lbl ok"><i></i>Lo que usted sabe</span>
 <div class="row no"><small>Sin Senso</small><div class="kidmsg"><b>Solo estoy cansado, papá</b><span>Daniel le escribe</span></div></div>
-<div class="row yes"><small>Con Senso</small><div class="al"><div class="h"><img src="/assets/senso-mark.png" alt="">SENSO<span>ahora</span></div><b>Amenaza en un chat privado</b><p>Un compañero de clase está amenazando a Daniel.<u class="sn-nl"></u>Así puede hablarlo esta noche.</p></div></div>
+<div class="row yes"><small>Con Senso</small><div class="al"><div class="h"><img src="/assets/v1/senso-mark-64.webp" alt="">SENSO<span>ahora</span></div><b>Amenaza en un chat privado</b><p>Un compañero de clase está amenazando a Daniel.<u class="sn-nl"></u>Así puede hablarlo esta noche.</p></div></div>
 </div>
 </div>
 </div>
@@ -1782,7 +1837,7 @@ h2 .sn-nl,h3 .sn-nl{height:0}
 <div class="sn-head rv"><span class="sn-chap"><i></i>La misma semana. Dos finales.</span><h2 id="sn-e" class="sn-h sn-h2">La cuestión no es si va a pasar.<u class="sn-nl"></u>Es cuándo se entera usted.</h2></div>
 <div class="sn-ends">
 <div class="sn-endc no rv"><div class="hd"><span class="dot"></span>Sin Senso</div><ol class="sn-tl no"><li><time>Dom</time><span>Crean un nuevo grupo de clase. Sin ella.</span></li><li><time>Mar</time><span>Está callada en la cena. «Todo bien».</span></li><li><time>Jue</time><span>No quiere ir al colegio.</span></li><li class="end"><span>Tres semanas después, se entera por otro padre.</span></li></ol></div>
-<div class="sn-endc yes sn-g sn-edge rv"><div class="hd"><img src="/assets/senso-mark.png" alt="">Con Senso</div><ol class="sn-tl yes"><li><time>Dom 15:40</time><span>Alerta: exclusión en el grupo de clase.</span></li><li><time>Dom 20:30</time><span>Una charla tranquila en casa, con consejos de su asesor.</span></li><li><time>Lun</time><span>Unas palabras discretas con la profesora o con otro padre.</span></li><li class="end"><span>En pocos días vuelve a formar parte del grupo.</span></li></ol></div>
+<div class="sn-endc yes sn-g sn-edge rv"><div class="hd"><img src="/assets/v1/senso-mark-64.webp" alt="">Con Senso</div><ol class="sn-tl yes"><li><time>Dom 15:40</time><span>Alerta: exclusión en el grupo de clase.</span></li><li><time>Dom 20:30</time><span>Una charla tranquila en casa, con consejos de su asesor.</span></li><li><time>Lun</time><span>Unas palabras discretas con la profesora o con otro padre.</span></li><li class="end"><span>En pocos días vuelve a formar parte del grupo.</span></li></ol></div>
 </div>
 <p class="sn-enote">Un caso ilustrativo.</p>
 </div>
@@ -1796,7 +1851,7 @@ h2 .sn-nl,h3 .sn-nl{height:0}
 <div class="sn-dots" aria-hidden="true"><span class="sn-dot" style="offset-path:path('M 170 70 C 260 30, 330 30, 420 70');animation-delay:-0s"></span><span class="sn-dot" style="offset-path:path('M 170 70 C 260 30, 330 30, 420 70');animation-delay:-1.07s"></span><span class="sn-dot" style="offset-path:path('M 170 70 C 260 30, 330 30, 420 70');animation-delay:-2.14s"></span><span class="sn-dot r" style="offset-path:path('M 600 70 C 690 110, 760 110, 850 70');animation-delay:-0.5s"></span><span class="sn-dot r" style="offset-path:path('M 600 70 C 690 110, 760 110, 850 70');animation-delay:-1.57s"></span><span class="sn-dot r" style="offset-path:path('M 600 70 C 690 110, 760 110, 850 70');animation-delay:-2.64s"></span></div>
 <div class="sn-nodes">
 <div class="sn-node"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></span>El WhatsApp de su hijo<small>Todos los chats, privados y de grupo</small></div>
-<div class="sn-node"><span class="sn-core"><img src="/assets/senso-mark.png" alt=""></span>Senso AI<small>Entiende el contexto, no palabras clave</small></div>
+<div class="sn-node"><span class="sn-core"><img src="/assets/v1/senso-mark-128.webp" alt=""></span>Senso AI<small>Entiende el contexto, no palabras clave</small></div>
 <div class="sn-node"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFB4A2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/><path d="M16 7l2-2"/></svg></span>Su teléfono<small>Una alerta solo cuando hay riesgo</small></div>
 </div>
 </div></div>
@@ -1880,7 +1935,7 @@ h2 .sn-nl,h3 .sn-nl{height:0}
 </div>
 </div>
 <div class="sn-chat sn-g sn-edge rv" aria-hidden="true">
-<div class="t"><img src="/assets/senso-mark.png" alt=""><div>Asesor de IA de Senso<small>● en línea</small></div></div>
+<div class="t"><img src="/assets/v1/senso-mark-64.webp" alt=""><div>Asesor de IA de Senso<small>● en línea</small></div></div>
 <div class="sn-q">¿Cómo hablo con Noa sobre el grupo de clase sin avergonzarla?</div>
 <div class="sn-typing"><i></i><i></i><i></i></div>
 <div class="sn-a">Empiece por cómo se siente, no por los mensajes. Pruebe: «Esta semana te vi decaída. ¿Pasa algo con la clase?». Deje que ella lleve la conversación. Si se abre, pregúntele qué le ayudaría antes de contactar con nadie.</div>
@@ -1966,21 +2021,21 @@ root.querySelectorAll('.prkids button').forEach(function(b){b.addEventListener('
 </section>
 <section class="sn-cta" aria-labelledby="sn-ct">
 <div class="sn-w"><div class="sn-ctab rv">
-<img class="m" src="/assets/senso-mark.png" alt="">
+<img class="m" src="/assets/v1/senso-mark-128.webp" alt="">
 <h2 id="sn-ct" class="sn-h">No necesitan que usted lea sus mensajes.<br><span style="opacity:.85">Necesitan que esté ahí a tiempo.</span></h2>
 <p>Desde $59 al mes.<u class="sn-nl"></u>Su primer hijo está incluido y puede cancelar cuando quiera.</p>
 <a class="sn-btn pri" href="https://app.sensoai.io/signup?lang=es" data-cta="site">Crear cuenta</a>
 <div class="sn-flow"><span class="ft">Qué pasa después de tocar el botón</span><ol><li><b>1</b><span>Crear cuenta</span></li><li><b>2</b><span>Elija un plan</span></li><li><b>3</b><span>Cuéntenos sobre su hijo</span></li><li><b>4</b><span>Conecten WhatsApp juntos</span></li></ol><span class="fn">Unos minutos, de principio a fin</span></div>
-<div class="sn-stores"><a class="sn-store" href="https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651"><img src="/assets/apple_logo.png" alt=""><span><small>Descárguelo en el</small><b>App Store</b></span></a><a class="sn-store" href="https://play.google.com/store/apps/details?id=com.app.senso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l9.2-9.6-9.2-9.6zm10.4 10.8L5.6 22.6l11-6.3-2-3.1zm4.6-3.2-2.5-1.4-2.4 3.4 2.4 3.4 2.5-1.4c1.2-.7 1.2-3.3 0-4zM5.6 1.4l9 9.4 2-3.1-11-6.3z" fill="#fff"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a></div>
+<div class="sn-stores"><a class="sn-store" href="https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651"><img src="/assets/v1/apple_logo.png" alt=""><span><small>Descárguelo en el</small><b>App Store</b></span></a><a class="sn-store" href="https://play.google.com/store/apps/details?id=com.app.senso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l9.2-9.6-9.2-9.6zm10.4 10.8L5.6 22.6l11-6.3-2-3.1zm4.6-3.2-2.5-1.4-2.4 3.4 2.4 3.4 2.5-1.4c1.2-.7 1.2-3.3 0-4zM5.6 1.4l9 9.4 2-3.1-11-6.3z" fill="#fff"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a></div>
 </div></div>
 </section>
 <footer class="sn-foot"><div class="sn-w">
 <div class="sn-fg">
-<div><a class="sn-logo" href="#top" aria-label="Senso"><img src="/assets/senso-mark.png" alt=""><span class="sn-word">senso</span></a><p>Seguridad con IA para familias. Senso avisa a los padres cuando su hijo los necesita y mantiene todo lo demás en privado.</p></div>
-<div><h4>Producto</h4><ul><li><a href="#how">Cómo funciona</a></li><li><a href="#features">Qué detecta</a></li><li><a href="#pricing">Precios</a></li><li><a href="#faq">Preguntas</a></li><li><a href="https://app.sensoai.io/login?lang=es">Iniciar sesión</a></li></ul></div>
-<div><h4>Empresa</h4><ul><li><a href="/es/about/">Acerca de</a></li><li><a href="/es/contact/">Contacto</a></li><li><a href="/es/blog/">Blog</a></li></ul></div>
-<div><h4>Legal</h4><ul><li><a href="https://app.sensoai.io/privacy">Política de privacidad</a></li><li><a href="https://app.sensoai.io/terms">Términos del servicio</a></li><li><a href="https://app.sensoai.io/cookies">Cookies</a></li><li><a href="https://app.sensoai.io/accessibility">Accesibilidad</a></li></ul></div>
-<div><h4>Ayuda</h4><ul><li><a href="https://app.sensoai.io/support">Centro de ayuda</a></li><li><a href="mailto:support@sensoai.io">support@sensoai.io</a></li><li><a href="https://app.sensoai.io/delete-account">Eliminar cuenta</a></li></ul></div>
+<div><a class="sn-logo" href="#top" aria-label="Senso"><img src="/assets/v1/senso-mark-64.webp" alt=""><span class="sn-word">senso</span></a><p>Seguridad con IA para familias. Senso avisa a los padres cuando su hijo los necesita y mantiene todo lo demás en privado.</p></div>
+<div><h3>Producto</h3><ul><li><a href="#how">Cómo funciona</a></li><li><a href="#features">Qué detecta</a></li><li><a href="#pricing">Precios</a></li><li><a href="#faq">Preguntas</a></li><li><a href="https://app.sensoai.io/login?lang=es">Iniciar sesión</a></li></ul></div>
+<div><h3>Empresa</h3><ul><li><a href="/es/about/">Acerca de</a></li><li><a href="/es/contact/">Contacto</a></li><li><a href="/es/blog/">Blog</a></li></ul></div>
+<div><h3>Legal</h3><ul><li><a href="https://app.sensoai.io/privacy">Política de privacidad</a></li><li><a href="https://app.sensoai.io/terms">Términos del servicio</a></li><li><a href="https://app.sensoai.io/cookies">Cookies</a></li><li><a href="https://app.sensoai.io/accessibility">Accesibilidad</a></li></ul></div>
+<div><h3>Ayuda</h3><ul><li><a href="https://app.sensoai.io/support">Centro de ayuda</a></li><li><a href="mailto:support@sensoai.io">support@sensoai.io</a></li><li><a href="https://app.sensoai.io/delete-account">Eliminar cuenta</a></li></ul></div>
 </div>
 <div class="sn-fb f-bottom"><span>© 2026 Senso. Todos los derechos reservados.</span><span>Senso apoya a los padres. No sustituye el criterio de un padre ni la ayuda profesional.</span></div>
 </div></footer>
