@@ -23,8 +23,9 @@ The restructured homepage is generated, not hand-edited:
 - `_src/home-v2/v2.css`, `_src/home-v2/v2.js` – the added styles and script
 
 ```bash
-python3 _src/home_v2.py preview   # writes /preview/ and /preview/he/ (noindex), for review
-python3 _src/home_v2.py live      # writes /index.html and /he/index.html
+python3 _src/home_v2.py preview      # writes /preview/ and /preview/<lang>/ for all six languages (noindex), for review
+python3 _src/home_v2.py live         # writes /index.html and /<lang>/index.html
+python3 _src/home_v2.py preview fr   # one language only
 ```
 
 A campaign link can open the page on the promise of its ad: `?topic=bullying`

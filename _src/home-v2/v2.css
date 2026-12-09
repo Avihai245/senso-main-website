@@ -51,8 +51,8 @@
  .sn-hero .sn-ld1{display:none}
  .sn-hero .sn-ctas{flex-direction:row;flex-wrap:wrap;gap:10px;margin-top:20px}
  .sn-hero .sn-ctas .sn-btn{padding:0 14px;min-width:0}
- .sn-hero .sn-ctas .pri{flex:1.6 1 170px}
- .sn-hero .sn-ctas .sec{flex:1 1 104px}
+ .sn-hero .sn-ctas .pri{flex:1.6 0 auto}
+ .sn-hero .sn-ctas .sec{flex:1 0 auto}
  .sn-swt button{padding:0 13px;font-size:14px}
 }
 

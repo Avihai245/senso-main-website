@@ -5,8 +5,8 @@ Reads the untouched homepages from _src/home-base/{lang}.html and writes the
 restructured page. Nothing in the base files is edited by hand, so the change
 can be re-run, reviewed and rolled back as one step.
 
-    python3 _src/home_v2.py preview        # -> /preview/ and /preview/he/  (noindex)
-    python3 _src/home_v2.py live           # -> /index.html and /he/index.html
+    python3 _src/home_v2.py preview        # -> /preview/ and /preview/<lang>/  (noindex), all six languages
+    python3 _src/home_v2.py live           # -> /index.html and /<lang>/index.html
     python3 _src/home_v2.py preview he     # one language only
 """
 import json
@@ -18,6 +18,8 @@ SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
 CSS = (SRC / 'home-v2' / 'v2.css').read_text(encoding='utf-8')
 JS = (SRC / 'home-v2' / 'v2.js').read_text(encoding='utf-8')
+# Copy edits from the native-language review of each page: {lang: [[old, new], ...]}, applied to the text of the base page.
+FIXES = json.loads((SRC / 'home-v2' / 'copy_fixes.json').read_text(encoding='utf-8'))
 
 # Problem (why now) -> answer (what Senso does, how) -> depth -> trust -> price -> questions.
 ORDER = ['top', 'sn-strip', 'first', 'cost', 'why', 'danger', 'how', 'try',
@@ -181,6 +183,226 @@ T = {
 }
 
 
+T.update({
+ 'es': dict(
+  faq_nav='Preguntas', menu='Menú',
+  lead=('Senso es el escudo silencioso de su hijo en WhatsApp: detecta solo',
+        'Senso es el escudo silencioso de su hijo en WhatsApp, en chats privados y en grupos: detecta solo'),
+  tabs=('Grupo de clase', 'Chat privado'), tabs_label='Dónde ocurre',
+  s2=dict(lbl='Lo que está pasando ahora en un chat privado de Daniel',
+          m=['Te vi solo en el recreo 😂', 'No vales nada', 'Ya, déjame en paz', 'Como se lo cuentes a alguien, estás acabado', 'Mañana te espero a la salida'],
+          tg=['Humillación', 'Amenaza', 'Violencia'], det='Senso detectó acoso y una amenaza',
+          kid='Solo estoy cansado, papá', kidby='Daniel, escribiéndole',
+          al='Amenaza en un chat privado', alp='Un compañero de clase está amenazando a Daniel. Así puede hablarlo esta noche.'),
+  meta=['Chats privados y grupos', 'También mensajes de voz', 'Las 24 horas'],
+  nodes=['Todos los chats, privados y de grupo', 'Entiende el contexto, no palabras clave', 'Una alerta solo cuando hay riesgo'],
+  proof='Ya ha ocurrido',
+  gap_h='Tres preguntas. Con sinceridad.',
+  gap_q=['¿Sabe qué le han escrito hoy a su hijo?', 'Si alguien le amenazara por privado, ¿se enteraría usted?', 'Si crearan un grupo sin él, ¿se lo contaría?'],
+  gap_a='Si a alguna ha respondido «no lo tengo claro», no le pasa solo a usted.',
+  gap_b='La mayoría de los padres no lo sabe. No porque no les importe, sino porque no tienen forma de saberlo.',
+  brg_why='Ahora imagine exactamente la misma semana, dos veces.',
+  brg_danger='La diferencia entre los dos finales no es la suerte. Es una alerta, a tiempo.',
+  brg_try='Acaba de distinguir una broma de un peligro. Senso lo hace con cada mensaje, las 24 horas.',
+  yes_h='¿Por qué aceptaría su hijo?',
+  yes_p='Porque Senso está pensado para que su hijo también se sienta cómodo. Cuatro cosas que puede decirle:',
+  yes=[('Usted no lee sus mensajes', 'Solo ve lo que se sale de lo normal. Todo lo demás sigue siendo privado.'),
+       ('Hay chats que quedan fuera', 'Puede excluir contactos, por ejemplo a su pareja. Un chat excluido no se analiza y nunca genera alertas.'),
+       ('Detecta los problemas antes de que vayan a más', 'Senso reconoce una tendencia que puede acabar en exclusión o en grooming, y le avisa pronto.'),
+       ('Senso avisa. Usted decide.', 'No decide por usted ni por su hijo. Solo se asegura de que usted lo sepa a tiempo.')],
+  yes_end='Un hijo que conoce las reglas acepta con mucha más facilidad.',
+  cx=('Grupo', 'Privado'),
+  q4='no eres nadie. no me vuelvas a hablar', r4='Acoso en un chat privado',
+  r4p='Una humillación directa, de un niño a otro, en un chat privado y sin tono de broma. No hace falta grupo ni público: recibe una alerta con orientación para la conversación.',
+  risks=['Acoso escolar', 'Desconocidos peligrosos', 'Sextorsión', 'Violencia', 'Angustia'],
+  rel_h='No solo en grupos. También de tú a tú.',
+  rel_p='Senso analiza todas las conversaciones en torno a su hijo, privadas y de grupo, porque el daño no siempre ocurre delante de toda la clase.',
+  rel=[('Un niño contra otro', 'Un chat privado que deriva en insultos, humillaciones o amenazas.'),
+       ('Varios contra uno', 'Varios niños que insultan o se meten con el mismo niño, en un grupo o por privado.'),
+       ('Un amigo íntimo que desaparece', 'Su mejor amigo lleva mucho tiempo sin escribirle. El silencio también puede ser una señal.')],
+  pr_li='Una amistad cercana que se enfría o se apaga',
+  learn='Senso analiza todas las conversaciones en torno a su hijo, privadas y de grupo, y va conociendo su entorno con el tiempo. Así las alertas son cada vez más precisas.',
+  more='Más datos', less='Menos datos',
+  faq_h='Y las preguntas difíciles.', faq_p='Las que surgen justo antes de decidir. Respuestas claras.',
+  faq=[
+   ('¿Senso solo funciona en grupos?',
+    'No. Senso analiza todas las conversaciones en torno a su hijo en WhatsApp: los chats privados, de tú a tú, y también los grupos. Detecta a un niño que hace daño a otro en un chat privado, a varios que se meten con uno solo, y también los cambios silenciosos, como un amigo íntimo que ha dejado de escribir.'),
+   ('¿Puede mi hijo desconectar Senso sin más, o borrar mensajes?',
+    'Puede desconectarlo, porque la conexión es un dispositivo vinculado en su propio WhatsApp. Pero no sin que usted lo sepa: recibe una notificación push y un correo, y la aplicación muestra la conexión como desconectada. En cuanto a borrar: Senso revisa los mensajes a medida que llegan, así que borrarlos después no deshace lo que ya se revisó, y borrar una y otra vez es en sí una señal a la que Senso presta atención. Aun así, ningún sistema lo ve todo. Por eso recomendamos conectarlo juntos y con transparencia: un hijo que entiende por qué está ahí busca menos la forma de esquivarlo.'),
+   ('¿Esto no es espiar? ¿En qué se diferencia de una aplicación de vigilancia?',
+    'Una aplicación de vigilancia se lo muestra todo a los padres. Senso está hecho al revés: usted no recorre los chats de su hijo y solo ve algo cuando hay un riesgo. No existe un modo oculto. La conexión se hace desde el teléfono de su hijo, junto a él, después de explicárselo y de que haya aceptado.'),
+   ('¿Puede equivocarse la IA?',
+    'Sí, y preferimos decirlo nosotros. Senso puede avisarle de algo que resulte ser una broma, y también puede pasar algo por alto. Por eso cada alerta llega con su contexto, y usted indica si era correcta, para que las alertas parecidas de ese chat se ajusten. Que no haya alertas no garantiza que todo vaya bien, y Senso no sustituye la relación con su hijo.'),
+   ('¿Y los demás niños del chat? ¿Veré lo que escriben?',
+    'Solo lo que tiene que ver con un riesgo para su hijo. Senso no le abre el grupo ni está pensado para seguir a los hijos de otras personas. Cuando hay una alerta, usted ve únicamente lo relacionado con ella, según el nivel de riesgo, para entender qué ha pasado y actuar con respeto hacia todos.'),
+   ('¿Qué pasa con los datos de mi hijo? ¿Los venden o entrenan IA con ellos?',
+    'No vendemos datos personales ni usamos los mensajes de los niños para publicidad. El proveedor de IA que analiza los mensajes no entrena sus modelos con ellos. Senso mejora con sus valoraciones de las alertas. Y puede eliminar su cuenta y sus datos en cualquier momento.'),
+  ]),
+ 'fr': dict(
+  faq_nav='FAQ', menu='Menu',
+  lead=('Senso est le bouclier discret de votre enfant sur WhatsApp : il repère',
+        'Senso est le bouclier discret de votre enfant sur WhatsApp, dans les discussions privées comme dans les groupes : il repère'),
+  tabs=('Groupe de classe', 'Discussion privée'), tabs_label='Où cela se passe',
+  s2=dict(lbl='Ce qui se passe en ce moment dans une discussion privée de Daniel',
+          m=["Je t'ai vu tout seul à la récré 😂", "T'es qu'un nul", 'Arrête, laisse-moi tranquille', "Si t'en parles à quelqu'un, t'es mort", "Demain je t'attends à la sortie"],
+          tg=['Humiliation', 'Menace', 'Violence'], det='Senso a détecté du harcèlement et une menace',
+          kid='Juste fatigué, papa', kidby='Daniel, qui vous écrit',
+          al='Menace dans une discussion privée', alp='Un camarade de classe menace Daniel. Voici comment en parler ce soir.'),
+  meta=['Discussions privées et groupes', 'Les messages vocaux aussi', 'Jour et nuit'],
+  nodes=['Toutes les discussions, privées et de groupe', 'Comprend le contexte, pas des mots-clés', 'Une alerte seulement en cas de risque'],
+  proof='Déjà arrivé',
+  gap_h='Trois questions. En toute franchise.',
+  gap_q=["Savez-vous ce qu'on a écrit à votre enfant aujourd'hui ?", "Si quelqu'un le menaçait en privé, le sauriez-vous ?", 'Si un groupe se créait sans lui, vous le dirait-il ?'],
+  gap_a="Si vous avez répondu « je ne sais pas » ne serait-ce qu'une fois, vous n'êtes pas un cas isolé.",
+  gap_b="La plupart des parents ne le savent pas. Non par indifférence, mais parce qu'ils n'ont aucun moyen de le savoir.",
+  brg_why='Imaginez maintenant exactement la même semaine, deux fois.',
+  brg_danger='La différence entre les deux fins ne tient pas à la chance. Elle tient à une alerte, reçue à temps.',
+  brg_try="Vous venez de distinguer une blague d'un danger. Senso le fait pour chaque message, jour et nuit.",
+  yes_h='Pourquoi votre enfant accepterait-il ?',
+  yes_p="Parce que Senso est conçu pour que votre enfant s'y sente à l'aise, lui aussi. Quatre choses que vous pouvez lui dire :",
+  yes=[('Vous ne lisez pas ses messages', "Vous ne voyez que ce qui sort de l'ordinaire. Tout le reste demeure privé."),
+       ('Certaines discussions restent en dehors', "Vous pouvez exclure des contacts, son petit ami ou sa petite amie par exemple. Une discussion exclue n'est pas analysée et ne déclenche jamais d'alerte."),
+       ("Les problèmes sont repérés avant de s'aggraver", 'Senso repère une tendance qui pourrait mener à une exclusion ou à du pédopiégeage, et vous prévient tôt.'),
+       ('Senso alerte. Vous décidez.', 'Il ne décide ni à votre place, ni à celle de votre enfant. Il veille seulement à ce que vous sachiez à temps.')],
+  yes_end='Un enfant qui connaît les règles accepte bien plus facilement.',
+  cx=('Groupe', 'Privé'),
+  q4="t'es rien. me parle plus jamais", r4='Harcèlement dans une discussion privée',
+  r4p="Une humiliation directe, d'un enfant à un autre, dans une discussion privée, sans le ton de la plaisanterie. Pas besoin de groupe ni de public : vous recevez une alerte avec des conseils pour en parler.",
+  risks=['Harcèlement scolaire', 'Inconnus dangereux', 'Sextorsion', 'Violence', 'Détresse'],
+  rel_h='Pas seulement dans les groupes. En tête-à-tête aussi.',
+  rel_p='Senso analyse toutes les conversations autour de votre enfant, privées et de groupe, car le mal ne se fait pas toujours devant toute la classe.',
+  rel=[('Un enfant contre un autre', 'Une discussion privée qui tourne aux insultes, aux humiliations ou aux menaces.'),
+       ('Plusieurs contre un seul', "Plusieurs enfants qui insultent le même enfant ou s'acharnent sur lui, dans un groupe ou en privé."),
+       ('Un ami proche qui disparaît', 'Son meilleur ami ne lui écrit plus depuis longtemps. Le silence aussi peut être un signe.')],
+  pr_li="Un ami proche qui s'éloigne ou se tait",
+  learn='Senso analyse toutes les conversations autour de votre enfant, privées et de groupe, et apprend à connaître son entourage au fil du temps. Les alertes gagnent ainsi en précision.',
+  more='Plus de chiffres', less='Moins de chiffres',
+  faq_h='Et les questions difficiles.', faq_p="Celles que l'on se pose juste avant de se décider. Des réponses franches.",
+  faq=[
+   ('Senso ne fonctionne-t-il que dans les groupes ?',
+    "Non. Senso analyse toutes les conversations autour de votre enfant sur WhatsApp : les discussions privées, en tête-à-tête, comme les groupes. Il repère un enfant qui en blesse un autre dans une discussion privée, plusieurs enfants qui s'acharnent sur un seul, et aussi les changements silencieux, comme un ami proche qui a cessé d'écrire."),
+   ('Mon enfant peut-il simplement déconnecter Senso, ou supprimer des messages ?',
+    "Il peut le déconnecter, car la connexion est un appareil associé à son propre WhatsApp. Mais pas à votre insu : vous recevez une notification push et un e-mail, et l'application affiche la connexion comme déconnectée. Quant à la suppression : Senso vérifie les messages dès leur arrivée. En supprimer un plus tard n'annule donc pas ce qui a déjà été vérifié, et des suppressions répétées sont en elles-mêmes un signal auquel Senso prête attention. Cela dit, aucun système ne voit tout. C'est pourquoi nous recommandons de connecter Senso ensemble, en toute transparence : un enfant qui comprend pourquoi il est là cherche moins à le contourner."),
+   ("N'est-ce pas de l'espionnage ? Quelle différence avec une application de surveillance ?",
+    "Une application de surveillance montre tout aux parents. Senso est conçu à l'inverse : vous ne parcourez pas les discussions de votre enfant, et vous ne voyez quelque chose que lorsqu'il y a un risque. Il n'existe pas de mode caché. La connexion se fait depuis le téléphone de votre enfant, avec lui, une fois que vous lui avez expliqué et qu'il a accepté."),
+   ("L'IA peut-elle se tromper ?",
+    "Oui, et nous préférons le dire nous-mêmes. Senso peut vous alerter pour quelque chose qui se révèle être une blague, et il peut aussi passer à côté de quelque chose. C'est pourquoi chaque alerte arrive avec son contexte, et vous indiquez si elle était justifiée, afin que les alertes semblables de cette discussion s'ajustent. L'absence d'alerte ne garantit pas que tout va bien, et Senso ne remplace pas votre relation avec votre enfant."),
+   ("Et les autres enfants de la discussion ? Verrai-je ce qu'ils écrivent ?",
+    "Uniquement ce qui concerne un risque pour votre enfant. Senso ne vous ouvre pas le groupe, et il n'est pas fait pour suivre les enfants des autres. En cas d'alerte, vous ne voyez que ce qui s'y rapporte, selon le niveau de risque, pour comprendre ce qui s'est passé et agir dans le respect de chacun."),
+   ('Que deviennent les données de mon enfant ? Sont-elles vendues, ou servent-elles à entraîner une IA ?',
+    "Nous ne vendons pas de données personnelles et nous n'utilisons pas les messages des enfants à des fins publicitaires. Le fournisseur d'IA qui analyse les messages n'entraîne pas ses modèles avec eux. Senso s'améliore grâce à vos retours sur les alertes. Et vous pouvez supprimer votre compte et vos données à tout moment."),
+  ]),
+ 'de': dict(
+  faq_nav='FAQ', menu='Menü',
+  lead=('Senso ist der stille Schutzschild Ihres Kindes auf WhatsApp: Es erkennt',
+        'Senso ist der stille Schutzschild Ihres Kindes auf WhatsApp, in privaten Chats und in Gruppen: Es erkennt'),
+  tabs=('Klassengruppe', 'Privater Chat'), tabs_label='Wo es passiert',
+  s2=dict(lbl='Was gerade in Daniels privatem Chat passiert',
+          m=['Hab dich in der Pause allein gesehen 😂', 'Du bist so ein Loser', 'Hör auf, lass mich in Ruhe', 'Wenn du es jemandem erzählst, bist du erledigt', 'Morgen nach der Schule warte ich auf dich'],
+          tg=['Demütigung', 'Drohung', 'Gewalt'], det='Senso hat Mobbing und eine Drohung erkannt',
+          kid='Bin nur müde, Papa', kidby='Daniel, schreibt Ihnen',
+          al='Drohung im privaten Chat', alp='Ein Mitschüler bedroht Daniel. So sprechen Sie es heute Abend an.'),
+  meta=['Private Chats und Gruppen', 'Auch Sprachnachrichten', 'Rund um die Uhr'],
+  nodes=['Alle Chats, privat und in Gruppen', 'Versteht Kontext, nicht Schlagwörter', 'Warnung nur bei einem Risiko'],
+  proof='Bereits passiert',
+  gap_h='Drei Fragen. Ganz ehrlich.',
+  gap_q=['Wissen Sie, was Ihrem Kind heute geschrieben wurde?', 'Wenn jemand Ihr Kind im privaten Chat bedrohen würde: Wüssten Sie davon?', 'Wenn eine Gruppe ohne Ihr Kind gegründet würde: Würde es Ihnen davon erzählen?'],
+  gap_a='Wenn Sie auch nur einmal „nicht sicher“ geantwortet haben, sind Sie damit nicht allein.',
+  gap_b='Die meisten Eltern wissen es nicht. Nicht aus Gleichgültigkeit, sondern weil sie es gar nicht wissen können.',
+  brg_why='Stellen Sie sich nun genau dieselbe Woche vor, zweimal.',
+  brg_danger='Der Unterschied zwischen den beiden Enden ist kein Glück. Es ist eine einzige Warnung, rechtzeitig.',
+  brg_try='Sie haben gerade Spaß von Gefahr unterschieden. Senso tut das bei jeder Nachricht, rund um die Uhr.',
+  yes_h='Warum sollte Ihr Kind zustimmen?',
+  yes_p='Weil Senso so gebaut ist, dass auch Ihr Kind gut damit leben kann. Vier Dinge, die Sie ihm sagen können:',
+  yes=[('Sie lesen seine Nachrichten nicht', 'Sie sehen nur, was aus dem Rahmen fällt. Alles andere bleibt privat.'),
+       ('Manche Chats bleiben außen vor', 'Sie können Kontakte ausschließen, zum Beispiel den Freund oder die Freundin. Ein ausgeschlossener Chat wird nicht analysiert und löst nie eine Warnung aus.'),
+       ('Probleme fallen auf, bevor sie größer werden', 'Senso erkennt eine Entwicklung, die in Ausgrenzung oder Cybergrooming münden könnte, und warnt Sie früh.'),
+       ('Senso warnt. Sie entscheiden.', 'Es entscheidet weder für Sie noch für Ihr Kind. Es sorgt nur dafür, dass Sie rechtzeitig Bescheid wissen.')],
+  yes_end='Ein Kind, das die Regeln kennt, stimmt viel leichter zu.',
+  cx=('Gruppe', 'Privat'),
+  q4='du bist ein niemand. schreib mir nie wieder', r4='Mobbing im privaten Chat',
+  r4p='Eine direkte Demütigung von Kind zu Kind im privaten Chat, ohne scherzhaften Ton. Auch ohne Gruppe und ohne Publikum erhalten Sie eine Warnung mit Hinweisen für das Gespräch.',
+  risks=['Mobbing', 'Gefährliche Fremde', 'Sextortion', 'Gewalt', 'Seelische Not'],
+  rel_h='Nicht nur in Gruppen. Auch unter vier Augen.',
+  rel_p='Senso analysiert alle Gespräche rund um Ihr Kind, private und in Gruppen, denn Verletzungen passieren nicht immer vor der ganzen Klasse.',
+  rel=[('Ein Kind gegen ein anderes', 'Ein privater Chat, der in Beschimpfungen, Demütigungen oder Drohungen umschlägt.'),
+       ('Mehrere gegen eines', 'Mehrere Kinder, die dasselbe Kind beschimpfen oder fertigmachen, in einer Gruppe oder privat.'),
+       ('Ein enger Freund, der verstummt', 'Der beste Freund schreibt schon lange nicht mehr. Auch Schweigen kann ein Zeichen sein.')],
+  pr_li='Ein enger Kontakt, der sich zurückzieht oder verstummt',
+  learn='Senso analysiert alle Gespräche rund um Ihr Kind, private und in Gruppen, und lernt sein Umfeld mit der Zeit kennen. So werden die Warnungen immer genauer.',
+  more='Mehr Zahlen', less='Weniger Zahlen',
+  faq_h='Und die schwierigen Fragen.', faq_p='Die Fragen, die man sich kurz vor der Entscheidung stellt. Ehrliche Antworten.',
+  faq=[
+   ('Funktioniert Senso nur in Gruppen?',
+    'Nein. Senso analysiert alle Gespräche rund um Ihr Kind auf WhatsApp: private Chats unter vier Augen ebenso wie Gruppen. Es erkennt, wenn ein Kind ein anderes im privaten Chat verletzt, wenn mehrere Kinder auf eines losgehen, und auch stille Veränderungen, etwa einen engen Freund, der nicht mehr schreibt.'),
+   ('Kann mein Kind Senso einfach trennen oder Nachrichten löschen?',
+    'Trennen kann es Senso, denn die Verbindung ist ein verknüpftes Gerät in seinem eigenen WhatsApp. Aber nicht, ohne dass Sie es erfahren: Sie erhalten eine Push-Mitteilung und eine E-Mail, und die App zeigt die Verbindung als getrennt an. Zum Löschen: Senso prüft Nachrichten, sobald sie eintreffen. Späteres Löschen macht also nicht rückgängig, was bereits geprüft wurde, und wiederholtes Löschen ist selbst ein Signal, auf das Senso achtet. Trotzdem sieht kein System alles. Deshalb empfehlen wir, Senso gemeinsam und offen zu verbinden: Ein Kind, das versteht, warum es da ist, sucht seltener nach einem Weg daran vorbei.'),
+   ('Ist das nicht Spionage? Worin unterscheidet sich Senso von einer Überwachungs-App?',
+    'Eine Überwachungs-App zeigt den Eltern alles. Senso ist genau andersherum gebaut: Sie scrollen nicht durch die Chats Ihres Kindes und sehen nur dann etwas, wenn darin ein Risiko steckt. Einen versteckten Modus gibt es nicht. Die Verbindung wird über das Handy Ihres Kindes hergestellt, gemeinsam mit ihm, nachdem Sie es erklärt haben und Ihr Kind zugestimmt hat.'),
+   ('Kann sich die KI irren?',
+    'Ja, und das sagen wir lieber selbst. Senso kann vor etwas warnen, das sich als Scherz herausstellt, und es kann auch etwas übersehen. Deshalb kommt jede Warnung mit ihrem Kontext, und Sie geben an, ob sie berechtigt war, damit ähnliche Warnungen in diesem Chat angepasst werden. Keine Warnung ist kein Versprechen, dass alles in Ordnung ist, und Senso ersetzt nicht Ihre Beziehung zu Ihrem Kind.'),
+   ('Was ist mit den anderen Kindern im Chat? Sehe ich, was sie schreiben?',
+    'Nur das, was für ein Risiko für Ihr Kind relevant ist. Senso öffnet Ihnen nicht die Gruppe und ist nicht dafür gemacht, die Kinder anderer zu verfolgen. Bei einer Warnung sehen Sie nur, was damit zusammenhängt, je nach Risikostufe, damit Sie verstehen, was passiert ist, und mit Respekt gegenüber allen handeln können.'),
+   ('Was passiert mit den Daten meines Kindes? Werden sie verkauft oder wird eine KI damit trainiert?',
+    'Wir verkaufen keine personenbezogenen Daten und nutzen die Nachrichten von Kindern nicht für Werbung. Der KI-Anbieter, der die Nachrichten analysiert, trainiert seine Modelle nicht damit. Senso wird durch Ihr Feedback zu den Warnungen besser. Und Sie können Ihr Konto und Ihre Daten jederzeit löschen.'),
+  ]),
+ 'ar': dict(
+  faq_nav='الأسئلة الشائعة', menu='القائمة',
+  lead=('Senso هو الدرع الهادئ لطفلك على واتساب: يلتقط',
+        'Senso هو الدرع الهادئ لطفلك على واتساب، في المحادثات الخاصة وفي المجموعات: يلتقط'),
+  tabs=('مجموعة الصف', 'محادثة خاصة'), tabs_label='أين يحدث ذلك',
+  s2=dict(lbl='ما يحدث الآن في محادثة خاصة لدانيال',
+          m=['رأيتك وحدك في الاستراحة 😂', 'أنت لا تساوي شيئًا', 'كفى، اتركني وشأني', 'إن أخبرت أحدًا فأنت منتهٍ', 'غدًا بعد المدرسة سأكون بانتظارك'],
+          tg=['إهانة', 'تهديد', 'عنف'], det='Senso رصد تنمّرًا وتهديدًا',
+          kid='مجرد تعب يا أبي', kidby='دانيال، يراسلك',
+          al='تهديد في محادثة خاصة', alp='زميل في الصف يهدّد دانيال. هكذا تفتح الموضوع معه الليلة.'),
+  meta=['المحادثات الخاصة والمجموعات', 'والرسائل الصوتية أيضًا', 'على مدار الساعة'],
+  nodes=['كل المحادثات، الخاصة والجماعية', 'يفهم السياق، لا الكلمات المفتاحية', 'تنبيه فقط عند وجود خطر'],
+  proof='حدث بالفعل',
+  gap_h='ثلاثة أسئلة. بصراحة.',
+  gap_q=['هل تعرف ما الذي كُتب لطفلك اليوم؟', 'لو هدّده أحد في محادثة خاصة، هل كنت ستعرف؟', 'لو أُنشئت مجموعة من دونه، هل كان سيخبرك؟'],
+  gap_a='إن أجبت بـ«لست متأكدًا» ولو عن سؤال واحد، فلست وحدك.',
+  gap_b='معظم الآباء والأمهات لا يعرفون. ليس لأنهم لا يهتمون، بل لأنهم لا يملكون وسيلة ليعرفوا.',
+  brg_why='والآن تخيّل الأسبوع نفسه تمامًا، مرتين.',
+  brg_danger='الفرق بين النهايتين ليس حظًّا. إنه تنبيه واحد، في الوقت المناسب.',
+  brg_try='لقد ميّزت للتوّ بين المزاح والخطر. Senso يفعل ذلك مع كل رسالة، على مدار الساعة.',
+  yes_h='لماذا سيوافق طفلك؟',
+  yes_p='لأن Senso مصمَّم ليكون طفلك مرتاحًا معه أيضًا. أربعة أمور يمكنك أن تقولها له:',
+  yes=[('أنت لا تقرأ رسائله', 'ترى فقط ما يخرج عن المألوف. وكل ما عداه يبقى خاصًّا.'),
+       ('بعض المحادثات تبقى خارج المتابعة', 'يمكنك استثناء جهات اتصال بعينها، كحبيبه أو حبيبته مثلًا. المحادثة المستثناة لا تُحلَّل، ولا يصلك عنها أي تنبيه.'),
+       ('يلتقط المشكلات قبل أن تتفاقم', 'Senso يرصد اتجاهًا قد يتحوّل إلى إقصاء أو استدراج، وينبّهك مبكرًا.'),
+       ('Senso ينبّه. وأنت تقرّر.', 'لا يقرّر عنك ولا عن طفلك. يحرص فقط على أن تعرف في الوقت المناسب.')],
+  yes_end='الطفل الذي يعرف القواعد يوافق بسهولة أكبر بكثير.',
+  cx=('مجموعة', 'خاص'),
+  q4='أنت لا شيء. لا تكلّمني مرة أخرى', r4='تنمّر في محادثة خاصة',
+  r4p='إهانة مباشرة من طفل لطفل في محادثة خاصة، بلا نبرة مزاح. حتى بلا مجموعة وبلا جمهور، يصلك تنبيه مع إرشاد للحديث معه.',
+  risks=['تنمّر', 'غرباء خطرون', 'ابتزاز جنسي', 'عنف', 'ضيق نفسي'],
+  rel_h='ليس في المجموعات فقط. بل بين اثنين أيضًا.',
+  rel_p='Senso يحلّل كل المحادثات المحيطة بطفلك، الخاصة والجماعية، لأن الأذى لا يقع دائمًا أمام الصف كله.',
+  rel=[('طفل في مواجهة طفل', 'محادثة خاصة تتحوّل إلى شتائم أو إهانات أو تهديدات.'),
+       ('عدّة أطفال ضد طفل واحد', 'عدّة أطفال يشتمون الطفل نفسه أو يتكتّلون عليه، في مجموعة أو في الخاص.'),
+       ('صديق مقرّب اختفى', 'أعزّ أصدقائه لم يكتب له منذ وقت طويل. الصمت أيضًا قد يكون علامة.')],
+  pr_li='علاقة مقرّبة تفتر أو تصمت',
+  learn='Senso يحلّل كل المحادثات المحيطة بطفلك، الخاصة والجماعية، ويتعرّف على محيطه مع الوقت. وهكذا تصبح التنبيهات أدقّ.',
+  more='أرقام أكثر', less='أرقام أقل',
+  faq_h='والأسئلة الصعبة.', faq_p='تلك التي تُطرح قبيل اتخاذ القرار. إجابات صريحة.',
+  faq=[
+   ('هل يعمل Senso في المجموعات فقط؟',
+    'لا. Senso يحلّل كل المحادثات المحيطة بطفلك على واتساب: المحادثات الخاصة بين اثنين، والمجموعات كذلك. يرصد طفلًا يؤذي طفلًا آخر في محادثة خاصة، وعدّة أطفال يتكتّلون على طفل واحد، وكذلك التغيّرات الهادئة، كصديق مقرّب توقّف عن الكتابة.'),
+   ('هل يستطيع طفلي ببساطة أن يفصل Senso أو يحذف الرسائل؟',
+    'يستطيع فصله، لأن الربط هو جهاز مرتبط في حساب واتساب الخاص به. لكن ليس من دون علمك: يصلك إشعار فوري ورسالة بريد إلكتروني، ويظهر الربط في التطبيق على أنه مفصول. أما الحذف، فإن Senso يفحص الرسائل فور وصولها، لذا فحذف رسالة لاحقًا لا يلغي ما تمّ فحصه، والحذف المتكرر هو بحدّ ذاته إشارة ينتبه لها Senso. ومع ذلك، لا يوجد نظام يرى كل شيء. لهذا نوصي بأن يتمّ الربط معًا وبشفافية: الطفل الذي يفهم سبب وجوده أقلّ بحثًا عن طريقة للالتفاف عليه.'),
+   ('أليس هذا تجسّسًا؟ وبمَ يختلف عن تطبيقات المراقبة؟',
+    'تطبيق المراقبة يعرض على الوالدين كل شيء. أما Senso فمبنيّ على العكس: أنت لا تتصفّح محادثات طفلك، ولا ترى شيئًا إلا حين يكون فيه خطر. لا يوجد وضع خفيّ. الربط يتمّ من هاتف طفلك، ومعه، بعد أن تشرح له ويوافق.'),
+   ('هل يمكن أن يخطئ الذكاء الاصطناعي؟',
+    'نعم، ونفضّل أن نقولها نحن. قد ينبّهك Senso إلى أمر يتبيّن أنه مزحة، وقد يفوته شيء أيضًا. لذلك يصلك كل تنبيه مع سياقه، وتحدّد أنت إن كان صحيحًا، فتُضبط التنبيهات المشابهة في تلك المحادثة. غياب التنبيه ليس وعدًا بأن كل شيء على ما يرام، كما أن Senso لا يغني عن علاقتك بطفلك.'),
+   ('وماذا عن الأطفال الآخرين في المحادثة؟ هل سأرى ما يكتبونه؟',
+    'فقط ما يتعلّق بخطر على طفلك. Senso لا يفتح لك المجموعة، وليس مصمَّمًا لمتابعة أطفال الآخرين. عند وجود تنبيه، ترى فقط ما يرتبط به، بحسب مستوى الخطر، لتفهم ما حدث وتتصرّف باحترام تجاه الجميع.'),
+   ('ماذا يحدث لبيانات طفلي؟ هل تبيعونها أو تدرّبون عليها الذكاء الاصطناعي؟',
+    'لا نبيع البيانات الشخصية، ولا نستخدم رسائل الأطفال في الإعلانات. مزوّد الذكاء الاصطناعي الذي يحلّل الرسائل لا يدرّب نماذجه عليها. Senso يتحسّن من ملاحظاتك على التنبيهات. ويمكنك حذف حسابك وبياناتك في أي وقت.'),
+  ]),
+})
+
+
 def sub1(s, old, new, what=''):
     n = s.count(old)
     if n != 1:
@@ -196,13 +418,14 @@ def rx1(s, pat, repl, what=''):
 
 
 NL = '<u class="sn-nl"></u>'
+LANG = 'en'
 _I = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>'
 IC_YES = (_I % '<path d="M3 3l18 18"/><path d="M10.6 5.2A9.7 9.7 0 0 1 12 5c5 0 8.5 4.5 9.5 7a13 13 0 0 1-2.6 3.7"/><path d="M6.4 6.5A13 13 0 0 0 2.5 12c1 2.5 4.5 7 9.5 7a9.6 9.6 0 0 0 4.3-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
           _I % '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 8.5l4.5 4.5M21.5 8.5L17 13"/>',
           _I % '<path d="M3 17l5.5-5.5 4 4L21 7"/><path d="M15 7h6v6"/>',
           _I % '<path d="M6 9a6 6 0 1 1 12 0c0 5 2 6.5 2 6.5H4S6 14 6 9z"/><path d="M10 19.5a2.2 2.2 0 0 0 4 0"/>')
-ABBR = re.compile(r'(?:\b[A-Z]|\be\.g|\bi\.e|\bvs|\betc|\bDr|\bMr|\bMrs)$')
-END = r'[.!?]["”״\')]?'
+ABBR = re.compile(r'(?:\b[A-Z]|\be\.g|\bi\.e|\bvs|\betc|\bDr|\bMr|\bMrs|\bNr|\bbzw|\bca|\busw|\bz\.\s?B|\bp\.\s?ej|\bej|\bSr|\bSra|\bMme|\bn|\bex)$')
+END = r'[.!?؟]["”“»״\')]?'
 
 
 def sentence_lines(inner):
@@ -210,7 +433,11 @@ def sentence_lines(inner):
     tok = re.split(r'(<[^>]+>)', inner)
 
     def cut(m):
-        return m.group(0) if ABBR.search(m.string[:m.start(1)]) else m.group(1) + NL
+        before = m.string[:m.start(1)]
+        # German writes ordinals and dates as "3. Mai": a full stop after a digit is not a sentence end there
+        if ABBR.search(before) or (LANG == 'de' and before[-1:].isdigit() and m.group(1).startswith('.')):
+            return m.group(0)
+        return m.group(1) + NL
 
     for k in range(0, len(tok), 2):
         t = tok[k]
@@ -251,8 +478,33 @@ def scene2(t):
 
 
 def build(lang, mode):
+    global LANG
+    LANG = lang
     t = T[lang]
     s = (SRC / 'home-base' / (lang + '.html')).read_text(encoding='utf-8')
+
+    # ---------- copy edits from the native review: text only, never markup, styles or scripts ----------
+    fixes = FIXES.get(lang, [])
+    if fixes:
+        tok = re.split(r'(<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', s, flags=re.S)
+        hits = [0] * len(fixes)
+        for k, piece in enumerate(tok):
+            text = k % 2 == 0
+            ld = piece.startswith('<script type="application/ld+json">')
+            meta = re.match(r'<meta (?:name|property)="(?:description|og:[a-z:]+|twitter:[a-z:]+)"', piece)
+            if not (text or ld or meta):
+                continue
+            for n, (old, new) in enumerate(fixes):
+                if ld or meta:  # same wording inside quoted values: keep them valid
+                    old, new = old.replace('"', '\\"' if ld else '&quot;'), new.replace('"', '\\"' if ld else '&quot;')
+                if old in piece:
+                    piece = piece.replace(old, new)
+                    hits[n] += text
+            tok[k] = piece
+        missing = [fixes[n][0] for n, h in enumerate(hits) if not h]
+        if missing:
+            raise SystemExit('%s: copy edits that match nothing: %r' % (lang, missing))
+        s = ''.join(tok)
 
     # ---------- header: FAQ in the menu, and a menu on small screens ----------
     nav = re.search(r'<nav class="sn-nav"[^>]*>(.*?)</nav>', s, re.S)
@@ -410,6 +662,13 @@ def build(lang, mode):
     else:
         raise SystemExit('no FAQPage in structured data')
     s = s.replace(ld.group(1), json.dumps(data, ensure_ascii=False))
+
+    # ---------- French typography: a non-breaking space before ? ! : ; and inside guillemets ----------
+    if lang == 'fr':
+        tok = re.split(r'(<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', s, flags=re.S)
+        for k in range(0, len(tok), 2):
+            tok[k] = re.sub(r' ([?!:;»])', '\u00a0\\1', tok[k]).replace('« ', '«\u00a0')
+        s = ''.join(tok)
 
     # ---------- styles and script ----------
     i = s.rindex('</style>')
