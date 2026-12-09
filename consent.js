@@ -79,7 +79,21 @@
     f.onclick = ask;
     foot.appendChild(f);
   }
+  // The banner opens with the visitor's first action on the page (scroll, tap, key press, pointer move), not while the
+  // page is still loading: shown earlier, it was the largest thing painted late and counted as a slow page (LCP).
+  // Nothing from Google or Meta loads before a choice either way.
+  function askOnFirstAction() {
+    var ev = ['scroll', 'pointerdown', 'pointermove', 'touchstart', 'keydown', 'wheel'], done = false;
+    function go() {
+      if (done) return;
+      done = true;
+      ev.forEach(function (e) { removeEventListener(e, go, true); });
+      ask();
+    }
+    ev.forEach(function (e) { addEventListener(e, go, { capture: true, passive: true }); });
+  }
+
   var choice = read();
   if (choice === 'granted') load();
-  else if (choice === null) ask();
+  else if (choice === null) askOnFirstAction();
 })();
