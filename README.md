@@ -30,3 +30,14 @@ python3 _src/home_v2.py preview fr   # one language only
 
 A campaign link can open the page on the promise of its ad: `?topic=bullying`
 (also `exclusion`, `strangers`, `harassment`, `distress`) puts that word first in the headline.
+
+## Page speed (PageSpeed / Core Web Vitals)
+`_src/perf.py` runs at the end of every homepage build and changes only how the page is delivered:
+
+- fonts come from `/assets/v1/fonts/` (same families and weights as before, no Google Fonts request)
+- the headline's letters travel with the page (`_src/h1-fonts/`), so the first screen never jumps; when a headline
+  gets a new character the build needs `pip install fonttools brotli` once to rebuild that file
+- Google Analytics keeps the settings of `/analytics.js`, inlined; the gtag library loads after the page
+- the logo is a small WebP; the cookie banner (`consent.js`) opens with the visitor's first action on the page
+
+`/assets/v1/` is cached for a year (`customHttp.yml`): a changed file there needs a new name or a new folder (`v2`).
