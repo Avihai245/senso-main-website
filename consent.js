@@ -1,17 +1,18 @@
-/* Google Tag Manager (Meta Pixel) + cookie notice.
+/* Google Tag Manager (Meta Pixel) + Microsoft Clarity + cookie notice.
    The tags load for every visitor, whatever they chose in the earlier Accept / Decline banner (owner's decision,
    Dec 2026). Because there is no longer a choice, the banner is a notice: it says what is used, links to the Cookie
    Policy and has one button that closes it. It never asks for a permission that is not being honoured. */
 (function () {
+  var CLARITY_ID = 'z5jj04w420'; // Clarity project "Senso App", the same one app.sensoai.io reports to
   var GTM_ID = 'GTM-KC76MSHM', SEEN = 'senso_mkt_notice', loaded = false, box = null;
   // [notice text, close button, Cookie Policy link, label of the notice]
   var T = {
-    en: ['We use the Meta Pixel, loaded through Google Tag Manager, to measure our ads: visits and button clicks here, and sign-ups and purchases in the Senso web app.', 'Got it', 'Cookie Policy', 'Cookie notice'],
-    he: ['אנחנו משתמשים בפיקסל של Meta, שנטען דרך Google Tag Manager, כדי למדוד את הפרסום שלנו: ביקורים ולחיצות כאן, והרשמות ורכישות באפליקציית הווב של Senso.', 'הבנתי', 'מדיניות העוגיות', 'הודעה על עוגיות'],
-    es: ['Usamos el píxel de Meta, cargado con Google Tag Manager, para medir nuestros anuncios: visitas y clics aquí, y registros y compras en la aplicación web de Senso.', 'Entendido', 'Política de cookies', 'Aviso de cookies'],
-    fr: ['Nous utilisons le pixel Meta, chargé via Google Tag Manager, pour mesurer nos publicités : visites et clics ici, inscriptions et achats dans l’application web Senso.', 'Compris', 'Politique de cookies', 'Information sur les cookies'],
-    de: ['Wir nutzen das Meta-Pixel, geladen über den Google Tag Manager, um unsere Werbung zu messen: Besuche und Klicks hier sowie Registrierungen und Käufe in der Senso-Web-App.', 'Verstanden', 'Cookie-Richtlinie', 'Cookie-Hinweis'],
-    ar: ['نستخدم بكسل Meta، الذي يُحمَّل عبر Google Tag Manager، لقياس إعلاناتنا: الزيارات والنقرات هنا، والتسجيلات والمشتريات في تطبيق Senso على الويب.', 'فهمت', 'سياسة ملفات تعريف الارتباط', 'إشعار ملفات تعريف الارتباط']
+    en: ['We use the Meta Pixel, loaded through Google Tag Manager, to measure our ads: visits and button clicks here, and sign-ups and purchases in the Senso web app. We also use Microsoft Clarity to see how the site is used.', 'Got it', 'Cookie Policy', 'Cookie notice'],
+    he: ['אנחנו משתמשים בפיקסל של Meta, שנטען דרך Google Tag Manager, כדי למדוד את הפרסום שלנו: ביקורים ולחיצות כאן, והרשמות ורכישות באפליקציית הווב של Senso. אנחנו משתמשים גם ב-Microsoft Clarity כדי להבין איך משתמשים באתר.', 'הבנתי', 'מדיניות העוגיות', 'הודעה על עוגיות'],
+    es: ['Usamos el píxel de Meta, cargado con Google Tag Manager, para medir nuestros anuncios: visitas y clics aquí, y registros y compras en la aplicación web de Senso. También usamos Microsoft Clarity para ver cómo se usa el sitio.', 'Entendido', 'Política de cookies', 'Aviso de cookies'],
+    fr: ['Nous utilisons le pixel Meta, chargé via Google Tag Manager, pour mesurer nos publicités : visites et clics ici, inscriptions et achats dans l’application web Senso. Nous utilisons aussi Microsoft Clarity pour voir comment le site est utilisé.', 'Compris', 'Politique de cookies', 'Information sur les cookies'],
+    de: ['Wir nutzen das Meta-Pixel, geladen über den Google Tag Manager, um unsere Werbung zu messen: Besuche und Klicks hier sowie Registrierungen und Käufe in der Senso-Web-App. Außerdem nutzen wir Microsoft Clarity, um zu sehen, wie die Website genutzt wird.', 'Verstanden', 'Cookie-Richtlinie', 'Cookie-Hinweis'],
+    ar: ['نستخدم بكسل Meta، الذي يُحمَّل عبر Google Tag Manager، لقياس إعلاناتنا: الزيارات والنقرات هنا، والتسجيلات والمشتريات في تطبيق Senso على الويب. نستخدم أيضًا Microsoft Clarity لنعرف كيف يُستخدم الموقع.', 'فهمت', 'سياسة ملفات تعريف الارتباط', 'إشعار ملفات تعريف الارتباط']
   };
   var lang = document.documentElement.lang, t = T[lang] || T.en;
   var onSenso = /(^|\.)sensoai\.io$/.test(location.hostname);
@@ -29,6 +30,13 @@
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
     document.head.appendChild(s);
+    // Microsoft Clarity (heatmaps and recordings of the marketing site). Analytics only: its advertising storage stays off.
+    var c = window.clarity = window.clarity || function () { (c.q = c.q || []).push(arguments); };
+    c('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+    var k = document.createElement('script');
+    k.async = true;
+    k.src = 'https://www.clarity.ms/tag/' + CLARITY_ID;
+    document.head.appendChild(k);
   }
 
   function notice() {
