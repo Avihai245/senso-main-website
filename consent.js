@@ -31,6 +31,9 @@
     s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
     document.head.appendChild(s);
     // Microsoft Clarity (heatmaps and recordings of the marketing site). Analytics only: its advertising storage stays off.
+    // The project masks all text (right for the app, which shows children's conversations). This site is public marketing
+    // copy, so its text is readable in recordings; what a visitor types into a form field is always masked by Clarity.
+    document.documentElement.setAttribute('data-clarity-unmask', 'true');
     var c = window.clarity = window.clarity || function () { (c.q = c.q || []).push(arguments); };
     c('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
     var k = document.createElement('script');
