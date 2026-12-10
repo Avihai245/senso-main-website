@@ -7,12 +7,12 @@
   var GTM_ID = 'GTM-KC76MSHM', SEEN = 'senso_mkt_notice', loaded = false, box = null;
   // [notice text, close button, Cookie Policy link, label of the notice]
   var T = {
-    en: ['We use the Meta Pixel, loaded through Google Tag Manager, to measure our ads: visits and button clicks here, and sign-ups and purchases in the Senso web app. We also use Microsoft Clarity to see how the site is used.', 'Got it', 'Cookie Policy', 'Cookie notice'],
-    he: ['אנחנו משתמשים בפיקסל של Meta, שנטען דרך Google Tag Manager, כדי למדוד את הפרסום שלנו: ביקורים ולחיצות כאן, והרשמות ורכישות באפליקציית הווב של Senso. אנחנו משתמשים גם ב-Microsoft Clarity כדי להבין איך משתמשים באתר.', 'הבנתי', 'מדיניות העוגיות', 'הודעה על עוגיות'],
-    es: ['Usamos el píxel de Meta, cargado con Google Tag Manager, para medir nuestros anuncios: visitas y clics aquí, y registros y compras en la aplicación web de Senso. También usamos Microsoft Clarity para ver cómo se usa el sitio.', 'Entendido', 'Política de cookies', 'Aviso de cookies'],
-    fr: ['Nous utilisons le pixel Meta, chargé via Google Tag Manager, pour mesurer nos publicités : visites et clics ici, inscriptions et achats dans l’application web Senso. Nous utilisons aussi Microsoft Clarity pour voir comment le site est utilisé.', 'Compris', 'Politique de cookies', 'Information sur les cookies'],
-    de: ['Wir nutzen das Meta-Pixel, geladen über den Google Tag Manager, um unsere Werbung zu messen: Besuche und Klicks hier sowie Registrierungen und Käufe in der Senso-Web-App. Außerdem nutzen wir Microsoft Clarity, um zu sehen, wie die Website genutzt wird.', 'Verstanden', 'Cookie-Richtlinie', 'Cookie-Hinweis'],
-    ar: ['نستخدم بكسل Meta، الذي يُحمَّل عبر Google Tag Manager، لقياس إعلاناتنا: الزيارات والنقرات هنا، والتسجيلات والمشتريات في تطبيق Senso على الويب. نستخدم أيضًا Microsoft Clarity لنعرف كيف يُستخدم الموقع.', 'فهمت', 'سياسة ملفات تعريف الارتباط', 'إشعار ملفات تعريف الارتباط']
+    en: ['We use cookies to improve your experience.', 'OK', 'Learn more', 'Cookie notice'],
+    he: ['אנחנו משתמשים בעוגיות כדי לשפר את החוויה שלך.', 'אישור', 'מידע נוסף', 'הודעת עוגיות'],
+    es: ['Usamos cookies para mejorar tu experiencia.', 'OK', 'Más información', 'Aviso de cookies'],
+    fr: ['Nous utilisons des cookies pour améliorer votre expérience.', 'OK', 'En savoir plus', 'Information sur les cookies'],
+    de: ['Wir verwenden Cookies, um Ihr Erlebnis zu verbessern.', 'OK', 'Mehr erfahren', 'Cookie-Hinweis'],
+    ar: ['نستخدم ملفات تعريف الارتباط لتحسين تجربتك.', 'موافق', 'اعرف المزيد', 'إشعار ملفات تعريف الارتباط']
   };
   var lang = document.documentElement.lang, t = T[lang] || T.en;
   var onSenso = /(^|\.)sensoai\.io$/.test(location.hostname);
@@ -48,17 +48,19 @@
     box.setAttribute('role', 'region');
     box.setAttribute('aria-label', t[3]);
     box.setAttribute('data-noi18n', '');
-    box.style.cssText = 'position:fixed;inset-inline:0;bottom:0;z-index:60;background:var(--card);border-top:1px solid var(--border);box-shadow:var(--shadow-xl);padding:14px 20px calc(14px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:center';
+    // small card in the bottom corner; on phones it sits above the sticky sign-up bar
+    var phone = window.matchMedia && matchMedia('(max-width: 860px)').matches;
+    box.style.cssText = 'position:fixed;z-index:60;' + (phone ? 'left:12px;right:12px;bottom:calc(80px + env(safe-area-inset-bottom))' : 'inset-inline-end:16px;bottom:16px;max-width:380px') + ';background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:0 6px 20px -8px rgba(40,20,100,.25);padding:8px;padding-inline-start:14px;display:flex;gap:10px;align-items:center';
     var p = document.createElement('p'), a = document.createElement('a'), b = document.createElement('button');
-    p.style.cssText = 'margin:0;flex:1 1 320px;max-width:760px;font-size:15px;line-height:1.5';
+    p.style.cssText = 'margin:0;flex:1 1 auto;font-size:13px;line-height:1.4';
     p.textContent = t[0] + ' ';
     a.href = 'https://app.sensoai.io/cookies';
     a.textContent = t[2];
-    a.style.cssText = 'color:var(--primary);text-decoration:underline';
+    a.style.cssText = 'color:var(--primary);text-decoration:underline;white-space:nowrap';
     p.appendChild(a);
     b.type = 'button';
     b.textContent = t[1];
-    b.style.cssText = 'font:700 15px var(--font-sans);min-height:44px;padding:0 20px;border-radius:999px;cursor:pointer;border:1.5px solid var(--primary);background:var(--primary);color:#fff';
+    b.style.cssText = 'flex:none;font:700 13px var(--font-sans);min-height:34px;padding:0 16px;border-radius:999px;cursor:pointer;border:0;background:var(--primary);color:#fff';
     b.onclick = function () {
       document.cookie = SEEN + '=1; max-age=15552000' + scope;
       box.remove();
