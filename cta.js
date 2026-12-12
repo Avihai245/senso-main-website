@@ -78,9 +78,9 @@
   function openPop(a) {
     var lang = document.documentElement.lang, t = POP[lang] || POP.en, rtl = lang === 'he' || lang === 'ar';
     var u = new URL(a.href), signup = /^\/signup/.test(u.pathname), cta = a.getAttribute('data-cta') || '';
-    // Inside the Facebook / Instagram in-app browser Google refuses to sign anyone in (403 disallowed_useragent), so
+    // Inside the Facebook / Instagram / WhatsApp in-app browser Google refuses to sign anyone in (403 disallowed_useragent), so
     // Google is not offered there and the e-mail code comes first.
-    var noGoogle = /\bFBAN\/|\bFBAV\/|FB_IAB|FB4A|FBIOS|\bInstagram\b/i.test(navigator.userAgent);
+    var noGoogle = /\bFBAN\/|\bFBAV\/|FB_IAB|FB4A|FBIOS|\bInstagram\b|\bWA4A\/|\bWAiOS\//i.test(navigator.userAgent);
     function link(how) { var v = new URL(u.toString()); v.searchParams.set('start', how); return v.toString().replace(/"/g, '%22'); }
     var font = getComputedStyle(document.body).fontFamily;
     var steps = '';
