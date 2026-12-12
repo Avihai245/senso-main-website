@@ -43,3 +43,20 @@ A campaign link can open the page on the promise of its ad: `?topic=bullying`
   the page or 3 seconds after it has loaded; the cookie banner is a notice with one close button, not a choice
 
 `/assets/v1/` is cached for a year (`customHttp.yml`): a changed file there needs a new name or a new folder (`v2`).
+
+## Landing page /lp (campaign scroll story)
+`/lp/` (English) and `/lp/<lang>/` are generated, not hand-edited:
+
+- `_src/lp/template.html` – the page; `_src/lp/i18n/<lang>.json` – its words in each language
+- `_src/lp/app.js` – the scroll story script; `_src/lp/vendor/` – gsap, ScrollTrigger, Lenis (served from our host)
+
+```bash
+python3 _src/lp.py preview      # writes /preview/lp/ and /preview/lp/<lang>/ for review
+python3 _src/lp.py live         # writes /lp/ and /lp/<lang>/
+```
+
+Same systems as the homepage (GA4, `consent.js`, `cta.js`, `snMoney`, Hebrew for Israel). The page is `noindex` and not
+in the sitemap. Scripts are written to `/assets/lp/<name>.<hash>.js` (cached for a year) and run after the page has loaded.
+`?topic=exclusion|bullying|strangers` puts that word first in the opening line. GTM events: `lp_view`, `lp_progress`
+(`day_started`, `day_end`, `alert_seen`, `replay_end`, `predict_alert`, `plans_seen`, `page_end`), and `cta_click` with
+`lp_hero`, `lp_nav`, `lp_sticky`, `lp_replay`, `lp_plan_watch|care|shield`, `lp_close`.
