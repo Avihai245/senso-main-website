@@ -23,6 +23,8 @@ The page is noindex and is not in the sitemap: it is for campaigns, it does not 
 import base64, hashlib, html, io, json, re, subprocess, sys
 from pathlib import Path
 
+import og  # link preview picture per language
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / '_src' / 'lp'
 LANGS = ['en', 'he', 'es', 'de', 'fr', 'ar']           # order of the language menu, as on the homepage
@@ -312,7 +314,7 @@ def main():
         s = page(lang, tpl, base, script)
         p = ROOT / base.strip('/') / ('' if lang == 'en' else lang) / 'index.html'
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(s, encoding='utf-8')
+        p.write_text(og.patch_html(s), encoding='utf-8')
         print('wrote', p.relative_to(ROOT), len(s.encode('utf-8')), 'bytes')
 
 
