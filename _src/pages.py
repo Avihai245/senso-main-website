@@ -16,6 +16,8 @@ DASH = '<span class="na" aria-label="Not included"><svg aria-hidden="true" width
 CSS = r"""
 /* Senso inner pages. Loaded after site.css (the homepage styles). */
 .pg main{display:block}
+.pg-table th.cmx b{display:block;font-weight:800}
+.pg-table th.cmx small{display:block;margin-top:4px;font-size:.88em;font-weight:500;color:var(--muted-foreground);line-height:1.4}
 .plan .trial{align-self:flex-start;display:inline-block;margin:0 0 10px;padding:4px 11px;border-radius:999px;background:#E9F8F1;color:#0F6B47;font-size:13px;font-weight:800;line-height:1.3}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:18px 0 0;font-size:14px;color:var(--muted-foreground)}
 .crumbs a{color:var(--muted-foreground);text-decoration:none}
@@ -364,7 +366,7 @@ PAGES.append(dict(
   <p>It's not just how many messages are checked. It's how they are checked.</p>
   <div class="pg-table-wrap"><table class="pg-table">
     <thead><tr><th scope="col">Feature</th><th scope="col" class="hl" data-noi18n>Senso AI</th><th scope="col">Keyword-based tools</th></tr></thead>
-    <tbody><tr><th scope="row">Every message is checked by an AI engine</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Understands context, not just words</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Reads all the chats together and learns the child</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Notices when the child is removed from a group, and why</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">WhatsApp and Telegram in one picture</th><td class="hl">{CHECK}</td><td>Partly</td></tr><tr><th scope="row">Spots a dangerous process before it happens (growing exclusion, a suspicious approach, sexual grooming), with an early warning</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr></tbody>
+    <tbody><tr><th scope="row">Every message is checked by an AI engine</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Understands context, not just words</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Reads all the chats together and learns the child</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Notices when the child is removed from a group, and why</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">WhatsApp and Telegram in one picture</th><td class="hl">{CHECK}</td><td>Partly</td></tr><tr><th scope="row" class="cmx"><b>Alerts you before harm happens</b><small>Growing exclusion, a suspicious approach, sexual grooming</small></th><td class="hl">{CHECK}</td><td>{DASH}</td></tr></tbody>
   </table></div>
 </div></section>
 <section class="pg-sec pg-alt"><div class="wrap pg-narrow">
