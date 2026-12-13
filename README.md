@@ -60,3 +60,13 @@ in the sitemap. Scripts are written to `/assets/lp/<name>.<hash>.js` (cached for
 `?topic=exclusion|bullying|strangers` puts that word first in the opening line. GTM events: `lp_view`, `lp_progress`
 (`day_started`, `day_end`, `alert_seen`, `replay_end`, `predict_alert`, `plans_seen`, `page_end`), and `cta_click` with
 `lp_hero`, `lp_nav`, `lp_sticky`, `lp_replay`, `lp_plan_watch|care|shield`, `lp_close`.
+
+## Link previews (WhatsApp, Facebook, X, LinkedIn)
+Every page shares with a picture in its own language: `/assets/og/senso-<lang>.jpg` (1200x630, under 100 KB),
+plus `og:image:type`, `og:image:secure_url` and `og:image:alt`. Blog posts keep their own pictures.
+
+```bash
+python3 _src/og.py images   # redraws the six pictures (needs pip install pillow fonttools brotli)
+python3 _src/og.py tags     # points every page at its language's picture (build.py and lp.py do this on their own)
+```
+WhatsApp and Facebook keep a preview they already made for a link; a link that was shared before may show the old one for a while.

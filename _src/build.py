@@ -15,6 +15,7 @@ from bs4 import BeautifulSoup, NavigableString, Comment
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, '_src'))
 import pages as P  # noqa: E402
+import og  # noqa: E402  link preview picture per language
 
 SITE = 'https://sensoai.io'
 LANGS = [('en', 'en_US'), ('es', 'es_ES'), ('fr', 'fr_FR'), ('de', 'de_DE'), ('he', 'he_IL'), ('ar', 'ar_AR')]
@@ -324,7 +325,7 @@ def build(page, lang, locale):
 '''
     out_dir = os.path.join(ROOT, (lang + '/' if lang != 'en' else '') + page['slug'])
     os.makedirs(out_dir, exist_ok=True)
-    open(os.path.join(out_dir, 'index.html'), 'w').write(doc)
+    open(os.path.join(out_dir, 'index.html'), 'w').write(og.patch_html(doc))
 
 
 def write_css():
