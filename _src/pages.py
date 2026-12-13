@@ -3,7 +3,7 @@ Elements with data-t are translated as one string (their inner HTML), so links a
 inside the sentence. Placeholders: {HOME} = language home, {URL:slug} = page in the same language."""
 
 MODIFIED = '2026-12-14'
-CSS_VERSION = '5'
+CSS_VERSION = '6'
 
 APP = 'https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651'
 PLAY = 'https://play.google.com/store/apps/details?id=com.app.senso'
@@ -16,6 +16,7 @@ DASH = '<span class="na" aria-label="Not included"><svg aria-hidden="true" width
 CSS = r"""
 /* Senso inner pages. Loaded after site.css (the homepage styles). */
 .pg main{display:block}
+.plan .trial{align-self:flex-start;display:inline-block;margin:0 0 10px;padding:4px 11px;border-radius:999px;background:#E9F8F1;color:#0F6B47;font-size:13px;font-weight:800;line-height:1.3}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:18px 0 0;font-size:14px;color:var(--muted-foreground)}
 .crumbs a{color:var(--muted-foreground);text-decoration:none}
 .crumbs a:hover{color:var(--primary);text-decoration:underline}
@@ -327,15 +328,15 @@ PAGES.append(dict(
   </div>
   <div class="plans">
     <div class="plan in"><h3>Watch</h3><p class="for">For a child getting started on WhatsApp</p>
-      <div class="price"><b data-base="9.90" data-noi18n>$9.90</b><span>/ month</span></div><div class="breakdown"></div>
+      <span class="trial">7 days free</span><div class="price"><b data-base="9.90" data-noi18n>$9.90</b><span>/ month</span></div><div class="breakdown"></div>
       <ul><li>{CHECK}<span>200 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp chats and groups</span></li></ul>
       <a class="btn btn-outline" data-cta="signup_pricing_starter" href="https://app.sensoai.io/signup">Get started</a></div>
     <div class="plan popular in"><span class="tag">MOST POPULAR</span><h3>Care</h3><p class="for">For a child active on WhatsApp and Telegram, with an AI advisor for you</p>
-      <div class="price"><b data-base="14.90" data-noi18n>$14.90</b><span>/ month</span></div><div class="breakdown"></div>
+      <span class="trial">7 days free</span><div class="price"><b data-base="14.90" data-noi18n>$14.90</b><span>/ month</span></div><div class="breakdown"></div>
       <ul><li>{CHECK}<span>500 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp and Telegram chats and groups</span></li><li>{CHECK}<span>Voice messages</span></li><li>{CHECK}<span>AI advisor for the parent</span></li></ul>
       <a class="btn btn-primary" data-cta="signup_pricing_family" href="https://app.sensoai.io/signup">Get started</a></div>
     <div class="plan in"><h3>Shield</h3><p class="for">For a child with lots of chats, and a parent who wants a summary every evening</p>
-      <div class="price"><b data-base="19.90" data-noi18n>$19.90</b><span>/ month</span></div><div class="breakdown"></div>
+      <span class="trial">7 days free</span><div class="price"><b data-base="19.90" data-noi18n>$19.90</b><span>/ month</span></div><div class="breakdown"></div>
       <ul><li>{CHECK}<span>1,000 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp and Telegram chats and groups</span></li><li>{CHECK}<span>Voice messages</span></li><li>{CHECK}<span>Upgraded AI advisor for the parent</span></li><li>{CHECK}<span>Daily summary for the parent</span></li></ul>
       <a class="btn btn-outline" data-cta="signup_pricing_premium" href="https://app.sensoai.io/signup">Get started</a></div>
   </div>

@@ -1229,3 +1229,10 @@ fr: Telegram
 de: Telegram
 he: טלגרם
 ar: تيليجرام
+
+7 days free
+es: 7 días gratis
+fr: 7 jours offerts
+de: 7 Tage gratis
+he: 7 ימים חינם
+ar: 7 أيام مجانًا
