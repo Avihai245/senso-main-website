@@ -1699,3 +1699,60 @@ fr: {n} enfants
 de: {n} Kinder
 he: {n} ילדים
 ar: {n} أطفال
+
+
+<b>Full privacy</b>: only risk is shown, the rest is deleted
+es: <b>Privacidad total</b>: solo se muestra el riesgo, el resto se elimina
+fr: <b>Confidentialité totale</b> : seul le risque est affiché, le reste est supprimé
+de: <b>Volle Privatsphäre</b>: nur das Risiko wird gezeigt, der Rest wird gelöscht
+he: <b>פרטיות מלאה</b>: רק סיכון נחשף, השאר נמחק
+ar: <b>خصوصية كاملة</b>: يُعرض الخطر فقط، والباقي يُحذف
+
+<b>6 active protections</b>: exclusion, bullying, predators, sextortion, violence, distress
+es: <b>6 protecciones activas</b>: exclusión, acoso, depredadores, sextorsión, violencia, angustia
+fr: <b>6 protections actives</b> : exclusion, intimidation, prédateurs, sextorsion, violence, détresse
+de: <b>6 aktive Schutzfunktionen</b>: Ausgrenzung, Mobbing, Täter, Sextortion, Gewalt, seelische Not
+he: <b>6 הגנות פעילות</b>: החרמה, בריונות, זר, סחיטה, אלימות, מצוקה
+ar: <b>6 حمايات فعّالة</b>: إقصاء، تنمّر، مستدرجون، ابتزاز جنسي، عنف، ضيق نفسي
+
+More
+es: Más
+fr: Plus
+de: Mehr
+he: עוד
+ar: المزيد
+
+Less
+es: Menos
+fr: Moins
+de: Weniger
+he: פחות
+ar: أقل
+
+<b>Scan of all messages</b>: unlimited, by keywords
+es: <b>Escaneo de todos los mensajes</b>: sin límite, por palabras clave
+fr: <b>Analyse de tous les messages</b> : sans limite, par mots-clés
+de: <b>Scan aller Nachrichten</b>: unbegrenzt, nach Stichwörtern
+he: <b>סריקה של כל ההודעות</b>: בלי הגבלה, לפי מילות מפתח
+ar: <b>فحص جميع الرسائل</b>: بلا حدود، حسب الكلمات المفتاحية
+
+<b>Dashboard live 24/7</b>
+es: <b>Panel activo 24/7</b>
+fr: <b>Tableau de bord actif 24h/24, 7j/7</b>
+de: <b>Dashboard rund um die Uhr aktiv</b>
+he: <b>דשבורד פעיל ומתעדכן 24/7</b>
+ar: <b>لوحة متابعة نشطة على مدار الساعة</b>
+
+<b>Push and email alerts</b>: instant, with what to do next
+es: <b>Alertas push y por correo</b>: al instante, con qué hacer después
+fr: <b>Alertes push et par e-mail</b> : immédiates, avec la marche à suivre
+de: <b>Push- und E-Mail-Warnungen</b>: sofort, mit dem nächsten Schritt
+he: <b>התראות Push ומייל</b>: מיידיות, עם הנחיה מה לעשות
+ar: <b>تنبيهات فورية وبالبريد الإلكتروني</b>: في الحال، مع الخطوة التالية
+
+<b>2 parents, quiet hours, exclusions</b>
+es: <b>2 padres, horas de silencio, exclusiones</b>
+fr: <b>2 parents, heures calmes, exclusions</b>
+de: <b>2 Eltern, Ruhezeiten, Ausnahmen</b>
+he: <b>שני הורים, שעות שקט, החרגות</b>
+ar: <b>والدان، ساعات هدوء، استثناءات</b>
