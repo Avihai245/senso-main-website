@@ -131,6 +131,9 @@ body.onlight #nav{color:var(--ink)}body.onlight #nav.solid{background:#fbfaffd9}
 .intro h1 span{display:block;color:#bfb0ff}
 .intro .sub{font-size:clamp(17px,1.7vw,22px);color:var(--mut);max-width:44ch;margin:22px auto 28px;line-height:1.55}
 .intro .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.intro .trial{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:7px 15px 7px 12px;border-radius:999px;background:#ffffff17;box-shadow:inset 0 0 0 1px #ffffff33;color:#fff;font-size:15px;font-weight:700;line-height:1.3}
+.intro .trial .ic{width:17px;height:17px;flex:none;color:#bfb0ff}
+.intro .tnote{margin:12px 0 0;font-size:14px;color:#e4defa;font-weight:600}
 .intro .go{margin-top:26px;font-size:15px;color:#fff;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:10px}
 .intro .go i{width:1.5px;height:40px;background:linear-gradient(#fff,transparent);animation:drip 2s var(--e) infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
@@ -191,9 +194,10 @@ body.onlight #nav{color:var(--ink)}body.onlight #nav.solid{background:#fbfaffd9}
         <div class="bar"><div class="in" id="mtype"></div><span class="send"></span></div></div>
     </div></div></div>
     <div class="side l"><p class="hint"><b>{{k040}}</b>{{k041}}</p></div>
-    <div class="intro" id="intro"><h1 class="h1">{{k042}}<span>{{k043}}</span></h1>
+    <div class="intro" id="intro"><p class="trial"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M12 8v13"/><path d="M19 13v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-6"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>{{k400}}</p><h1 class="h1">{{k042}}<span>{{k043}}</span></h1>
       <p class="sub" id="hsub">{{k044}} <span class="tw" data-t="exclusion">{{k045}}</span>, <span class="tw" data-t="bullying">{{k046}}</span> {{k047}}<span class="tw" data-t="strangers">{{k048}}</span> {{k049}}</p>
-      <div class="ctas hero-ctas"><a class="btn" href="{{SIGNUP}}" data-cta="lp_hero">{{k007}}</a><a class="btn ghost" href="{{LOGIN}}" data-cta="login">{{k006}}</a></div>
+      <div class="ctas hero-ctas"><a class="btn" href="{{SIGNUP}}" data-cta="lp_hero">{{k401}}</a><a class="btn ghost" href="{{LOGIN}}" data-cta="login">{{k006}}</a></div>
+      <p class="tnote">{{k402}}</p>
       <p class="go">{{k050}}<i></i></p></div>
     <div class="bigbub" id="bigbub" aria-hidden="true">{{k039}}<small>✓✓ 21:11</small></div>
     <div class="outro" id="outro"><div class="ls"><h2 class="l">{{k051}}</h2><h2 class="l v">{{k052}}</h2><h2 class="l">{{k053}}</h2><h2 class="l v">{{k054}}<br>{{k055}}</h2></div></div>
@@ -466,6 +470,8 @@ body.onlight #nav{color:var(--ink)}body.onlight #nav.solid{background:#fbfaffd9}
 .plan .tg{align-self:flex-start;font-size:13px;font-weight:700;border-radius:999px;padding:3px 12px;background:var(--violet);color:#fff;margin-bottom:14px}
 .plan h3{font-size:32px;direction:ltr;text-align:right}
 .plan .d{font-size:16px;opacity:.75;margin:6px 0 22px;min-height:3em}
+.plan .ptr{align-self:flex-start;font-size:13px;font-weight:800;line-height:1.3;border-radius:999px;padding:4px 11px;margin:0 0 12px;background:#E9F8F1;color:#0F6B47}
+.plan.pop .ptr{background:#1f4d3c;color:#bff3dc}
 .plan .pr{font-size:54px;font-weight:900;letter-spacing:-.03em;line-height:1}
 .plan .pr small{font-size:16px;font-weight:500;letter-spacing:0;opacity:.7}
 .plan .day{font-size:15px;opacity:.75;margin-top:8px}.plan .usd{font-size:13px;opacity:.6;margin-top:2px}
@@ -491,11 +497,11 @@ body.onlight #nav{color:var(--ink)}body.onlight #nav.solid{background:#fbfaffd9}
     <h2>{{k188}}</h2>
     <p class="sub">{{k189}}</p>
     <div class="pl">
-      <div class="plan"><h3>Watch</h3><p class="d">{{k190}}</p><div class="pr"><span data-usd="9.90" dir="ltr">$9.90</span><small> {{k191}}</small></div><p class="day" data-day="9.90"></p><p class="usd" data-bill="9.90" hidden></p><ul><li><svg class="ic"><use href="#i-check"/></svg>{{k192}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k193}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k194}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k195}}</li></ul><a class="btn" href="{{SIGNUP}}" data-cta="lp_plan_watch">{{k196}}</a></div>
-      <div class="plan pop"><span class="tg">{{k197}}</span><h3>Care</h3><p class="d">{{k198}}</p><div class="pr"><span data-usd="14.90" dir="ltr">$14.90</span><small> {{k191}}</small></div><p class="day" data-day="14.90"></p><p class="usd" data-bill="14.90" hidden></p><ul><li><svg class="ic"><use href="#i-check"/></svg>{{k199}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k200}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k201}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k202}}</li></ul><a class="btn" href="{{SIGNUP}}" data-cta="lp_plan_care">{{k203}}</a></div>
-      <div class="plan"><h3>Shield</h3><p class="d">{{k204}}</p><div class="pr"><span data-usd="19.90" dir="ltr">$19.90</span><small> {{k191}}</small></div><p class="day" data-day="19.90"></p><p class="usd" data-bill="19.90" hidden></p><ul><li><svg class="ic"><use href="#i-check"/></svg>{{k205}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k206}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k207}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k208}}</li></ul><a class="btn" href="{{SIGNUP}}" data-cta="lp_plan_shield">{{k209}}</a></div>
+      <div class="plan"><h3>Watch</h3><p class="d">{{k190}}</p><span class="ptr">{{k403}}</span><div class="pr"><span data-usd="9.90" dir="ltr">$9.90</span><small> {{k191}}</small></div><p class="day" data-day="9.90"></p><p class="usd" data-bill="9.90" hidden></p><ul><li><svg class="ic"><use href="#i-check"/></svg>{{k192}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k193}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k194}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k195}}</li></ul><a class="btn" href="{{SIGNUP}}" data-cta="lp_plan_watch">{{k196}}</a></div>
+      <div class="plan pop"><span class="tg">{{k197}}</span><h3>Care</h3><p class="d">{{k198}}</p><span class="ptr">{{k403}}</span><div class="pr"><span data-usd="14.90" dir="ltr">$14.90</span><small> {{k191}}</small></div><p class="day" data-day="14.90"></p><p class="usd" data-bill="14.90" hidden></p><ul><li><svg class="ic"><use href="#i-check"/></svg>{{k199}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k200}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k201}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k202}}</li></ul><a class="btn" href="{{SIGNUP}}" data-cta="lp_plan_care">{{k203}}</a></div>
+      <div class="plan"><h3>Shield</h3><p class="d">{{k204}}</p><span class="ptr">{{k403}}</span><div class="pr"><span data-usd="19.90" dir="ltr">$19.90</span><small> {{k191}}</small></div><p class="day" data-day="19.90"></p><p class="usd" data-bill="19.90" hidden></p><ul><li><svg class="ic"><use href="#i-check"/></svg>{{k205}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k206}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k207}}</li><li><svg class="ic"><use href="#i-check"/></svg>{{k208}}</li></ul><a class="btn" href="{{SIGNUP}}" data-cta="lp_plan_shield">{{k209}}</a></div>
     </div>
-    <p class="fine" id="pfine"></p>
+    <p class="fine" id="pfine">{{PFINE}}</p>
     <p class="aiex"><b>{{k300}}</b> {{k301}}</p>
     <div class="cmp"><h3>{{k302}}</h3><p>{{k303}}</p><table class="cmpt"><thead><tr><td aria-hidden="true"></td><th scope="col" class="sh">Senso AI</th><th scope="col">{{k304}}</th></tr></thead><tbody><tr><th scope="row">{{k310}}</th><td><span class="cm y" aria-label="✓"><svg class="ic"><use href="#i-check"/></svg></span></td><td><span class="cm n" aria-label="✗">✕</span></td></tr><tr><th scope="row">{{k311}}</th><td><span class="cm y" aria-label="✓"><svg class="ic"><use href="#i-check"/></svg></span></td><td><span class="cm n" aria-label="✗">✕</span></td></tr><tr><th scope="row">{{k312}}</th><td><span class="cm y" aria-label="✓"><svg class="ic"><use href="#i-check"/></svg></span></td><td><span class="cm n" aria-label="✗">✕</span></td></tr><tr><th scope="row">{{k313}}</th><td><span class="cm y" aria-label="✓"><svg class="ic"><use href="#i-check"/></svg></span></td><td><span class="cm n" aria-label="✗">✕</span></td></tr><tr><th scope="row">{{k314}}</th><td><span class="cm y" aria-label="✓"><svg class="ic"><use href="#i-check"/></svg></span></td><td><span class="pt">{{k305}}</span></td></tr><tr><th scope="row">{{k315}}</th><td><span class="cm y" aria-label="✓"><svg class="ic"><use href="#i-check"/></svg></span></td><td><span class="cm n" aria-label="✗">✕</span></td></tr></tbody></table></div>
   </div>

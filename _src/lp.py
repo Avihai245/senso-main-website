@@ -291,7 +291,7 @@ def page(lang, tpl, base, script):
     ph = d['meta']['ph'].replace('\\', '').replace('"', '')
     out = (out.replace('{{HEAD}}', head).replace('{{LANGSW}}', langsw).replace('{{LOGIN}}', login)
            .replace('{{SIGNUP}}', signup).replace('{{PH}}', ph).replace('{{FOOTER}}', site_footer(lang))
-           .replace('{{SCRIPTS}}', scripts))
+           .replace('{{SCRIPTS}}', scripts).replace('{{PFINE}}', esc(d['js']['fine_usd'])))
     left = re.findall(r'\{\{[A-Za-z0-9_]+\}\}', out)
     if left:
         raise SystemExit('%s: unfilled %s' % (lang, left[:5]))

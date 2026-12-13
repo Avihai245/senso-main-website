@@ -37,6 +37,19 @@ IC_X = '<svg class="x" width="20" height="20" viewBox="0 0 24 24" fill="none" st
 IC_LOOP = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.300-4.500L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.300 4.500L20 16"/><path d="M20 20v-4h-4"/></svg>'
 IC_DOWN = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
 
+# 7-day free trial (Dec 2026): a line above the headline, the main button and the line under it, and a tag on each plan card.
+TRIAL = {
+ 'en': dict(line='Try Senso free for 7 days', cta='Start your 7-day free trial', note='No charge until day 7. Cancel anytime.', tag='7 days free'),
+ 'he': dict(line='נסו את Senso חינם ל-7 ימים', cta='התחילו 7 ימים חינם', note='בלי חיוב עד היום השביעי. ביטול בלחיצה, בכל רגע.', tag='7 ימים חינם'),
+ 'es': dict(line='Pruebe Senso gratis durante 7 días', cta='Empiece su prueba gratis de 7 días', note='Sin cargo hasta el día 7. Cancele cuando quiera.', tag='7 días gratis'),
+ 'fr': dict(line='Essayez Senso gratuitement pendant 7 jours', cta='Commencer mon essai gratuit de 7 jours', note='Aucun prélèvement avant le 7e jour. Résiliable à tout moment.', tag='7 jours offerts'),
+ 'de': dict(line='Testen Sie Senso 7 Tage kostenlos', cta='7 Tage kostenlos testen', note='Keine Abbuchung vor dem 7. Tag. Jederzeit kündbar.', tag='7 Tage gratis'),
+ 'ar': dict(line='جرّبوا Senso مجانًا لمدة 7 أيام', cta='ابدأوا تجربة مجانية لمدة 7 أيام', note='لا خصم قبل اليوم السابع. يمكنكم الإلغاء في أي وقت.', tag='7 أيام مجانًا'),
+}
+IC_GIFT = ('<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" '
+           'stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M12 8v13"/>'
+           '<path d="M19 13v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-6"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>')
+
 FACE = '<circle cx="{x1}" cy="{y}" r="2" fill="#1E1840"/><circle cx="{x2}" cy="{y}" r="2" fill="#1E1840"/>'
 
 
@@ -559,6 +572,10 @@ def build(lang, mode):
     h = sub1(h, '<div class="sn-in d3"><div class="sn-gap sn-edge" aria-hidden="true">',
              '<div class="sn-in d3 sn-hdm">' + tabs + '<div class="sn-scs"><div class="sn-gap sn-edge" aria-hidden="true">', 'hero demo')
     h = sub1(h, g1, g1 + '\n' + scene2(t) % words + '\n</div>', 'hero scenes')
+    tr = TRIAL[lang]
+    h = sub1(h, '<h1 id="sn-h1"', '<div class="sn-trial sn-in d2">%s<span>%s</span></div>\n<h1 id="sn-h1"' % (IC_GIFT, tr['line']), 'hero trial line')
+    h = rx1(h, r'(<div class="sn-ctas sn-in d4"><a class="sn-btn pri" [^>]*>)[^<]*(</a>)', lambda m: m.group(1) + tr['cta'] + m.group(2), 'hero trial cta')
+    h = rx1(h, r'<div class="sn-note sn-in d4">[^<]*</div>', '<div class="sn-note sn-tnote sn-in d4">%s</div>' % tr['note'], 'hero trial note')
     sec['top'] = h
 
     # ---------- strip ----------
@@ -636,6 +653,9 @@ def build(lang, mode):
     sec['pricing'] = re.sub(r'(<div class="prh"><h3>[^<]*?) ?<small>[^<]*</small>(</h3>)', r'\1\2', sec['pricing'])
     if re.search(r'<div class="prh"><h3>[^<]*<small', sec['pricing']):
         raise SystemExit('plan name still carries a translation')
+    sec['pricing'], n = re.subn(r'(<p class="for">.*?</p>\n)(<div class="prp")', lambda m: m.group(1) + '<span class="prtrial">%s</span>\n' % TRIAL[lang]['tag'] + m.group(2), sec['pricing'], flags=re.S)
+    if n != 3:
+        raise SystemExit('expected 3 plan cards for the trial tag, found %d' % n)
 
     # ---------- FAQ: the hard questions ----------
     q = sec['faq']
