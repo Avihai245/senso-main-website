@@ -653,9 +653,9 @@ def build(lang, mode):
     sec['pricing'] = re.sub(r'(<div class="prh"><h3>[^<]*?) ?<small>[^<]*</small>(</h3>)', r'\1\2', sec['pricing'])
     if re.search(r'<div class="prh"><h3>[^<]*<small', sec['pricing']):
         raise SystemExit('plan name still carries a translation')
-    sec['pricing'], n = re.subn(r'(<p class="for">.*?</p>\n)(<div class="prp")', lambda m: m.group(1) + '<span class="prtrial">%s</span>\n' % TRIAL[lang]['tag'] + m.group(2), sec['pricing'], flags=re.S)
-    if n != 3:
-        raise SystemExit('expected 3 plan cards for the trial tag, found %d' % n)
+    sec['pricing'], n = re.subn(r'(<p class="for">(?:(?!</p>).)*</p>\n?)(<div class="(?:prp|pp)")', lambda m: m.group(1) + '<span class="prtrial">%s</span>\n' % TRIAL[lang]['tag'] + m.group(2), sec['pricing'], flags=re.S)
+    if n not in (3, 6):  # 3 per-child cards, plus 3 family cards since pricing v2
+        raise SystemExit('expected 3 or 6 plan cards for the trial tag, found %d' % n)
 
     # ---------- FAQ: the hard questions ----------
     q = sec['faq']
