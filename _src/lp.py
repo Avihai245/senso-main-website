@@ -267,10 +267,10 @@ def page(lang, tpl, base, script):
              'bill': d['js']['bill'], 'fine_ils': d['js']['fine_ils'], 'fine_usd': d['js']['fine_usd'], 'from': d['js']['from']}
     lpt = json.dumps(words, ensure_ascii=False).replace('</', '<\\/')
     inline = ("<script>window.LPT=%s;\n(function(){var M=window.snMoney,T=window.LPT,d=document;function a(s){return d.querySelectorAll(s)}\n"
-              "a('[data-usd]').forEach(function(e){e.textContent=M(+e.getAttribute('data-usd'))});\n"
+              "function R(v){return M.ils?Math.round(v*3.7)/3.7:v}a('[data-usd]').forEach(function(e){e.textContent=M(R(+e.getAttribute('data-usd')))});\n"
               "a('[data-day]').forEach(function(e){e.textContent=T.day.replace('{a}',M(+e.getAttribute('data-day')/30,1))});\n"
               "if(M.ils)a('[data-bill]').forEach(function(e){e.textContent=T.bill.replace('{u}','$'+e.getAttribute('data-bill'));e.hidden=false});\n"
-              "d.getElementById('pfine').textContent=M.ils?T.fine_ils:T.fine_usd;d.getElementById('cfrom').textContent=T.from.replace('{a}',M(59));\n"
+              "d.getElementById('pfine').textContent=M.ils?T.fine_ils:T.fine_usd;d.getElementById('cfrom').textContent=T.from.replace('{a}',M(R(9.9)));\n"
               "/* campaign match: ?topic=exclusion|bullying|strangers (harassment counts as bullying) puts that word first */\n"
               "try{var t=(new URLSearchParams(location.search).get('topic')||'').toLowerCase();if(t==='harassment')t='bullying';"
               "var w=[].slice.call(a('#hsub .tw')),o=w.map(function(x){return x.getAttribute('data-t')}),k=o.indexOf(t);"

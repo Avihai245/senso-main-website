@@ -41,16 +41,16 @@
 
 ## Platforms
 
-- WhatsApp private chats and groups are covered on every plan.
-- Instagram and TikTok are coming soon (in review with the platforms).
+- WhatsApp private chats and groups are covered on every plan; Telegram on Care and Shield.
 - Apps for iPhone and Android, and a web app at app.sensoai.io.
 
-## Pricing (USD, billed monthly, first child included)
+## Pricing (USD per child, billed monthly, first 7 days free)
 
-- Watch: $59/month. Up to 1,500 messages per child a month, WhatsApp, basic monitoring and alerts, basic support.
-- Care: $69/month. Up to 3,000 messages per child a month, WhatsApp, AI assistant for parent consultation, extended support, advanced child-level reports.
-- Shield: $79/month. Up to 5,000 messages per child a month, WhatsApp, advanced AI assistant, priority support, advanced analytics and alerts.
-- Additional children: +$18 each for children 2–3, +$15 each for children 4–11. Cancel anytime.
+- Watch: $9.90/month per child. 200 messages a day checked by the Senso AI engine, unlimited keyword scan of all messages, dashboard live 24/7, WhatsApp.
+- Care: $14.90/month per child. 500 messages a day checked by Senso AI, WhatsApp and Telegram, voice messages, AI advisor for the parent.
+- Shield: $19.90/month per child. 1,000 messages a day checked by Senso AI, WhatsApp and Telegram, voice messages, upgraded AI advisor for the parent, daily summary for the parent.
+- "Checked by Senso AI" means the message is read by the AI engine together with the whole conversation and its context. The daily count resets at midnight; after it runs out, keyword scanning continues until midnight. Extra messages: 300 ($2.90), 700 ($4.90) or 1,200 ($6.90), valid for 30 days, with optional auto refill on the web.
+- Cancel anytime.
 
 ## Pages
 

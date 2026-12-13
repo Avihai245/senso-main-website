@@ -949,3 +949,283 @@ fr: Blog
 de: Blog
 he: בלוג
 ar: المدونة
+
+Senso pricing: plans from $9.90 a month per child
+es: Precios de Senso: planes desde $9.90 al mes por hijo
+fr: Tarifs Senso : formules dès 9,90 $ par mois et par enfant
+de: Senso Preise: Tarife ab 9,90 $ pro Monat und Kind
+he: המחירים של Senso: תוכניות מ-$9.90 לחודש לילד
+ar: أسعار Senso: خطط تبدأ من $9.90 شهريًا لكل طفل
+
+Senso has three monthly plans per child: Watch $9.90, Care $14.90 and Shield $19.90, each with a daily number of messages checked by Senso AI. First 7 days free.
+es: Senso tiene tres planes mensuales por hijo: Watch $9.90, Care $14.90 y Shield $19.90, cada uno con un número diario de mensajes revisados por Senso AI. 7 primeros días gratis.
+fr: Senso propose trois formules mensuelles par enfant : Watch 9,90 $, Care 14,90 $ et Shield 19,90 $, chacune avec un nombre de messages vérifiés chaque jour par Senso AI. 7 premiers jours offerts.
+de: Senso hat drei Monatstarife pro Kind: Watch 9,90 $, Care 14,90 $ und Shield 19,90 $, jeweils mit einer täglichen Zahl von Nachrichten, die Senso AI prüft. Erste 7 Tage gratis.
+he: ל-Senso שלוש תוכניות חודשיות לכל ילד: Watch ב-$9.90, Care ב-$14.90 ו-Shield ב-$19.90, ובכל אחת מספר הודעות ביום שנבדקות ב-Senso AI. 7 ימים ראשונים חינם.
+ar: لدى Senso ثلاث خطط شهرية لكل طفل: Watch بـ $9.90 وCare بـ $14.90 وShield بـ $19.90، ولكل منها عدد يومي من الرسائل يفحصها Senso AI. أول 7 أيام مجانًا.
+
+Senso has three monthly plans, priced per child: <b>Watch at $9.90</b>, <b>Care at $14.90</b> and <b>Shield at $19.90</b>. Each plan checks a set number of messages a day with Senso AI, and every message is also scanned by keywords with no limit. The first 7 days are free.
+es: Senso tiene tres planes mensuales, con precio por hijo: <b>Watch por $9.90</b>, <b>Care por $14.90</b> y <b>Shield por $19.90</b>. Cada plan revisa con Senso AI un número fijo de mensajes al día, y además todos los mensajes se escanean por palabras clave, sin límite. Los 7 primeros días son gratis.
+fr: Senso propose trois formules mensuelles, au prix par enfant : <b>Watch à 9,90 $</b>, <b>Care à 14,90 $</b> et <b>Shield à 19,90 $</b>. Chaque formule vérifie avec Senso AI un nombre fixe de messages par jour, et tous les messages sont aussi analysés par mots-clés, sans limite. Les 7 premiers jours sont offerts.
+de: Senso hat drei Monatstarife mit Preis pro Kind: <b>Watch für 9,90 $</b>, <b>Care für 14,90 $</b> und <b>Shield für 19,90 $</b>. Jeder Tarif prüft täglich eine feste Zahl von Nachrichten mit Senso AI, und alle Nachrichten werden zusätzlich unbegrenzt nach Stichwörtern gescannt. Die ersten 7 Tage sind gratis.
+he: ל-Senso שלוש תוכניות חודשיות, והמחיר הוא לכל ילד: <b>Watch ב-$9.90</b>, <b>Care ב-$14.90</b> ו-<b>Shield ב-$19.90</b>. כל תוכנית בודקת ב-Senso AI מספר קבוע של הודעות ביום, ובנוסף כל ההודעות נסרקות לפי מילות מפתח בלי הגבלה. 7 הימים הראשונים חינם.
+ar: لدى Senso ثلاث خطط شهرية، والسعر لكل طفل: <b>Watch بـ $9.90</b> و<b>Care بـ $14.90</b> و<b>Shield بـ $19.90</b>. تفحص كل خطة بـ Senso AI عددًا ثابتًا من الرسائل يوميًا، كما تُفحص كل الرسائل بالكلمات المفتاحية بلا حدود. أول 7 أيام مجانية.
+
+For a child getting started on WhatsApp
+es: Para un hijo que empieza con WhatsApp
+fr: Pour un enfant qui débute sur WhatsApp
+de: Für ein Kind, das mit WhatsApp anfängt
+he: לילד שמתחיל עם ווצאפ
+ar: لطفل يبدأ مع واتساب
+
+For a child active on WhatsApp and Telegram, with an AI advisor for you
+es: Para un hijo activo en WhatsApp y Telegram, con un asesor de IA para usted
+fr: Pour un enfant actif sur WhatsApp et Telegram, avec un conseiller IA pour vous
+de: Für ein Kind, das auf WhatsApp und Telegram aktiv ist, mit KI-Berater für Sie
+he: לילד שפעיל בווצאפ ובטלגרם, עם יועץ AI בשבילכם
+ar: لطفل نشيط على واتساب وتيليجرام، مع مستشار ذكاء اصطناعي لكم
+
+For a child with lots of chats, and a parent who wants a summary every evening
+es: Para un hijo con muchos chats, y padres que quieren un resumen cada noche
+fr: Pour un enfant qui discute beaucoup, et des parents qui veulent un résumé chaque soir
+de: Für ein Kind mit vielen Chats, und Eltern, die jeden Abend eine Zusammenfassung möchten
+he: לילד עם הרבה שיחות, ולהורה שרוצה סיכום בכל ערב
+ar: لطفل لديه محادثات كثيرة، ولأهل يريدون ملخصًا كل مساء
+
+200 messages a day checked by Senso AI
+es: 200 mensajes al día revisados por Senso AI
+fr: 200 messages par jour vérifiés par Senso AI
+de: 200 Nachrichten pro Tag von Senso AI geprüft
+he: 200 הודעות ביום נבדקות ב-Senso AI
+ar: 200 رسالة يوميًا يفحصها Senso AI
+
+500 messages a day checked by Senso AI
+es: 500 mensajes al día revisados por Senso AI
+fr: 500 messages par jour vérifiés par Senso AI
+de: 500 Nachrichten pro Tag von Senso AI geprüft
+he: 500 הודעות ביום נבדקות ב-Senso AI
+ar: 500 رسالة يوميًا يفحصها Senso AI
+
+1,000 messages a day checked by Senso AI
+es: 1.000 mensajes al día revisados por Senso AI
+fr: 1 000 messages par jour vérifiés par Senso AI
+de: 1.000 Nachrichten pro Tag von Senso AI geprüft
+he: 1,000 הודעות ביום נבדקות ב-Senso AI
+ar: 1,000 رسالة يوميًا يفحصها Senso AI
+
+Scan of all messages, unlimited
+es: Escaneo de todos los mensajes, sin límite
+fr: Analyse de tous les messages, sans limite
+de: Scan aller Nachrichten, unbegrenzt
+he: סריקה של כל ההודעות, בלי הגבלה
+ar: فحص جميع الرسائل، بلا حدود
+
+Dashboard live 24/7
+es: Panel activo 24/7
+fr: Tableau de bord actif 24h/24, 7j/7
+de: Dashboard rund um die Uhr aktiv
+he: דשבורד פעיל ומתעדכן 24/7
+ar: لوحة متابعة نشطة على مدار الساعة
+
+WhatsApp and Telegram chats and groups
+es: Chats y grupos de WhatsApp y Telegram
+fr: Conversations et groupes WhatsApp et Telegram
+de: WhatsApp- und Telegram-Chats und -Gruppen
+he: שיחות וקבוצות בווצאפ ובטלגרם
+ar: محادثات ومجموعات واتساب وتيليجرام
+
+Voice messages
+es: Mensajes de voz
+fr: Messages vocaux
+de: Sprachnachrichten
+he: הודעות קוליות
+ar: الرسائل الصوتية
+
+AI advisor for the parent
+es: Asesor de IA para los padres
+fr: Conseiller IA pour les parents
+de: KI-Berater für Eltern
+he: יועץ AI להורה
+ar: مستشار ذكاء اصطناعي للأهل
+
+Upgraded AI advisor for the parent
+es: Asesor de IA mejorado para los padres
+fr: Conseiller IA avancé pour les parents
+de: Erweiterter KI-Berater für Eltern
+he: יועץ AI להורה, משודרג
+ar: مستشار ذكاء اصطناعي مُحسَّن للأهل
+
+Daily summary for the parent
+es: Resumen diario para los padres
+fr: Résumé quotidien pour les parents
+de: Tägliche Zusammenfassung für Eltern
+he: סיכום יומי להורה
+ar: ملخص يومي للأهل
+
+Prices in USD per child, billed monthly. The first 7 days are free: you sign up with a card and the first charge is on day 7. Cancel anytime. <a href="https://app.sensoai.io/subscriptions">Subscription terms</a>
+es: Precios en USD por hijo, con facturación mensual. Los 7 primeros días son gratis: se registra con una tarjeta y el primer cobro es el día 7. Cancele cuando quiera. <a href="https://app.sensoai.io/subscriptions">Condiciones de suscripción</a>
+fr: Prix en USD par enfant, facturés chaque mois. Les 7 premiers jours sont offerts : vous vous inscrivez avec une carte et le premier prélèvement a lieu le 7e jour. Résiliable à tout moment. <a href="https://app.sensoai.io/subscriptions">Conditions d'abonnement</a>
+de: Preise in USD pro Kind, monatlich abgerechnet. Die ersten 7 Tage sind gratis: Sie melden sich mit einer Karte an, die erste Abbuchung erfolgt am 7. Tag. Jederzeit kündbar. <a href="https://app.sensoai.io/subscriptions">Abobedingungen</a>
+he: המחירים בדולר לכל ילד, בחיוב חודשי. 7 הימים הראשונים חינם: נרשמים עם כרטיס אשראי, והחיוב הראשון ביום השביעי. ביטול בכל עת. <a href="https://app.sensoai.io/subscriptions">תנאי המנוי</a>
+ar: الأسعار بالدولار الأمريكي لكل طفل، تُدفع شهريًا. أول 7 أيام مجانية: تسجّلون ببطاقة، ويكون أول خصم في اليوم السابع. يمكنكم الإلغاء في أي وقت. <a href="https://app.sensoai.io/subscriptions">شروط الاشتراك</a>
+
+<b>What does "checked by Senso AI" mean?</b> Each of these messages is read by the Senso AI engine together with the whole conversation and its context, not just by words. On top of that, every message is scanned by keywords with no limit. The count resets at midnight; if it runs out, you can add more messages in one tap.
+es: <b>¿Qué significa "revisados por Senso AI"?</b> Cada uno de estos mensajes lo lee el motor Senso AI junto con toda la conversación y su contexto, no solo por palabras. Además, todos los mensajes se escanean por palabras clave, sin límite. El contador se reinicia a medianoche; si se agota, puede añadir más mensajes con un toque.
+fr: <b>Que veut dire « vérifiés par Senso AI » ?</b> Chacun de ces messages est lu par le moteur Senso AI avec toute la conversation et son contexte, pas seulement par mots. En plus, tous les messages sont analysés par mots-clés, sans limite. Le compteur repart à zéro à minuit ; s'il est épuisé, vous pouvez ajouter des messages en un geste.
+de: <b>Was bedeutet „von Senso AI geprüft“?</b> Jede dieser Nachrichten liest die Senso-AI-Engine zusammen mit dem ganzen Gespräch und seinem Kontext, nicht nur nach Wörtern. Zusätzlich werden alle Nachrichten unbegrenzt nach Stichwörtern gescannt. Der Zähler beginnt um Mitternacht neu; ist er aufgebraucht, können Sie mit einem Tipp weitere Nachrichten hinzufügen.
+he: <b>מה זה "נבדקות ב-Senso AI"?</b> כל הודעה כזו נקראת על ידי מנוע ה-AI של Senso יחד עם השיחה כולה וההקשר שלה, ולא רק לפי מילים. בנוסף, כל ההודעות נסרקות בלי הגבלה לפי מילות מפתח. המכסה מתאפסת בחצות, וכשהיא נגמרת אפשר לטעון עוד הודעות בלחיצה.
+ar: <b>ماذا يعني "يفحصها Senso AI"؟</b> كل رسالة من هذه الرسائل يقرؤها محرك Senso AI مع المحادثة كلها وسياقها، لا الكلمات وحدها. إضافة إلى ذلك، تُفحص كل الرسائل بالكلمات المفتاحية بلا حدود. يُعاد ضبط العدد عند منتصف الليل، وإذا نفد يمكنكم إضافة رسائل بلمسة واحدة.
+
+Price a month, per child
+es: Precio al mes, por hijo
+fr: Prix par mois, par enfant
+de: Preis pro Monat und Kind
+he: מחיר לחודש, לכל ילד
+ar: السعر شهريًا، لكل طفل
+
+Messages a day checked by Senso AI
+es: Mensajes al día revisados por Senso AI
+fr: Messages par jour vérifiés par Senso AI
+de: Nachrichten pro Tag von Senso AI geprüft
+he: הודעות ביום שנבדקות ב-Senso AI
+ar: رسائل يوميًا يفحصها Senso AI
+
+Scan of all messages
+es: Escaneo de todos los mensajes
+fr: Analyse de tous les messages
+de: Scan aller Nachrichten
+he: סריקה של כל ההודעות
+ar: فحص جميع الرسائل
+
+Unlimited
+es: Sin límite
+fr: Sans limite
+de: Unbegrenzt
+he: בלי הגבלה
+ar: بلا حدود
+
+Upgraded
+es: Mejorado
+fr: Avancé
+de: Erweitert
+he: משודרג
+ar: مُحسَّن
+
+Why Senso AI
+es: Por qué Senso AI
+fr: Pourquoi Senso AI
+de: Warum Senso AI
+he: למה Senso AI
+ar: لماذا Senso AI
+
+It's not just how many messages are checked. It's how they are checked.
+es: No es solo cuántos mensajes se revisan. Es cómo se revisan.
+fr: Ce n'est pas seulement combien de messages sont vérifiés. C'est comment ils le sont.
+de: Es geht nicht nur darum, wie viele Nachrichten geprüft werden. Sondern wie.
+he: זה לא רק כמה הודעות נבדקות. זה איך הן נבדקות.
+ar: الأمر لا يتعلق فقط بعدد الرسائل التي تُفحص، بل بطريقة فحصها.
+
+Keyword-based tools
+es: Herramientas basadas en palabras clave
+fr: Outils à base de mots-clés
+de: Stichwort-basierte Tools
+he: כלים מבוססי מילות מפתח
+ar: أدوات تعتمد على الكلمات المفتاحية
+
+Partly
+es: En parte
+fr: En partie
+de: Teilweise
+he: חלקית
+ar: جزئيًا
+
+Every message is checked by an AI engine
+es: Un motor de IA revisa cada mensaje
+fr: Chaque message est vérifié par un moteur d'IA
+de: Jede Nachricht wird von einer KI-Engine geprüft
+he: כל הודעה נבדקת על ידי מנוע AI
+ar: كل رسالة يفحصها محرك ذكاء اصطناعي
+
+Understands context, not just words
+es: Entiende el contexto, no solo las palabras
+fr: Comprend le contexte, pas seulement les mots
+de: Versteht den Kontext, nicht nur Wörter
+he: מבין הקשר, לא רק מילים
+ar: يفهم السياق، لا الكلمات فقط
+
+Reads all the chats together and learns the child
+es: Analiza todos los chats juntos y conoce a su hijo
+fr: Analyse toutes les conversations ensemble et apprend à connaître l'enfant
+de: Liest alle Chats zusammen und lernt das Kind kennen
+he: מנתח את כל השיחות יחד ולומד את הילד
+ar: يحلل كل المحادثات معًا ويتعرّف على الطفل
+
+Notices when the child is removed from a group, and why
+es: Detecta cuando sacan a su hijo de un grupo, y por qué
+fr: Repère quand l'enfant est retiré d'un groupe, et pourquoi
+de: Erkennt, wenn das Kind aus einer Gruppe entfernt wird, und warum
+he: מזהה כשמוציאים את הילד מקבוצה ומבין למה
+ar: يكتشف إخراج الطفل من مجموعة، ويفهم السبب
+
+WhatsApp and Telegram in one picture
+es: WhatsApp y Telegram en una sola imagen
+fr: WhatsApp et Telegram dans une seule vue
+de: WhatsApp und Telegram in einem Bild
+he: ווצאפ וטלגרם בתמונה אחת
+ar: واتساب وتيليجرام في صورة واحدة
+
+Spots a dangerous process before it happens (growing exclusion, a suspicious approach, sexual grooming), with an early warning
+es: Detecta un proceso peligroso antes de que ocurra (exclusión que crece, un acercamiento sospechoso, grooming sexual), con aviso anticipado
+fr: Repère un processus dangereux avant qu'il n'arrive (exclusion qui s'installe, approche suspecte, grooming sexuel), avec une alerte anticipée
+de: Erkennt einen gefährlichen Verlauf, bevor er passiert (wachsende Ausgrenzung, verdächtige Annäherung, sexuelles Grooming), mit Frühwarnung
+he: מזהה תהליך מסוכן לפני שהוא קורה (חרם מתפתח, התקרבות חשודה, שידול מיני), עם התראה מבעוד מועד
+ar: يكتشف مسارًا خطرًا قبل حدوثه (مقاطعة تتشكل، اقتراب مريب، استدراج جنسي)، مع تنبيه مسبق
+
+Is the price per child?
+es: ¿El precio es por hijo?
+fr: Le prix est-il par enfant ?
+de: Gilt der Preis pro Kind?
+he: המחיר הוא לכל ילד?
+ar: هل السعر لكل طفل؟
+
+Yes. Each child costs the plan price: two children on Care are $29.80 a month. The first 7 days are free.
+es: Sí. Cada hijo cuesta el precio del plan: dos hijos en Care son $29.80 al mes. Los 7 primeros días son gratis.
+fr: Oui. Chaque enfant coûte le prix de la formule : deux enfants en Care reviennent à 29,80 $ par mois. Les 7 premiers jours sont offerts.
+de: Ja. Jedes Kind kostet den Tarifpreis: zwei Kinder in Care kosten 29,80 $ im Monat. Die ersten 7 Tage sind gratis.
+he: כן. כל ילד עולה את מחיר התוכנית: שני ילדים ב-Care עולים $29.80 לחודש. 7 הימים הראשונים חינם.
+ar: نعم. يكلّف كل طفل سعر الخطة: طفلان في Care بـ $29.80 شهريًا. أول 7 أيام مجانية.
+
+Watch fits a child getting started on WhatsApp, with 200 messages a day checked by Senso AI. Care adds Telegram, voice messages and the AI advisor for parents, with 500 a day. Shield checks 1,000 a day, upgrades the AI advisor and sends you a summary every evening.
+es: Watch es para un hijo que empieza con WhatsApp, con 200 mensajes al día revisados por Senso AI. Care añade Telegram, mensajes de voz y el asesor de IA para padres, con 500 al día. Shield revisa 1.000 al día, mejora el asesor de IA y le envía un resumen cada noche.
+fr: Watch convient à un enfant qui débute sur WhatsApp, avec 200 messages par jour vérifiés par Senso AI. Care ajoute Telegram, les messages vocaux et le conseiller IA pour les parents, avec 500 par jour. Shield en vérifie 1 000 par jour, améliore le conseiller IA et vous envoie un résumé chaque soir.
+de: Watch passt zu einem Kind, das mit WhatsApp anfängt, mit 200 Nachrichten pro Tag, die Senso AI prüft. Care bringt Telegram, Sprachnachrichten und den KI-Berater für Eltern dazu, mit 500 pro Tag. Shield prüft 1.000 pro Tag, erweitert den KI-Berater und schickt Ihnen jeden Abend eine Zusammenfassung.
+he: Watch מתאימה לילד שמתחיל עם ווצאפ, עם 200 הודעות ביום שנבדקות ב-Senso AI. Care מוסיפה טלגרם, הודעות קוליות ויועץ AI להורים, עם 500 ביום. Shield בודקת 1,000 ביום, משדרגת את יועץ ה-AI ושולחת לכם סיכום בכל ערב.
+ar: تناسب Watch طفلًا يبدأ مع واتساب، مع 200 رسالة يوميًا يفحصها Senso AI. وتضيف Care تيليجرام والرسائل الصوتية ومستشار الذكاء الاصطناعي للأهل، مع 500 يوميًا. أما Shield فتفحص 1,000 يوميًا، وتحسّن المستشار وترسل لكم ملخصًا كل مساء.
+
+WhatsApp private chats and group chats are covered on every plan, and Telegram on Care and Shield. Voice and video calls are not monitored.
+es: Los chats privados y de grupo de WhatsApp están cubiertos en todos los planes, y Telegram en Care y Shield. Las llamadas de voz y video no se supervisan.
+fr: Les conversations privées et de groupe WhatsApp sont couvertes dans toutes les formules, et Telegram dans Care et Shield. Les appels vocaux et vidéo ne sont pas surveillés.
+de: Private Chats und Gruppenchats auf WhatsApp sind in jedem Tarif abgedeckt, Telegram in Care und Shield. Sprach- und Videoanrufe werden nicht überwacht.
+he: שיחות פרטיות וקבוצות בווצאפ מכוסות בכל התוכניות, וטלגרם ב-Care וב-Shield. שיחות קוליות ושיחות וידאו לא מנוטרות.
+ar: المحادثات الخاصة والجماعية في واتساب مشمولة في كل الخطط، وتيليجرام في Care وShield. المكالمات الصوتية والمرئية لا تُراقَب.
+
+What happens when the day's messages run out?
+es: ¿Qué pasa cuando se acaban los mensajes del día?
+fr: Que se passe-t-il quand les messages du jour sont épuisés ?
+de: Was passiert, wenn die Nachrichten des Tages aufgebraucht sind?
+he: מה קורה כשההודעות של היום נגמרות?
+ar: ماذا يحدث عندما تنفد رسائل اليوم؟
+
+Keyword scanning continues until midnight, when the count resets. You can add 300, 700 or 1,200 messages in one tap, valid for 30 days, or turn on auto refill so every message keeps being checked by Senso AI.
+es: El escaneo por palabras clave continúa hasta medianoche, cuando el contador se reinicia. Puede añadir 300, 700 o 1.200 mensajes con un toque, válidos 30 días, o activar la recarga automática para que Senso AI siga revisando cada mensaje.
+fr: L'analyse par mots-clés continue jusqu'à minuit, quand le compteur repart à zéro. Vous pouvez ajouter 300, 700 ou 1 200 messages en un geste, valables 30 jours, ou activer la recharge automatique pour que Senso AI continue de vérifier chaque message.
+de: Der Stichwort-Scan läuft bis Mitternacht weiter, dann beginnt der Zähler neu. Sie können mit einem Tipp 300, 700 oder 1.200 Nachrichten hinzufügen, 30 Tage gültig, oder die automatische Aufladung einschalten, damit Senso AI jede Nachricht weiter prüft.
+he: סריקת מילות המפתח ממשיכה עד חצות, ואז המכסה מתאפסת. אפשר לטעון 300, 700 או 1,200 הודעות בלחיצה, תקפות 30 יום, או להפעיל טעינה אוטומטית כדי שכל ההודעות ימשיכו להיבדק ב-Senso AI.
+ar: يستمر الفحص بالكلمات المفتاحية حتى منتصف الليل، حين يُعاد ضبط العدد. يمكنكم إضافة 300 أو 700 أو 1,200 رسالة بلمسة واحدة، صالحة 30 يومًا، أو تفعيل الشحن التلقائي ليواصل Senso AI فحص كل رسالة.
+
+Telegram
+es: Telegram
+fr: Telegram
+de: Telegram
+he: טלגרם
+ar: تيليجرام
