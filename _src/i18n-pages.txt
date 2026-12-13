@@ -1236,3 +1236,17 @@ fr: 7 jours offerts
 de: 7 Tage gratis
 he: 7 ימים חינם
 ar: 7 أيام مجانًا
+
+Alerts you before harm happens
+es: Le avisa antes de que ocurra el daño
+fr: Vous alerte avant que le mal ne soit fait
+de: Warnt Sie, bevor etwas passiert
+he: מתריע על סכנה לפני שהיא קורה
+ar: ينبّهكم إلى الخطر قبل وقوعه
+
+Growing exclusion, a suspicious approach, sexual grooming
+es: Exclusión que crece, un acercamiento sospechoso, grooming sexual
+fr: Exclusion qui s'installe, approche suspecte, grooming sexuel
+de: Wachsende Ausgrenzung, verdächtige Annäherung, sexuelles Grooming
+he: חרם מתפתח, התקרבות חשודה, שידול מיני
+ar: مقاطعة تتشكل، اقتراب مريب، استدراج جنسي
