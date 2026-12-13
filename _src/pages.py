@@ -305,6 +305,12 @@ PAGES.append(dict(
 # ------------------------------------------------------------------ pricing
 # Plans v2 (2026-12-13): per child, a daily number of messages checked by Senso AI, 7 free days.
 PRICES = (("Watch", 9.90), ("Care", 14.90), ("Shield", 19.90))
+# Pricing v2 (2026-12-14): per child first, a gold Family tab, cards with a daily-count bar, the restyled "Why Senso AI" table and the chat
+import os
+_PV = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pricing_v2.html'), encoding='utf-8').read()
+PV_PLANS, PV_WHY = _PV.split('</section><section class="pg-sec pv">', 1)
+PV_PLANS += '</section>'
+PV_WHY = '<section class="pg-sec pv">' + PV_WHY
 ROWS = ''.join(f'<tr><th scope="row" class="num">{n}</th>' + ''.join(f'<td class="num">${p * n:.2f}</td>' for _, p in PRICES) + '</tr>' for n in range(1, 6))
 
 PAGES.append(dict(
@@ -319,32 +325,7 @@ PAGES.append(dict(
                                                  for n, p in PRICES]}],
     body=hero('Pricing', 'Senso pricing',
               'Senso has three monthly plans, priced per child: <b>Watch at $9.90</b>, <b>Care at $14.90</b> and <b>Shield at $19.90</b>. Each plan checks a set number of messages a day with Senso AI, and every message is also scanned by keywords with no limit. The first 7 days are free.') + f'''
-<section class="pg-sec"><div class="wrap">
-  <div class="calc">
-    <label id="kidsLabel">Children</label>
-    <div class="stepper">
-      <button type="button" id="kidsMinus" aria-label="Fewer children">−</button>
-      <output id="kids" aria-labelledby="kidsLabel" aria-live="polite" data-noi18n>1</output>
-      <button type="button" id="kidsPlus" aria-label="More children">+</button>
-    </div>
-  </div>
-  <div class="plans">
-    <div class="plan in"><h3>Watch</h3><p class="for">For a child getting started on WhatsApp</p>
-      <span class="trial">7 days free</span><div class="price"><b data-base="9.90" data-noi18n>$9.90</b><span>/ month</span></div><div class="breakdown"></div>
-      <ul><li>{CHECK}<span>200 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp chats and groups</span></li></ul>
-      <a class="btn btn-outline" data-cta="signup_pricing_starter" href="https://app.sensoai.io/signup">Get started</a></div>
-    <div class="plan popular in"><span class="tag">MOST POPULAR</span><h3>Care</h3><p class="for">For a child active on WhatsApp and Telegram, with an AI advisor for you</p>
-      <span class="trial">7 days free</span><div class="price"><b data-base="14.90" data-noi18n>$14.90</b><span>/ month</span></div><div class="breakdown"></div>
-      <ul><li>{CHECK}<span>500 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp and Telegram chats and groups</span></li><li>{CHECK}<span>Voice messages</span></li><li>{CHECK}<span>AI advisor for the parent</span></li></ul>
-      <a class="btn btn-primary" data-cta="signup_pricing_family" href="https://app.sensoai.io/signup">Get started</a></div>
-    <div class="plan in"><h3>Shield</h3><p class="for">For a child with lots of chats, and a parent who wants a summary every evening</p>
-      <span class="trial">7 days free</span><div class="price"><b data-base="19.90" data-noi18n>$19.90</b><span>/ month</span></div><div class="breakdown"></div>
-      <ul><li>{CHECK}<span>1,000 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp and Telegram chats and groups</span></li><li>{CHECK}<span>Voice messages</span></li><li>{CHECK}<span>Upgraded AI advisor for the parent</span></li><li>{CHECK}<span>Daily summary for the parent</span></li></ul>
-      <a class="btn btn-outline" data-cta="signup_pricing_premium" href="https://app.sensoai.io/signup">Get started</a></div>
-  </div>
-  <p class="price-notes" data-t>Prices in USD per child, billed monthly. The first 7 days are free: you sign up with a card and the first charge is on day 7. Cancel anytime. <a href="https://app.sensoai.io/subscriptions">Subscription terms</a></p>
-  <p class="pg-note" data-t><b>What does "checked by Senso AI" mean?</b> Each of these messages is read by the Senso AI engine together with the whole conversation and its context, not just by words. On top of that, every message is scanned by keywords with no limit. The count resets at midnight; if it runs out, you can add more messages in one tap.</p>
-</div></section>
+{PV_PLANS}
 <section class="pg-sec pg-alt"><div class="wrap pg-narrow">
   <h2>Compare the plans</h2>
   <div class="pg-table-wrap"><table class="pg-table">
@@ -361,14 +342,7 @@ PAGES.append(dict(
     </tbody>
   </table></div>
 </div></section>
-<section class="pg-sec"><div class="wrap pg-narrow">
-  <h2>Why Senso AI</h2>
-  <p>It's not just how many messages are checked. It's how they are checked.</p>
-  <div class="pg-table-wrap"><table class="pg-table">
-    <thead><tr><th scope="col">Feature</th><th scope="col" class="hl" data-noi18n>Senso AI</th><th scope="col">Keyword-based tools</th></tr></thead>
-    <tbody><tr><th scope="row">Every message is checked by an AI engine</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Understands context, not just words</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Reads all the chats together and learns the child</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Notices when the child is removed from a group, and why</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">WhatsApp and Telegram in one picture</th><td class="hl">{CHECK}</td><td>Partly</td></tr><tr><th scope="row" class="cmx"><b>Alerts you before harm happens</b><small>Growing exclusion, a suspicious approach, sexual grooming</small></th><td class="hl">{CHECK}</td><td>{DASH}</td></tr></tbody>
-  </table></div>
-</div></section>
+{PV_WHY}
 <section class="pg-sec pg-alt"><div class="wrap pg-narrow">
   <h2>Monthly price by number of children</h2>
   <div class="pg-table-wrap"><table class="pg-table">
@@ -382,16 +356,31 @@ PAGES.append(dict(
     script_vars={'INC': lambda lang: None},
     script=r"""
 (function(){
+  var root=document.querySelector('.pv[data-kind]');if(!root)return;
   var kids=1,out=document.getElementById('kids'),minus=document.getElementById('kidsMinus'),plus=document.getElementById('kidsPlus');
-  if(!out)return;
   var T=window.__PRICE_T||{inc:'Includes 1 child',more:'{base} incl. 1 child + {extra} for {n} more'};
+  var tp=document.getElementById('pvT'),K={};if(tp){[].forEach.call(tp.content?tp.content.querySelectorAll('[data-k]'):tp.querySelectorAll('[data-k]'),function(e){K[e.getAttribute('data-k')]=e.textContent})}
+  var pn=root.querySelector('.prn'),pnc=pn?pn.innerHTML:'';
+  function money(v){return '$'+v.toFixed(2)}
   function render(){out.textContent=kids;minus.disabled=kids<=1;plus.disabled=kids>=11;
-    document.querySelectorAll('.plan').forEach(function(p){var b=p.querySelector('[data-base]'),base=+b.getAttribute('data-base');
-      b.textContent='$'+(base*kids).toFixed(2);
-      p.querySelector('.breakdown').textContent=kids>1?'$'+base.toFixed(2)+' \u00d7 '+kids:T.inc})}
+    root.querySelectorAll('.pc[data-base]').forEach(function(p){var base=+p.getAttribute('data-base');
+      p.querySelector('.tot').textContent=money(base*kids);
+      p.querySelector('.breakdown').textContent=kids>1?money(base)+' × '+kids:T.inc})}
+  function fam(c){var n=+c.dataset.n,inc=+c.dataset.inc,x=Math.max(0,n-inc);
+    c.querySelector('.tot').textContent=money(Math.round((+c.dataset.fam+x*9.9)*100)/100);
+    c.querySelector('.wasv').textContent=money(Math.round(19.9*n*100)/100);
+    c.querySelector('.pooln').textContent=(+c.dataset.pool+x*350).toLocaleString('en-US');
+    if(K.kids)c.querySelector('.fkids').textContent=K.kids.replace('{n}',n);
+    var sg=c.querySelector('.segs');while(sg.children.length<n)sg.appendChild(document.createElement('i'));while(sg.children.length>n)sg.removeChild(sg.lastChild);
+    var b=c.querySelector('.fcount');if(b){b.textContent=n;c.querySelector('.fm').disabled=n<=inc;c.querySelector('.fp').disabled=n>=11}}
+  function kind(k){root.setAttribute('data-kind',k);root.querySelectorAll('.pk button').forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.kind===k))});
+    if(pn){if(k==='family'&&K.note)pn.textContent=K.note;else pn.innerHTML=pnc}}
+  root.querySelectorAll('.pk button').forEach(function(b){b.addEventListener('click',function(){kind(b.dataset.kind)})});
   minus.addEventListener('click',function(){if(kids>1){kids--;render()}});
   plus.addEventListener('click',function(){if(kids<11){kids++;render()}});
-  render();
+  root.querySelectorAll('.pc[data-fam]').forEach(function(c){var m=c.querySelector('.fm'),p=c.querySelector('.fp');
+    if(m){m.addEventListener('click',function(){c.dataset.n=Math.max(+c.dataset.inc,+c.dataset.n-1);fam(c)});p.addEventListener('click',function(){c.dataset.n=Math.min(11,+c.dataset.n+1);fam(c)})}});
+  render();kind('child');
 })();
 """,
 ))
