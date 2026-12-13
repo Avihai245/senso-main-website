@@ -1250,3 +1250,452 @@ fr: Exclusion qui s'installe, approche suspecte, grooming sexuel
 de: Wachsende Ausgrenzung, verdächtige Annäherung, sexuelles Grooming
 he: חרם מתפתח, התקרבות חשודה, שידול מיני
 ar: مقاطعة تتشكل، اقتراب مريب، استدراج جنسي
+
+
+<b>200 messages a day</b> checked by Senso AI
+es: <b>200 mensajes al día</b> revisados por Senso AI
+fr: <b>200 messages par jour</b> vérifiés par Senso AI
+de: <b>200 Nachrichten pro Tag</b> von Senso AI geprüft
+he: <b>200 הודעות ביום</b> נבדקות ב-Senso AI
+ar: <b>200 رسالة يوميًا</b> يفحصها Senso AI
+
+WhatsApp
+es: WhatsApp
+fr: WhatsApp
+de: WhatsApp
+he: ווצאפ
+ar: واتساب
+
+Voice
+es: Voz
+fr: Vocal
+de: Sprache
+he: קוליות
+ar: صوت
+
+<b>AI advisor for the parent</b>
+es: <b>Asesor de IA para los padres</b>
+fr: <b>Conseiller IA pour les parents</b>
+de: <b>KI-Berater für Eltern</b>
+he: <b>יועץ AI להורה</b>
+ar: <b>مستشار ذكاء اصطناعي للأهل</b>
+
+<b>Daily summary for the parent</b>: every evening
+es: <b>Resumen diario para los padres</b>: cada noche
+fr: <b>Résumé quotidien pour les parents</b> : chaque soir
+de: <b>Tägliche Zusammenfassung für Eltern</b>: jeden Abend
+he: <b>סיכום יומי להורה</b>: בכל ערב
+ar: <b>ملخص يومي للأهل</b>: كل مساء
+
+<b>500 messages a day</b> checked by Senso AI
+es: <b>500 mensajes al día</b> revisados por Senso AI
+fr: <b>500 messages par jour</b> vérifiés par Senso AI
+de: <b>500 Nachrichten pro Tag</b> von Senso AI geprüft
+he: <b>500 הודעות ביום</b> נבדקות ב-Senso AI
+ar: <b>500 رسالة يوميًا</b> يفحصها Senso AI
+
+<b>1,000 messages a day</b> checked by Senso AI
+es: <b>1.000 mensajes al día</b> revisados por Senso AI
+fr: <b>1 000 messages par jour</b> vérifiés par Senso AI
+de: <b>1.000 Nachrichten pro Tag</b> von Senso AI geprüft
+he: <b>1,000 הודעות ביום</b> נבדקות ב-Senso AI
+ar: <b>1,000 رسالة يوميًا</b> يفحصها Senso AI
+
+<b>Upgraded AI advisor for the parent</b>
+es: <b>Asesor de IA mejorado para los padres</b>
+fr: <b>Conseiller IA avancé pour les parents</b>
+de: <b>Erweiterter KI-Berater für Eltern</b>
+he: <b>יועץ AI להורה, משודרג</b>
+ar: <b>مستشار ذكاء اصطناعي مُحسَّن للأهل</b>
+
+2 children
+es: 2 hijos
+fr: 2 enfants
+de: 2 Kinder
+he: 2 ילדים
+ar: 2 أطفال
+
+25% off
+es: 25% de descuento
+fr: 25 % de réduction
+de: 25 % Rabatt
+he: 25% הנחה
+ar: خصم 25%
+
+<b>Everything in Shield</b>, for every child
+es: <b>Todo lo de Shield</b>, para cada hijo
+fr: <b>Tout Shield</b>, pour chaque enfant
+de: <b>Alles aus Shield</b>, für jedes Kind
+he: <b>כל מה שיש ב-Shield</b>, לכל ילד
+ar: <b>كل ما في Shield</b>، لكل طفل
+
+instead of <s class="wasv">$39.80</s> on Shield for each child
+es: en lugar de <s class="wasv">$39.80</s> con Shield por hijo
+fr: au lieu de <s class="wasv">$39.80</s> avec Shield par enfant
+de: statt <s class="wasv">$39.80</s> mit Shield pro Kind
+he: במקום <s class="wasv">$39.80</s> ב-Shield לכל ילד
+ar: بدلاً من <s class="wasv">$39.80</s> مع Shield لكل طفل
+
+<b><span class="pooln">1,000</span> messages a day</b> for the family, checked by Senso AI
+es: <b><span class="pooln">1,000</span> mensajes al día</b> para la familia, revisados por Senso AI
+fr: <b><span class="pooln">1,000</span> messages par jour</b> pour la famille, vérifiés par Senso AI
+de: <b><span class="pooln">1,000</span> Nachrichten pro Tag</b> für die Familie, geprüft von Senso AI
+he: <b><span class="pooln">1,000</span> הודעות ביום</b> למשפחה, נבדקות ב-Senso AI
+ar: <b><span class="pooln">1,000</span> رسالة يوميًا</b> للعائلة، تفحصها Senso AI
+
+for the whole family · cancel anytime
+es: para toda la familia · cancela cuando quieras
+fr: pour toute la famille · résiliable à tout moment
+de: für die ganze Familie · jederzeit kündbar
+he: לכל המשפחה · ביטול בכל עת
+ar: للعائلة كلها · يمكن الإلغاء في أي وقت
+
+Each bar is a child. The striped part: 300 a day kept for them
+es: Cada barra es un hijo. La parte rayada: 300 al día reservados para él
+fr: Chaque barre est un enfant. La partie hachurée : 300 par jour réservés pour lui
+de: Jeder Balken ist ein Kind. Der gestreifte Teil: 300 pro Tag, für dieses Kind reserviert
+he: כל פס הוא ילד. החלק המקווקו: 300 הודעות ביום ששמורות לו
+ar: كل شريط هو طفل. الجزء المخطط: 300 رسالة يوميًا محجوزة له
+
+<b>Each child</b> has their own alerts and settings
+es: <b>Cada hijo</b> tiene sus propias alertas y ajustes
+fr: <b>Chaque enfant</b> a ses propres alertes et réglages
+de: <b>Jedes Kind</b> hat eigene Warnungen und Einstellungen
+he: <b>לכל ילד</b> התראות והגדרות משלו
+ar: <b>لكل طفل</b> تنبيهاته وإعداداته الخاصة
+
+3 children
+es: 3 hijos
+fr: 3 enfants
+de: 3 Kinder
+he: 3 ילדים
+ar: 3 أطفال
+
+33% off
+es: 33% de descuento
+fr: 33 % de réduction
+de: 33 % Rabatt
+he: 33% הנחה
+ar: خصم 33%
+
+instead of <s class="wasv">$59.70</s> on Shield for each child
+es: en lugar de <s class="wasv">$59.70</s> con Shield por hijo
+fr: au lieu de <s class="wasv">$59.70</s> avec Shield par enfant
+de: statt <s class="wasv">$59.70</s> mit Shield pro Kind
+he: במקום <s class="wasv">$59.70</s> ב-Shield לכל ילד
+ar: بدلاً من <s class="wasv">$59.70</s> مع Shield لكل طفل
+
+<b><span class="pooln">1,400</span> messages a day</b> for the family, checked by Senso AI
+es: <b><span class="pooln">1,400</span> mensajes al día</b> para la familia, revisados por Senso AI
+fr: <b><span class="pooln">1,400</span> messages par jour</b> pour la famille, vérifiés par Senso AI
+de: <b><span class="pooln">1,400</span> Nachrichten pro Tag</b> für die Familie, geprüft von Senso AI
+he: <b><span class="pooln">1,400</span> הודעות ביום</b> למשפחה, נבדקות ב-Senso AI
+ar: <b><span class="pooln">1,400</span> رسالة يوميًا</b> للعائلة، تفحصها Senso AI
+
+4 children
+es: 4 hijos
+fr: 4 enfants
+de: 4 Kinder
+he: 4 ילדים
+ar: 4 أطفال
+
+40% off
+es: 40% de descuento
+fr: 40 % de réduction
+de: 40 % Rabatt
+he: 40% הנחה
+ar: خصم 40%
+
+instead of <s class="wasv">$79.60</s> on Shield for each child
+es: en lugar de <s class="wasv">$79.60</s> con Shield por hijo
+fr: au lieu de <s class="wasv">$79.60</s> avec Shield par enfant
+de: statt <s class="wasv">$79.60</s> mit Shield pro Kind
+he: במקום <s class="wasv">$79.60</s> ב-Shield לכל ילד
+ar: بدلاً من <s class="wasv">$79.60</s> مع Shield لكل طفل
+
+<b><span class="pooln">1,800</span> messages a day</b> for the family, checked by Senso AI
+es: <b><span class="pooln">1,800</span> mensajes al día</b> para la familia, revisados por Senso AI
+fr: <b><span class="pooln">1,800</span> messages par jour</b> pour la famille, vérifiés par Senso AI
+de: <b><span class="pooln">1,800</span> Nachrichten pro Tag</b> für die Familie, geprüft von Senso AI
+he: <b><span class="pooln">1,800</span> הודעות ביום</b> למשפחה, נבדקות ב-Senso AI
+ar: <b><span class="pooln">1,800</span> رسالة يوميًا</b> للعائلة، تفحصها Senso AI
+
+Children
+es: Hijos
+fr: Enfants
+de: Kinder
+he: מספר ילדים
+ar: عدد الأطفال
+
+One child fewer
+es: Un hijo menos
+fr: Un enfant de moins
+de: Ein Kind weniger
+he: ילד אחד פחות
+ar: طفل أقل
+
+One more child
+es: Un hijo más
+fr: Un enfant de plus
+de: Ein Kind mehr
+he: עוד ילד
+ar: طفل إضافي
+
+Each extra child: $9.90 a month and 350 more messages a day
+es: Cada hijo adicional: $9.90 al mes y 350 mensajes más al día
+fr: Chaque enfant en plus : 9,90 $ par mois et 350 messages de plus par jour
+de: Jedes weitere Kind: 9,90 $ im Monat und 350 Nachrichten mehr pro Tag
+he: כל ילד נוסף: $9.90 לחודש ועוד 350 הודעות ביום
+ar: كل طفل إضافي: 9.90$ شهريًا و350 رسالة إضافية يوميًا
+
+unlimited, by keywords
+es: sin límite, por palabras clave
+fr: : sans limite, par mots-clés
+de: unbegrenzt, nach Stichwörtern
+he: בלי הגבלה, לפי מילות מפתח
+ar: بلا حدود، حسب الكلمات المفتاحية
+
+6 active protections
+es: 6 protecciones activas
+fr: 6 protections actives
+de: 6 aktive Schutzfunktionen
+he: 6 הגנות פעילות
+ar: 6 حمايات فعّالة
+
+exclusion, bullying, predators, sextortion, violence, distress
+es: exclusión, acoso, depredadores, sextorsión, violencia, angustia
+fr: : exclusion, intimidation, prédateurs, sextorsion, violence, détresse
+de: Ausgrenzung, Mobbing, Täter, Sextortion, Gewalt, seelische Not
+he: החרמה, בריונות, זר, סחיטה, אלימות, מצוקה
+ar: إقصاء، تنمّر، مستدرجون، ابتزاز جنسي، عنف، ضيق نفسي
+
+Push and email alerts
+es: Alertas push y por correo
+fr: Alertes push et par e-mail
+de: Push- und E-Mail-Warnungen
+he: התראות Push ומייל
+ar: تنبيهات فورية وبالبريد الإلكتروني
+
+instant, with what to do next
+es: al instante, con qué hacer después
+fr: : immédiates, avec la marche à suivre
+de: sofort, mit dem nächsten Schritt
+he: מיידיות, עם הנחיה מה לעשות
+ar: في الحال، مع الخطوة التالية
+
+Full privacy
+es: Privacidad total
+fr: Confidentialité totale
+de: Volle Privatsphäre
+he: פרטיות מלאה
+ar: خصوصية كاملة
+
+only risk is shown, the rest is deleted
+es: solo se muestra el riesgo, el resto se elimina
+fr: : seul le risque est affiché, le reste est supprimé
+de: nur das Risiko wird gezeigt, der Rest wird gelöscht
+he: רק סיכון נחשף, השאר נמחק
+ar: يُعرض الخطر فقط، والباقي يُحذف
+
+2 parents, quiet hours, exclusions
+es: 2 padres, horas de silencio, exclusiones
+fr: 2 parents, heures calmes, exclusions
+de: 2 Eltern, Ruhezeiten, Ausnahmen
+he: שני הורים, שעות שקט, החרגות
+ar: والدان، ساعات هدوء، استثناءات
+
+In every plan
+es: En todos los planes
+fr: Dans chaque formule
+de: In jedem Tarif
+he: בכל תוכנית
+ar: في كل خطة
+
+Per child
+es: Por hijo
+fr: Par enfant
+de: Pro Kind
+he: לכל ילד
+ar: لكل طفل
+
+Family
+es: Familia
+fr: Famille
+de: Familie
+he: משפחה
+ar: العائلة
+
+Up to 40% off
+es: Hasta 40% de descuento
+fr: Jusqu'à 40 % de réduction
+de: Bis zu 40 % Rabatt
+he: עד 40% הנחה
+ar: خصم حتى 40%
+
+Plan type
+es: Tipo de plan
+fr: Type de formule
+de: Tarifart
+he: סוג מסלול
+ar: نوع الخطة
+
+One price for the whole family · one shared daily count · 300 a day kept for each child
+es: Un precio para toda la familia · un cupo diario compartido · 300 al día reservados para cada hijo
+fr: Un prix pour toute la famille · un quota quotidien partagé · 300 par jour réservés à chaque enfant
+de: Ein Preis für die ganze Familie · ein gemeinsames Tageskontingent · 300 pro Tag für jedes Kind reserviert
+he: מחיר אחד לכל המשפחה · מכסה יומית משותפת · 300 הודעות ביום שמורות לכל ילד
+ar: سعر واحد للعائلة كلها · حصة يومية مشتركة · 300 رسالة يوميًا محجوزة لكل طفل
+
+Family prices are for the whole family, per month, in US dollars. The daily messages are shared by the children, and each child keeps at least 300 a day. The first 7 days are free: sign up with a card, the first charge is on day 7. Cancel any time.
+es: Los precios familiares son para toda la familia, al mes, en dólares. Los mensajes diarios se comparten entre los hijos, y cada hijo conserva al menos 300 al día. Los primeros 7 días son gratis: te registras con una tarjeta y el primer cargo es el día 7. Cancela cuando quieras.
+fr: Les prix famille sont pour toute la famille, par mois, en dollars. Les messages quotidiens sont partagés entre les enfants, et chaque enfant garde au moins 300 par jour. Les 7 premiers jours sont gratuits : inscription avec une carte, premier prélèvement le 7e jour. Résiliable à tout moment.
+de: Familienpreise gelten für die ganze Familie, pro Monat, in US-Dollar. Die täglichen Nachrichten teilen sich die Kinder, und jedes Kind behält mindestens 300 pro Tag. Die ersten 7 Tage sind kostenlos: Anmeldung mit Karte, die erste Abbuchung erfolgt am 7. Tag. Jederzeit kündbar.
+he: המחיר במסלולי המשפחה הוא לכל המשפחה, לחודש, בדולר. ההודעות היומיות משותפות לכל הילדים, ולכל ילד נשמרות לפחות 300 ביום. 7 הימים הראשונים חינם: נרשמים עם כרטיס אשראי, והחיוב הראשון ביום השביעי. ביטול בכל עת.
+ar: أسعار العائلة للعائلة كلها، شهريًا، بالدولار الأمريكي. الرسائل اليومية مشتركة بين الأطفال، ولكل طفل 300 رسالة يوميًا على الأقل. أول 7 أيام مجانية: سجّل ببطاقة، وأول خصم في اليوم السابع. يمكن الإلغاء في أي وقت.
+
+Same chat. Only Senso AI sees what is happening.
+es: La misma conversación. Solo Senso AI entiende lo que pasa.
+fr: La même conversation. Seul Senso AI comprend ce qui se passe.
+de: Derselbe Chat. Nur Senso AI versteht, was passiert.
+he: אותה שיחה. רק Senso AI מבין מה קורה בה.
+ar: نفس المحادثة. فقط Senso AI يفهم ما يحدث فيها.
+
+There is not one bad word in this chat, and still Noa is left out.
+es: No hay ni una mala palabra en esta conversación y, aun así, Noa se queda fuera.
+fr: Il n'y a pas un seul gros mot dans cette conversation, et pourtant Noa est mise à l'écart.
+de: In diesem Chat fällt kein einziges böses Wort, und trotzdem bleibt Noa außen vor.
+he: אין בשיחה הזו אף מילה גסה, ובכל זאת נועה נשארת בחוץ.
+ar: لا توجد كلمة سيئة واحدة في هذه المحادثة، ومع ذلك تُستبعد نوعا.
+
+Reads the whole conversation, with context
+es: Lee toda la conversación, con su contexto
+fr: Lit toute la conversation, avec le contexte
+de: Liest den ganzen Chat, mit Kontext
+he: קורא את השיחה כולה, עם ההקשר
+ar: يقرأ المحادثة كلها مع سياقها
+
+Look for words from a list
+es: Buscan palabras de una lista
+fr: Cherchent des mots dans une liste
+de: Suchen nach Wörtern aus einer Liste
+he: מחפשים מילים מתוך רשימה
+ar: تبحث عن كلمات من قائمة
+
+Class group
+es: Grupo de la clase
+fr: Groupe de la classe
+de: Klassengruppe
+he: קבוצת הכיתה
+ar: مجموعة الصف
+
+Maya removed Noa from the group
+es: Maya eliminó a Noa del grupo
+fr: Maya a retiré Noa du groupe
+de: Maya hat Noa aus der Gruppe entfernt
+he: מאיה הוציאה את נועה מהקבוצה
+ar: مايا أزالت نوعا من المجموعة
+
+Exclusion building up against Noa
+es: Se está formando un aislamiento contra Noa
+fr: Une mise à l'écart se prépare contre Noa
+de: Gegen Noa baut sich Ausgrenzung auf
+he: חרם מתפתח נגד נועה
+ar: عزل يتشكّل ضد نوعا
+
+Senso AI linked 3 messages into one story
+es: Senso AI unió 3 mensajes en una sola historia
+fr: Senso AI a relié 3 messages en une seule histoire
+de: Senso AI hat 3 Nachrichten zu einer Geschichte verbunden
+he: Senso AI חיבר 3 הודעות לסיפור אחד
+ar: ربط Senso AI ثلاث رسائل في قصة واحدة
+
+High risk
+es: Riesgo alto
+fr: Risque élevé
+de: Hohes Risiko
+he: סיכון גבוה
+ar: خطر مرتفع
+
+What to do:
+es: Qué hacer:
+fr: Que faire :
+de: Was tun:
+he: מה לעשות:
+ar: ما العمل:
+
+ask her how her day went, without mentioning the messages.
+es: pregúntale cómo le fue el día, sin mencionar los mensajes.
+fr: demandez-lui comment s'est passée sa journée, sans parler des messages.
+de: Fragen Sie sie, wie ihr Tag war, ohne die Nachrichten zu erwähnen.
+he: לשאול אותה איך עבר היום, בלי להזכיר את ההודעות.
+ar: اسألها كيف كان يومها، من دون ذكر الرسائل.
+
+No dangerous words found
+es: No se encontraron palabras peligrosas
+fr: Aucun mot dangereux trouvé
+de: Keine gefährlichen Wörter gefunden
+he: לא נמצאו מילים מסוכנות
+ar: لم يتم العثور على كلمات خطيرة
+
+No swearing, no threat. No alert sent.
+es: Sin insultos, sin amenazas. No se envió ninguna alerta.
+fr: Pas d'insulte, pas de menace. Aucune alerte envoyée.
+de: Kein Schimpfwort, keine Drohung. Keine Warnung gesendet.
+he: אין קללה, אין איום. לא נשלחה התראה.
+ar: لا شتائم ولا تهديد. لم يُرسل أي تنبيه.
+
+Everyone at mine tomorrow after school
+es: Mañana todos a mi casa después del cole
+fr: Demain tout le monde chez moi après l'école
+de: Morgen alle zu mir nach der Schule
+he: מחר כולם אצלי אחרי בית ספר
+ar: بكرا الكل عندي بعد المدرسة
+
+Noa too?
+es: ¿Noa también?
+fr: Noa aussi ?
+de: Noa auch?
+he: גם נועה?
+ar: ونوعا كمان؟
+
+lol obviously not
+es: jaja claro que no
+fr: mdr évidemment pas
+de: haha sicher nicht
+he: חחח ברור שלא
+ar: هههه أكيد لا
+
+let's just make a new group without her
+es: venga, hagamos un grupo sin ella
+fr: allez, on fait un groupe sans elle
+de: komm, wir machen eine Gruppe ohne sie
+he: יאללה בואו נפתח קבוצה בלעדיה
+ar: يلا نعمل جروب بدونها
+
+Daniel
+es: Daniel
+fr: Daniel
+de: Daniel
+he: דניאל
+ar: دانيال
+
+Roni
+es: Roni
+fr: Roni
+de: Roni
+he: רוני
+ar: روني
+
+Maya
+es: Maya
+fr: Maya
+de: Maya
+he: מאיה
+ar: مايا
+
+{n} children
+es: {n} hijos
+fr: {n} enfants
+de: {n} Kinder
+he: {n} ילדים
+ar: {n} أطفال
