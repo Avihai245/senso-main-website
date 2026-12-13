@@ -248,7 +248,26 @@ def patch_html(html):
     html = re.sub(r'(<meta property="og:image:height" content="630">)', lambda x: x.group(1) + extra, html, count=1)
     html = re.sub(r'(<meta name="twitter:image" content="[^"]*">)',
                   lambda x: x.group(1) + '\n<meta name="twitter:image:alt" content="%s">' % _esc(ALT[lang]), html, count=1)
-    return html
+    return tags_first(html)
+
+
+SOCIAL = re.compile(r'<meta (?:property="og:[a-z:_]+"|name="twitter:[a-z:_]+") content="[^"]*"\s*/?>')
+CHARSET = re.compile(r'<meta charset="[^"]*"\s*/?>')
+
+
+def tags_first(html):
+    """Put the og:/twitter: tags right after <meta charset>, ahead of scripts and styles,
+    so a preview reader that only looks at the start of the page still finds them."""
+    end = html.find('</head>')
+    cs = CHARSET.search(html)
+    if end < 0 or not cs or cs.start() > end:
+        return html
+    head = html[:end]
+    found = SOCIAL.findall(head)
+    if not found:
+        return html
+    rest = re.sub(r'\n?[ \t]*' + SOCIAL.pattern, '', head[cs.end():])
+    return head[:cs.end()] + ''.join('\n' + t for t in found) + rest + html[end:]
 
 
 def tags(root=ROOT):
