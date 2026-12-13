@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sensoai.io/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/"/>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/es/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/fr/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/de/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/he/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/ar/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/how-it-works/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/how-it-works/"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/es/how-it-works/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/how-it-works/"/>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/fr/how-it-works/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/how-it-works/"/>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/de/how-it-works/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/how-it-works/"/>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/he/how-it-works/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/how-it-works/"/>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/ar/how-it-works/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/how-it-works/"/>
@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/privacy/"/>
@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/es/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/privacy/"/>
@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/fr/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/privacy/"/>
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/de/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/privacy/"/>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/he/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/privacy/"/>
@@ -206,7 +206,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/ar/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/privacy/"/>
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/pricing/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/pricing/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/pricing/"/>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/es/pricing/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/pricing/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/pricing/"/>
@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/fr/pricing/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/pricing/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/pricing/"/>
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/de/pricing/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/pricing/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/pricing/"/>
@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/he/pricing/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/pricing/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/pricing/"/>
@@ -278,7 +278,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/ar/pricing/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/pricing/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/pricing/"/>
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/faq/"/>
@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/es/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/faq/"/>
@@ -314,7 +314,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/fr/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/faq/"/>
@@ -326,7 +326,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/de/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/faq/"/>
@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/he/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/faq/"/>
@@ -350,7 +350,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/ar/faq/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/faq/"/>
@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/about/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/about/"/>
@@ -374,7 +374,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/es/about/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/about/"/>
@@ -386,7 +386,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/fr/about/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/about/"/>
@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/de/about/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/about/"/>
@@ -410,7 +410,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/he/about/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/about/"/>
@@ -422,7 +422,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/ar/about/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/about/"/>
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/contact/"/>
@@ -446,7 +446,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/es/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/contact/"/>
@@ -458,7 +458,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/fr/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/contact/"/>
@@ -470,7 +470,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/de/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/contact/"/>
@@ -482,7 +482,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/he/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/contact/"/>
@@ -494,7 +494,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/ar/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/contact/"/>
@@ -506,7 +506,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/editorial-policy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/editorial-policy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/editorial-policy/"/>
@@ -518,7 +518,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/es/editorial-policy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/editorial-policy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/editorial-policy/"/>
@@ -530,7 +530,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/fr/editorial-policy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/editorial-policy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/editorial-policy/"/>
@@ -542,7 +542,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/de/editorial-policy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/editorial-policy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/editorial-policy/"/>
@@ -554,7 +554,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/he/editorial-policy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/editorial-policy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/editorial-policy/"/>
@@ -566,7 +566,7 @@
   </url>
   <url>
     <loc>https://sensoai.io/ar/editorial-policy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://sensoai.io/editorial-policy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sensoai.io/es/editorial-policy/"/>

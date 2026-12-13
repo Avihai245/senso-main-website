@@ -2,7 +2,7 @@
 Elements with data-t are translated as one string (their inner HTML), so links and bold text stay
 inside the sentence. Placeholders: {HOME} = language home, {URL:slug} = page in the same language."""
 
-MODIFIED = '2026-12-07'
+MODIFIED = '2026-12-14'
 CSS_VERSION = '5'
 
 APP = 'https://apps.apple.com/us/app/senso-gives-parents-control/id6758134651'
@@ -194,10 +194,11 @@ Q_CHOOSE = ('Can I choose which alerts I get?', 'Yes. For each child, pick the c
 Q_WHY = ("Why didn't I get an alert about a chat?", "The chat may be blocked or not selected, the alert may be held until quiet hours end, the messages may not have been concerning enough, or your child's WhatsApp may be disconnected. Check the privacy and connections screens in the app.")
 Q_PARENTS = ('Can both parents use Senso?', 'Yes. Invite a second parent by email and choose whether they see all children or only some of them.')
 Q_CANCEL = ('Can I cancel?', 'Anytime, from the app. You can also delete your account and data at any time.')
-Q_FIRST = ('Is my first child included in the price?', 'Yes. Every plan includes your first child. Children 2 and 3 cost $18 more a month each, and children 4 to 11 cost $15 more a month each.')
-Q_WHICH = ('Which plan should I choose?', 'Watch fits one child getting a first phone. Care fits active teens and busy family chats, and adds the AI assistant for parents. Shield fits the most connected kids, with the highest message allowance and priority support.')
+Q_FIRST = ('Is the price per child?', 'Yes. Each child costs the plan price: two children on Care are $29.80 a month. The first 7 days are free.')
+Q_CAP = ("What happens when the day's messages run out?", 'Keyword scanning continues until midnight, when the count resets. You can add 300, 700 or 1,200 messages in one tap, valid for 30 days, or turn on auto refill so every message keeps being checked by Senso AI.')
+Q_WHICH = ('Which plan should I choose?', 'Watch fits a child getting started on WhatsApp, with 200 messages a day checked by Senso AI. Care adds Telegram, voice messages and the AI advisor for parents, with 500 a day. Shield checks 1,000 a day, upgrades the AI advisor and sends you a summary every evening.')
 Q_KNOW = ('Will my child know Senso is connected?', "Senso is connected from your child's phone by scanning a code, so it is set up with the phone in hand. Nothing in your child's WhatsApp changes afterwards: there are no marks or warnings in their chats. We encourage families to talk about it openly.")
-Q_PLATFORMS = ('Which apps does Senso cover?', "WhatsApp private chats and group chats are covered on every plan. Instagram and TikTok are coming soon. Voice and video calls are not monitored.")
+Q_PLATFORMS = ('Which apps does Senso cover?', "WhatsApp private chats and group chats are covered on every plan, and Telegram on Care and Shield. Voice and video calls are not monitored.")
 
 PAGES = []
 
@@ -299,24 +300,22 @@ PAGES.append(dict(
 '''))
 
 # ------------------------------------------------------------------ pricing
-def extra(n):
-    return sum(18 if k <= 3 else 15 for k in range(2, n + 1))
-
-
-ROWS = ''.join(f'<tr><th scope="row" class="num">{n}</th>' + ''.join(f'<td class="num">${b + extra(n)}</td>' for b in (59, 69, 79)) + '</tr>' for n in range(1, 6))
+# Plans v2 (2026-12-13): per child, a daily number of messages checked by Senso AI, 7 free days.
+PRICES = (("Watch", 9.90), ("Care", 14.90), ("Shield", 19.90))
+ROWS = ''.join(f'<tr><th scope="row" class="num">{n}</th>' + ''.join(f'<td class="num">${p * n:.2f}</td>' for _, p in PRICES) + '</tr>' for n in range(1, 6))
 
 PAGES.append(dict(
     slug='pricing', crumb='Pricing', priority='0.9',
-    title='Senso pricing: plans from $59 a month',
-    desc='Senso has three monthly plans: Watch $59, Care $69 and Shield $79, first child included. Extra children from $15. Cancel anytime.',
-    faq=[Q_FIRST, Q_WHICH, Q_CANCEL, Q_PLATFORMS],
+    title='Senso pricing: plans from $9.90 a month per child',
+    desc='Senso has three monthly plans per child: Watch $9.90, Care $14.90 and Shield $19.90, each with a daily number of messages checked by Senso AI. First 7 days free.',
+    faq=[Q_FIRST, Q_WHICH, Q_CAP, Q_CANCEL, Q_PLATFORMS],
     jsonld=[lambda lang, u: {"@type": "OfferCatalog", "@id": u + "#plans", "name": "Senso plans",
-                             "itemListElement": [{"@type": "Offer", "name": n, "price": str(p), "priceCurrency": "USD",
-                                                  "priceSpecification": {"@type": "UnitPriceSpecification", "price": str(p), "priceCurrency": "USD", "billingDuration": "P1M", "unitText": "month"},
+                             "itemListElement": [{"@type": "Offer", "name": n, "price": "%.2f" % p, "priceCurrency": "USD",
+                                                  "priceSpecification": {"@type": "UnitPriceSpecification", "price": "%.2f" % p, "priceCurrency": "USD", "billingDuration": "P1M", "unitText": "month"},
                                                   "itemOffered": {"@id": "https://sensoai.io/#app"}, "url": u}
-                                                 for n, p in (("Watch", 59), ("Care", 69), ("Shield", 79))]}],
+                                                 for n, p in PRICES]}],
     body=hero('Pricing', 'Senso pricing',
-              'Senso has three monthly plans: <b>Watch at $59</b>, <b>Care at $69</b> and <b>Shield at $79</b>. Every plan includes your first child; children 2 and 3 cost $18 more each and children 4 to 11 cost $15 more each. You can cancel anytime.') + f'''
+              'Senso has three monthly plans, priced per child: <b>Watch at $9.90</b>, <b>Care at $14.90</b> and <b>Shield at $19.90</b>. Each plan checks a set number of messages a day with Senso AI, and every message is also scanned by keywords with no limit. The first 7 days are free.') + f'''
 <section class="pg-sec"><div class="wrap">
   <div class="calc">
     <label id="kidsLabel">Children</label>
@@ -327,36 +326,47 @@ PAGES.append(dict(
     </div>
   </div>
   <div class="plans">
-    <div class="plan in"><h3>Watch</h3><p class="for">For one child getting a first phone.</p>
-      <div class="price"><b data-base="59" data-noi18n>$59</b><span>/ month</span></div><div class="breakdown"></div>
-      <ul><li>{CHECK}<span>Up to 1,500 messages per child a month</span></li><li>{CHECK}<span>WhatsApp connection</span></li><li>{CHECK}<span>Basic monitoring and alerts</span></li><li>{CHECK}<span>Basic support</span></li></ul>
+    <div class="plan in"><h3>Watch</h3><p class="for">For a child getting started on WhatsApp</p>
+      <div class="price"><b data-base="9.90" data-noi18n>$9.90</b><span>/ month</span></div><div class="breakdown"></div>
+      <ul><li>{CHECK}<span>200 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp chats and groups</span></li></ul>
       <a class="btn btn-outline" data-cta="signup_pricing_starter" href="https://app.sensoai.io/signup">Get started</a></div>
-    <div class="plan popular in"><span class="tag">MOST POPULAR</span><h3>Care</h3><p class="for">For active teens and busy family chats.</p>
-      <div class="price"><b data-base="69" data-noi18n>$69</b><span>/ month</span></div><div class="breakdown"></div>
-      <ul><li>{CHECK}<span>Up to 3,000 messages per child a month</span></li><li>{CHECK}<span>WhatsApp connection</span></li><li>{CHECK}<span>AI assistant for parent consultation</span></li><li>{CHECK}<span>Extended support</span></li><li>{CHECK}<span>Advanced child-level reports</span></li></ul>
+    <div class="plan popular in"><span class="tag">MOST POPULAR</span><h3>Care</h3><p class="for">For a child active on WhatsApp and Telegram, with an AI advisor for you</p>
+      <div class="price"><b data-base="14.90" data-noi18n>$14.90</b><span>/ month</span></div><div class="breakdown"></div>
+      <ul><li>{CHECK}<span>500 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp and Telegram chats and groups</span></li><li>{CHECK}<span>Voice messages</span></li><li>{CHECK}<span>AI advisor for the parent</span></li></ul>
       <a class="btn btn-primary" data-cta="signup_pricing_family" href="https://app.sensoai.io/signup">Get started</a></div>
-    <div class="plan in"><h3>Shield</h3><p class="for">For the most connected kids.</p>
-      <div class="price"><b data-base="79" data-noi18n>$79</b><span>/ month</span></div><div class="breakdown"></div>
-      <ul><li>{CHECK}<span>Up to 5,000 messages per child a month</span></li><li>{CHECK}<span>WhatsApp connection</span></li><li>{CHECK}<span>Advanced AI assistant</span></li><li>{CHECK}<span>Priority support</span></li><li>{CHECK}<span>Advanced analytics and alerts</span></li></ul>
+    <div class="plan in"><h3>Shield</h3><p class="for">For a child with lots of chats, and a parent who wants a summary every evening</p>
+      <div class="price"><b data-base="19.90" data-noi18n>$19.90</b><span>/ month</span></div><div class="breakdown"></div>
+      <ul><li>{CHECK}<span>1,000 messages a day checked by Senso AI</span></li><li>{CHECK}<span>Scan of all messages, unlimited</span></li><li>{CHECK}<span>Dashboard live 24/7</span></li><li>{CHECK}<span>WhatsApp and Telegram chats and groups</span></li><li>{CHECK}<span>Voice messages</span></li><li>{CHECK}<span>Upgraded AI advisor for the parent</span></li><li>{CHECK}<span>Daily summary for the parent</span></li></ul>
       <a class="btn btn-outline" data-cta="signup_pricing_premium" href="https://app.sensoai.io/signup">Get started</a></div>
   </div>
-  <p class="price-notes" data-t>Prices in USD, billed monthly. Children 2–3: +$18 each · children 4–11: +$15 each. Cancel anytime. <a href="https://app.sensoai.io/subscriptions">Subscription terms</a></p>
+  <p class="price-notes" data-t>Prices in USD per child, billed monthly. The first 7 days are free: you sign up with a card and the first charge is on day 7. Cancel anytime. <a href="https://app.sensoai.io/subscriptions">Subscription terms</a></p>
+  <p class="pg-note" data-t><b>What does "checked by Senso AI" mean?</b> Each of these messages is read by the Senso AI engine together with the whole conversation and its context, not just by words. On top of that, every message is scanned by keywords with no limit. The count resets at midnight; if it runs out, you can add more messages in one tap.</p>
 </div></section>
 <section class="pg-sec pg-alt"><div class="wrap pg-narrow">
   <h2>Compare the plans</h2>
   <div class="pg-table-wrap"><table class="pg-table">
     <thead><tr><th scope="col">Feature</th><th scope="col">Watch</th><th scope="col" class="hl">Care</th><th scope="col">Shield</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Price a month, first child included</th><td class="num" data-noi18n>$59</td><td class="num hl" data-noi18n>$69</td><td class="num" data-noi18n>$79</td></tr>
-      <tr><th scope="row">Messages per child a month</th><td class="num" data-noi18n>1,500</td><td class="num hl" data-noi18n>3,000</td><td class="num" data-noi18n>5,000</td></tr>
+      <tr><th scope="row">Price a month, per child</th><td class="num" data-noi18n>$9.90</td><td class="num hl" data-noi18n>$14.90</td><td class="num" data-noi18n>$19.90</td></tr>
+      <tr><th scope="row">Messages a day checked by Senso AI</th><td class="num" data-noi18n>200</td><td class="num hl" data-noi18n>500</td><td class="num" data-noi18n>1,000</td></tr>
+      <tr><th scope="row">Scan of all messages</th><td>Unlimited</td><td class="hl">Unlimited</td><td>Unlimited</td></tr>
       <tr><th scope="row">WhatsApp chats and groups</th><td>{CHECK}</td><td class="hl">{CHECK}</td><td>{CHECK}</td></tr>
-      <tr><th scope="row">AI assistant for parents</th><td>{DASH}</td><td class="hl">{CHECK}</td><td>Advanced</td></tr>
-      <tr><th scope="row">Reports</th><td>{DASH}</td><td class="hl">Advanced child-level reports</td><td>Advanced analytics and alerts</td></tr>
-      <tr><th scope="row">Support</th><td>Basic</td><td class="hl">Extended</td><td>Priority</td></tr>
+      <tr><th scope="row">Telegram</th><td>{DASH}</td><td class="hl">{CHECK}</td><td>{CHECK}</td></tr>
+      <tr><th scope="row">Voice messages</th><td>{DASH}</td><td class="hl">{CHECK}</td><td>{CHECK}</td></tr>
+      <tr><th scope="row">AI advisor for the parent</th><td>{DASH}</td><td class="hl">{CHECK}</td><td>Upgraded</td></tr>
+      <tr><th scope="row">Daily summary for the parent</th><td>{DASH}</td><td class="hl">{DASH}</td><td>{CHECK}</td></tr>
     </tbody>
   </table></div>
 </div></section>
 <section class="pg-sec"><div class="wrap pg-narrow">
+  <h2>Why Senso AI</h2>
+  <p>It's not just how many messages are checked. It's how they are checked.</p>
+  <div class="pg-table-wrap"><table class="pg-table">
+    <thead><tr><th scope="col">Feature</th><th scope="col" class="hl" data-noi18n>Senso AI</th><th scope="col">Keyword-based tools</th></tr></thead>
+    <tbody><tr><th scope="row">Every message is checked by an AI engine</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Understands context, not just words</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Reads all the chats together and learns the child</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">Notices when the child is removed from a group, and why</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr><tr><th scope="row">WhatsApp and Telegram in one picture</th><td class="hl">{CHECK}</td><td>Partly</td></tr><tr><th scope="row">Spots a dangerous process before it happens (growing exclusion, a suspicious approach, sexual grooming), with an early warning</th><td class="hl">{CHECK}</td><td>{DASH}</td></tr></tbody>
+  </table></div>
+</div></section>
+<section class="pg-sec pg-alt"><div class="wrap pg-narrow">
   <h2>Monthly price by number of children</h2>
   <div class="pg-table-wrap"><table class="pg-table">
     <thead><tr><th scope="col" class="num">Children</th><th scope="col" class="num">Watch</th><th scope="col" class="num">Care</th><th scope="col" class="num">Shield</th></tr></thead>
@@ -372,11 +382,10 @@ PAGES.append(dict(
   var kids=1,out=document.getElementById('kids'),minus=document.getElementById('kidsMinus'),plus=document.getElementById('kidsPlus');
   if(!out)return;
   var T=window.__PRICE_T||{inc:'Includes 1 child',more:'{base} incl. 1 child + {extra} for {n} more'};
-  function extra(n){var t=0;for(var k=2;k<=n;k++){t+=k<=3?18:15}return t}
   function render(){out.textContent=kids;minus.disabled=kids<=1;plus.disabled=kids>=11;
-    document.querySelectorAll('.plan').forEach(function(p){var b=p.querySelector('[data-base]'),base=+b.getAttribute('data-base'),ex=extra(kids);
-      b.textContent='$'+(base+ex);
-      p.querySelector('.breakdown').textContent=kids>1?T.more.replace('{base}','$'+base).replace('{extra}','$'+ex).replace('{n}',kids-1):T.inc})}
+    document.querySelectorAll('.plan').forEach(function(p){var b=p.querySelector('[data-base]'),base=+b.getAttribute('data-base');
+      b.textContent='$'+(base*kids).toFixed(2);
+      p.querySelector('.breakdown').textContent=kids>1?'$'+base.toFixed(2)+' \u00d7 '+kids:T.inc})}
   minus.addEventListener('click',function(){if(kids>1){kids--;render()}});
   plus.addEventListener('click',function(){if(kids<11){kids++;render()}});
   render();
@@ -389,7 +398,7 @@ FAQ_GROUPS = [
     ('Privacy', [Q_MONITOR, Q_READ, Q_EXCLUDE, Q_NOT, Q_KNOW]),
     ('Setup', [Q_CONNECT, Q_PLATFORMS]),
     ('Alerts', [Q_QUIET, Q_CHOOSE, Q_WHY]),
-    ('Account', [Q_PARENTS, Q_CANCEL, Q_FIRST, Q_WHICH]),
+    ('Account', [Q_PARENTS, Q_CANCEL, Q_FIRST, Q_WHICH, Q_CAP]),
 ]
 
 
