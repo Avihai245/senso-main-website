@@ -42,33 +42,55 @@
     document.head.appendChild(k);
   }
 
+  // Phones: a thin bar flush with the bottom edge. The sticky sign-up bars of the site (.sn-sticky on the homepage,
+  // .sticky-cta on the inner pages, #mcta on /lp) move up above it while it shows, so it never covers their button.
+  // It is a notice, not a choice (the tags load either way), so it closes by itself after 5 seconds, or with OK, and
+  // either way it is not shown again (owner, Dec 2026: it hid the sign-up button).
+  var lift = null, timer = 0;
+  function close() {
+    if (!box) return;
+    clearTimeout(timer);
+    document.cookie = SEEN + '=1; max-age=15552000' + scope;
+    var b = box;
+    box = null;
+    b.style.opacity = '0';
+    b.style.transform = 'translateY(100%)';
+    if (lift) { lift.remove(); lift = null; }
+    setTimeout(function () { b.remove(); }, 260);
+  }
+
   function notice() {
     if (box) return;
     box = document.createElement('div');
     box.setAttribute('role', 'region');
     box.setAttribute('aria-label', t[3]);
     box.setAttribute('data-noi18n', '');
-    // small card in the bottom corner; on phones it sits above the sticky sign-up bar
     var phone = window.matchMedia && matchMedia('(max-width: 860px)').matches;
-    box.style.cssText = 'position:fixed;z-index:60;' + (phone ? 'left:12px;right:12px;bottom:calc(80px + env(safe-area-inset-bottom))' : 'inset-inline-end:16px;bottom:16px;max-width:380px') + ';background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:0 6px 20px -8px rgba(40,20,100,.25);padding:8px;padding-inline-start:14px;display:flex;gap:10px;align-items:center';
+    box.style.cssText = 'position:fixed;z-index:70;transition:opacity .25s ease,transform .25s ease;' + (phone
+      ? 'left:0;right:0;bottom:0;border-top:1px solid var(--border);padding:6px 12px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 14px -8px rgba(40,20,100,.25)'
+      : 'inset-inline-end:16px;bottom:16px;max-width:380px;border:1px solid var(--border);border-radius:12px;box-shadow:0 6px 20px -8px rgba(40,20,100,.25);padding:8px;padding-inline-start:14px')
+      + ';background:var(--card,#fff);color:var(--foreground,#1a1433);display:flex;gap:10px;align-items:center';
     var p = document.createElement('p'), a = document.createElement('a'), b = document.createElement('button');
-    p.style.cssText = 'margin:0;flex:1 1 auto;font-size:13px;line-height:1.4';
+    p.style.cssText = 'margin:0;flex:1 1 auto;font-size:' + (phone ? '12px' : '13px') + ';line-height:1.35';
     p.textContent = t[0] + ' ';
     a.href = 'https://app.sensoai.io/cookies';
     a.textContent = t[2];
-    a.style.cssText = 'color:var(--primary);text-decoration:underline;white-space:nowrap';
+    a.style.cssText = 'color:var(--primary,#4b32c3);text-decoration:underline;white-space:nowrap';
     p.appendChild(a);
     b.type = 'button';
     b.textContent = t[1];
-    b.style.cssText = 'flex:none;font:700 13px var(--font-sans);min-height:34px;padding:0 16px;border-radius:999px;cursor:pointer;border:0;background:var(--primary);color:#fff';
-    b.onclick = function () {
-      document.cookie = SEEN + '=1; max-age=15552000' + scope;
-      box.remove();
-      box = null;
-    };
+    b.style.cssText = 'flex:none;font:700 12.5px var(--font-sans,inherit);min-height:' + (phone ? '30px' : '34px') + ';padding:0 14px;border-radius:999px;cursor:pointer;border:0;background:var(--primary,#4b32c3);color:#fff';
+    b.onclick = close;
     box.appendChild(p);
     box.appendChild(b);
     document.body.appendChild(box);
+    if (phone) {
+      var h = Math.ceil(box.getBoundingClientRect().height);
+      lift = document.createElement('style');
+      lift.textContent = '.sn-sticky,.sticky-cta{bottom:' + h + 'px!important}#mcta{bottom:' + (h + 12) + 'px!important}';
+      document.head.appendChild(lift);
+    }
+    timer = setTimeout(close, 5000);
   }
 
   // Both wait for the page itself first, so neither slows the first screen (PageSpeed: LCP, blocking time):
