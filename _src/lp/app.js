@@ -35,10 +35,11 @@ const draft = [...(T.draft || '')], fine = [...(T.fine || '')];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 let lastBeat = '';
 const zph = $('#noa .big .ph'), ZM = () => mob() ? 1.55 : 1.85;
+let lift = 0; /* on phones, lift the zoomed chat so the typing bar sits well above the browser's bottom bar */
 const act1 = p => {
   let acc = 0, b = beats[0], t = 0;
   for (const x of beats) { const w = x[1] / tot; if (p <= acc + w || x === beats[beats.length - 1]) { b = x; t = clamp((p - acc) / w); break; } acc += w; }
-  if (b[0] !== lastBeat) { lastBeat = b[0]; when.textContent = b[2]; sbt.textContent = b[2]; what.textContent = b[3]; fit(what); sb.classList.toggle('dk', b[0] !== 'lock'); show(noa, 'data-s', b[0]); }
+  if (b[0] !== lastBeat) { if (b[0] === 'mom') { zph.style.transform = ''; const r = zph.getBoundingClientRect(); lift = mob() ? Math.max(0, r.bottom + r.height * .06 * (ZM() - 1) - innerHeight * .72) : 0; } lastBeat = b[0]; when.textContent = b[2]; sbt.textContent = b[2]; what.textContent = b[3]; fit(what); sb.classList.toggle('dk', b[0] !== 'lock'); show(noa, 'data-s', b[0]); }
   notes.forEach((n, i) => n.classList.toggle('on', b[0] !== 'lock' || t > (i + 1) * .22));
   if (b[0] === 'group') {
     reveal(gfeed, Math.floor(t * (GN + 1.2)));
@@ -55,7 +56,7 @@ const act1 = p => {
     else if (tt < .75) txt = draft.slice(0, Math.ceil((1 - (tt - .55) / .2) * draft.length));
     else if (tt < .86) txt = fine.slice(0, Math.ceil((tt - .75) / .11 * fine.length));
     const ez = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2, zin = ez(clamp((tt - .05) / .11)), zout = ez(clamp((tt - .8) / .09)), zk = zin * (1 - zout);
-    zph.style.transform = zk > .001 ? `scale(${1 + (ZM() - 1) * zk})` : '';
+    zph.style.transform = zk > .001 ? `translateY(${-lift * zk}px) scale(${1 + (ZM() - 1) * zk})` : '';
     const isSent = tt >= .9; reveal(mfeed, isSent ? 2 : 1);
     mtype.innerHTML = isSent ? '' : (txt.length ? esc(txt.join('')) + '<i class="cur"></i>' : '');
     const typing = tt > .12 && tt < .88; $('#msub').textContent = typing ? T.typing : T.online; $('#msub').classList.toggle('typing', typing);

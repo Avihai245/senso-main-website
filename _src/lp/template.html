@@ -22,7 +22,7 @@ section{position:relative;overflow-x:clip}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* phone */
 :root{--sat:0px;--sab:0px;--mres:0px}
-@media(max-width:860px){:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--mres:56px}}
+@media(max-width:860px){:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--mres:80px}}
 .ph{position:relative;width:var(--pw,280px);aspect-ratio:9/19.3;border-radius:calc(var(--pw,280px)*.16);background:#000;padding:calc(var(--pw,280px)*.035);box-shadow:0 60px 100px -50px #000,inset 0 0 0 1.5px #2b2747}
 .ph::before{content:"";position:absolute;top:calc(var(--pw,280px)*.06);left:50%;width:30%;height:calc(var(--pw,280px)*.075);transform:translateX(-50%);border-radius:99px;background:#000;z-index:4}
 .scr{position:relative;height:100%;border-radius:calc(var(--pw,280px)*.13);overflow:hidden;background:#1a1440}
